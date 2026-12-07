@@ -1,0 +1,59 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 81 and seed -4389658062380445258 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 27436] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Batch-\x402guard\models\results\20261206T171856Z_QE-SAME\MC.tla
+Parsing file D:\Batch-\x402guard\models\results\20261206T171856Z_QE-SAME\ClaimQueueEps.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueueEps
+Semantic errors:
+
+*** Errors: 3
+
+line 127, col 1 to line 127, col 78 of module ClaimQueueEps
+
+Operator Late already defined or declared.
+
+
+line 127, col 1 to line 127, col 78 of module ClaimQueueEps
+
+Multiply-defined symbol 'Late': this definition or declaration conflicts 
+with the one at line 53, col 32 to line 53, col 35 of module ClaimQueueEps.
+
+
+line 128, col 31 to line 128, col 33 of module ClaimQueueEps
+
+The operator Late requires 0 arguments.
+
+
+
+Semantic processing of module MC
+Semantic errors:
+
+*** Errors: 3
+
+line 127, col 1 to line 127, col 78 of module ClaimQueueEps
+
+Operator Late already defined or declared.
+
+
+line 127, col 1 to line 127, col 78 of module ClaimQueueEps
+
+Multiply-defined symbol 'Late': this definition or declaration conflicts 
+with the one at line 53, col 32 to line 53, col 35 of module ClaimQueueEps.
+
+
+line 128, col 31 to line 128, col 33 of module ClaimQueueEps
+
+The operator Late requires 0 arguments.
+
+
+
+Starting... (2026-12-07 00:18:57)
+Error: Parsing or semantic analysis failed.
+Finished in 00s at (2026-12-07 00:18:57)

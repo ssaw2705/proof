@@ -1,0 +1,6 @@
+{"ts":1795948813258,"event":"scenario-start","spec":{"scenario":"crash-e","config":"ENGINE:CM","profile":"fast","seed":1,"params":{"accounts":64},"tag":"v3"}}
+{"ts":1795948815514,"event":"open","label":"e-0","channelId":"0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461","status":200}
+{"ts":1795948815525,"event":"open","label":"e-1","channelId":"0x1f0b6fad03072c57f05f301d0a249d0b62507bdf9c6ff2acf704128db894ab03","status":200}
+{"ts":1795948815550,"event":"open","label":"e-2","channelId":"0xe44f75794155effa78d84d77d3b5400c508c648da24cd76f3395157493e664d5","status":200}
+{"ts":1795948821358,"event":"crash-restart","killedAtMs":1795948820083,"downAtMs":1795948820102,"upAtMs":1795948821358,"lastStatus":[200,200,200],"ch":{"0x1f0b6fad03072c57f05f301d0a249d0b62507bdf9c6ff2acf704128db894ab03":"10000","0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461":"10000","0xe44f75794155effa78d84d77d3b5400c508c648da24cd76f3395157493e664d5":"10000"}}
+{"ts":1795948897738,"event":"scenario-end","durationS":84}

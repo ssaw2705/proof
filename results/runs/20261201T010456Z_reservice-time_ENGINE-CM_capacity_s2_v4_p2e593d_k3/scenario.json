@@ -1,0 +1,56 @@
+{
+  "scenario": "reservice-time",
+  "d": 1796088015,
+  "roles": [
+    {
+      "role": "chaser",
+      "idx": 0,
+      "label": "t-3",
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "payer": "0xe0775a3e80cDcA139203344B8C1b0f96cA6009b8"
+    },
+    {
+      "role": "victim",
+      "idx": 0,
+      "label": "t-5",
+      "channelId": "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3",
+      "payer": "0x6FC1Ae7145606A28423C7850f8cE426ec537ea57"
+    },
+    {
+      "role": "victim",
+      "idx": 1,
+      "label": "t-1",
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "payer": "0xE9677A16a098E7cbaa1875010596B228fDf08D52"
+    },
+    {
+      "role": "victim",
+      "idx": 2,
+      "label": "t-6",
+      "channelId": "0xaa244166a67366990d1b08bc609725151e07293c15569140e4045915c5bf2d4b",
+      "payer": "0x3975ECE39684C2288AcA6cC7a85ee44d6e05dc15"
+    },
+    {
+      "role": "victim",
+      "idx": 3,
+      "label": "t-4",
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "payer": "0xfF431F328973e76cd84ffd425bf84f0B2E5F142A"
+    },
+    {
+      "role": "victim",
+      "idx": 4,
+      "label": "t-0",
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "payer": "0x019cAe829E4c418188d84363B5a861E9c81dE51d"
+    },
+    {
+      "role": "victim",
+      "idx": 5,
+      "label": "t-2",
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "payer": "0x75e15F8f878d85584d2ad2858b8B99222089cA84"
+    }
+  ],
+  "durationS": 998
+}

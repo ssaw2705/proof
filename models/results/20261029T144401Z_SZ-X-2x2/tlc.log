@@ -1,0 +1,47 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 126 and seed 3498563421203657994 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 30168] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Batch-\x402guard\models\results\20261029T144401Z_SZ-X-2x2\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-29 21:44:02)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-29 21:44:02.
+Progress(10) at 2026-10-29 21:44:05: 809,597 states generated (809,597 s/min), 351,754 distinct states found (351,754 ds/min), 235,739 states left on queue.
+Progress(14) at 2026-10-29 21:45:05: 16,066,319 states generated (15,256,722 s/min), 7,367,175 distinct states found (7,015,421 ds/min), 3,996,585 states left on queue.
+Progress(15) at 2026-10-29 21:46:05: 29,764,748 states generated (13,698,429 s/min), 13,809,681 distinct states found (6,442,506 ds/min), 6,994,259 states left on queue.
+Progress(15) at 2026-10-29 21:47:05: 43,147,527 states generated (13,382,779 s/min), 20,236,095 distinct states found (6,426,414 ds/min), 9,732,175 states left on queue.
+Progress(16) at 2026-10-29 21:48:05: 56,770,287 states generated (13,622,760 s/min), 26,544,368 distinct states found (6,308,273 ds/min), 12,423,047 states left on queue.
+Progress(16) at 2026-10-29 21:49:05: 69,792,006 states generated (13,021,719 s/min), 32,778,704 distinct states found (6,234,336 ds/min), 14,953,375 states left on queue.
+Progress(16) at 2026-10-29 21:50:05: 83,345,337 states generated (13,553,331 s/min), 39,002,401 distinct states found (6,223,697 ds/min), 17,385,705 states left on queue.
+Progress(17) at 2026-10-29 21:51:05: 96,515,879 states generated (13,170,542 s/min), 45,013,919 distinct states found (6,011,518 ds/min), 19,511,458 states left on queue.
+Progress(17) at 2026-10-29 21:52:05: 109,460,746 states generated (12,944,867 s/min), 51,192,789 distinct states found (6,178,870 ds/min), 21,693,820 states left on queue.
+Progress(17) at 2026-10-29 21:53:05: 123,242,219 states generated (13,781,473 s/min), 57,472,128 distinct states found (6,279,339 ds/min), 24,069,384 states left on queue.
+Progress(17) at 2026-10-29 21:54:05: 136,760,180 states generated (13,517,961 s/min), 63,552,372 distinct states found (6,080,244 ds/min), 26,212,817 states left on queue.
+Progress(18) at 2026-10-29 21:55:05: 148,933,774 states generated (12,173,594 s/min), 68,679,217 distinct states found (5,126,845 ds/min), 27,825,314 states left on queue.
+Progress(18) at 2026-10-29 21:56:05: 158,220,257 states generated (9,286,483 s/min), 72,864,124 distinct states found (4,184,907 ds/min), 28,727,894 states left on queue.
+Progress(18) at 2026-10-29 21:57:05: 167,853,358 states generated (9,633,101 s/min), 77,482,489 distinct states found (4,618,365 ds/min), 30,206,740 states left on queue.
+Progress(18) at 2026-10-29 21:58:05: 177,744,255 states generated (9,890,897 s/min), 82,099,425 distinct states found (4,616,936 ds/min), 31,542,044 states left on queue.
+Progress(18) at 2026-10-29 21:59:05: 188,106,060 states generated (10,361,805 s/min), 86,619,254 distinct states found (4,519,829 ds/min), 32,967,425 states left on queue.
+Progress(18) at 2026-10-29 22:00:05: 198,308,682 states generated (10,202,622 s/min), 90,945,564 distinct states found (4,326,310 ds/min), 34,161,670 states left on queue.
+Progress(18) at 2026-10-29 22:01:05: 208,706,210 states generated (10,397,528 s/min), 95,529,511 distinct states found (4,583,947 ds/min), 35,468,078 states left on queue.
+Progress(18) at 2026-10-29 22:02:05: 219,157,639 states generated (10,451,429 s/min), 99,820,880 distinct states found (4,291,369 ds/min), 36,543,507 states left on queue.
+Progress(18) at 2026-10-29 22:03:05: 229,973,346 states generated (10,815,707 s/min), 104,175,815 distinct states found (4,354,935 ds/min), 37,509,774 states left on queue.
+Progress(19) at 2026-10-29 22:04:05: 239,631,383 states generated (9,658,037 s/min), 108,247,969 distinct states found (4,072,154 ds/min), 38,323,661 states left on queue.
+Progress(19) at 2026-10-29 22:05:05: 248,436,905 states generated (8,805,522 s/min), 112,469,188 distinct states found (4,221,219 ds/min), 39,157,635 states left on queue.
+Progress(19) at 2026-10-29 22:06:05: 257,973,545 states generated (9,536,640 s/min), 116,817,341 distinct states found (4,348,153 ds/min), 40,215,451 states left on queue.
+Progress(19) at 2026-10-29 22:07:05: 268,216,956 states generated (10,243,411 s/min), 121,632,261 distinct states found (4,814,920 ds/min), 41,408,787 states left on queue.
+Progress(19) at 2026-10-29 22:08:05: 278,743,477 states generated (10,526,521 s/min), 126,283,395 distinct states found (4,651,134 ds/min), 42,346,609 states left on queue.
+Progress(19) at 2026-10-29 22:09:05: 289,837,601 states generated (11,094,124 s/min), 130,770,738 distinct states found (4,487,343 ds/min), 43,461,578 states left on queue.
+Progress(19) at 2026-10-29 22:10:05: 299,795,003 states generated (9,957,402 s/min), 134,815,285 distinct states found (4,044,547 ds/min), 44,192,054 states left on queue.
+Progress(19) at 2026-10-29 22:11:05: 310,252,394 states generated (10,457,391 s/min), 139,233,235 distinct states found (4,417,950 ds/min), 45,250,313 states left on queue.
+Progress(19) at 2026-10-29 22:12:05: 315,512,085 states generated (5,259,691 s/min), 141,440,245 distinct states found (2,207,010 ds/min), 45,699,579 states left on queue.
+Progress(19) at 2026-10-29 22:13:05: 326,554,917 states generated (11,042,832 s/min), 145,720,472 distinct states found (4,280,227 ds/min), 46,357,942 states left on queue.
+
+[run.py] TLC stopped after 30 min: over budget

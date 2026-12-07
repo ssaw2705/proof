@@ -1,0 +1,9 @@
+{"ts":1795946642033,"event":"scenario-start","spec":{"scenario":"recovery","config":"ENGINE:CM-noR","profile":"capacity","seed":2,"params":{"accounts":64},"env":{"XG_B":"3"},"tag":"v3"}}
+{"ts":1795946644289,"event":"open","label":"r-0","channelId":"0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4","status":200}
+{"ts":1795946644297,"event":"open","label":"r-1","channelId":"0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065","status":200}
+{"ts":1795946644313,"event":"open","label":"r-2","channelId":"0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d","status":200}
+{"ts":1795946651732,"event":"snapshot","path":"store-snapshot","ch":{"0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065":"6000","0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4":"6000","0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d":"6000"}}
+{"ts":1795946659092,"event":"before-crash","ch":{"0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065":"11000","0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4":"11000","0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d":"11000"}}
+{"ts":1795946700806,"event":"claim-sent","sentAtMs":1795946700686,"idx":0}
+{"ts":1795946702376,"event":"rollback-restart","killedAtMs":1795946700806,"downAtMs":1795946700832,"upAtMs":1795946702376,"lateAfterMs":1795946735686,"ch":{"0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065":"6000","0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4":"6000","0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d":"6000"}}
+{"ts":1795946835875,"event":"scenario-end","durationS":194}

@@ -1,0 +1,302 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47591103",
+  "endBlock": "47591713",
+  "tStar": 1796582319000,
+  "H": 1796582319000,
+  "thetaLateMs": 600000,
+  "tsSlackMs": 2000,
+  "nObligations": 2333,
+  "totalObligated": "2333000",
+  "totals": {
+    "C": "1554000",
+    "C_trễ": "763000",
+    "F": "0",
+    "L_rút": "0",
+    "L_hoàn": "0",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "16000",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [
+    {
+      "channelId": "0x192a810abcb887b57cc70624deb123ab718c6d556fa5a2e8d1d2b2fa2f578de8",
+      "claimed": "1000",
+      "allocated": "1000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x1c0c3a67643d521aca9fb1d6848daec2eb277a01ab6c15e84e5bd45546d66479",
+      "claimed": "1000",
+      "allocated": "1000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x44d1ff53ca91dd46b4972cd0cd5c32f382262cb15fd745a21f2ff14c744dabf4",
+      "claimed": "20000",
+      "allocated": "20000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "claimed": "44000",
+      "allocated": "44000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x65d6bd9393e9493adaefa6f906a828ebb2ad3ac238cd94f92d08f76062e2efa9",
+      "claimed": "1000",
+      "allocated": "1000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3",
+      "claimed": "321000",
+      "allocated": "321000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8d175e2d43eedd7e0a55f6fbdf2ad23710023d718dad188da728ad1cdb952bde",
+      "claimed": "1000",
+      "allocated": "1000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8fdc69bf87c1dad92e36611231afe526f5becf707690b3684affe88e1422384e",
+      "claimed": "321000",
+      "allocated": "321000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "claimed": "322000",
+      "allocated": "322000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xaa244166a67366990d1b08bc609725151e07293c15569140e4045915c5bf2d4b",
+      "claimed": "321000",
+      "allocated": "321000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "claimed": "321000",
+      "allocated": "321000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "claimed": "321000",
+      "allocated": "321000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "claimed": "322000",
+      "allocated": "322000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    }
+  ],
+  "epochs": {
+    "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xaa244166a67366990d1b08bc609725151e07293c15569140e4045915c5bf2d4b": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x1c0c3a67643d521aca9fb1d6848daec2eb277a01ab6c15e84e5bd45546d66479": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x192a810abcb887b57cc70624deb123ab718c6d556fa5a2e8d1d2b2fa2f578de8": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x8fdc69bf87c1dad92e36611231afe526f5becf707690b3684affe88e1422384e": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x8d175e2d43eedd7e0a55f6fbdf2ad23710023d718dad188da728ad1cdb952bde": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x65d6bd9393e9493adaefa6f906a828ebb2ad3ac238cd94f92d08f76062e2efa9": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x44d1ff53ca91dd46b4972cd0cd5c32f382262cb15fd745a21f2ff14c744dabf4": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "321000"
+    },
+    {
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "322000"
+    },
+    {
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "known": true,
+      "balance": "44000",
+      "totalClaimed": "44000"
+    },
+    {
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "322000"
+    },
+    {
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "321000"
+    },
+    {
+      "channelId": "0xaa244166a67366990d1b08bc609725151e07293c15569140e4045915c5bf2d4b",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "321000"
+    },
+    {
+      "channelId": "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "321000"
+    },
+    {
+      "channelId": "0x1c0c3a67643d521aca9fb1d6848daec2eb277a01ab6c15e84e5bd45546d66479",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "1000"
+    },
+    {
+      "channelId": "0x192a810abcb887b57cc70624deb123ab718c6d556fa5a2e8d1d2b2fa2f578de8",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "1000"
+    },
+    {
+      "channelId": "0x8fdc69bf87c1dad92e36611231afe526f5becf707690b3684affe88e1422384e",
+      "known": true,
+      "balance": "600000",
+      "totalClaimed": "321000"
+    },
+    {
+      "channelId": "0x8d175e2d43eedd7e0a55f6fbdf2ad23710023d718dad188da728ad1cdb952bde",
+      "known": true,
+      "balance": "10000",
+      "totalClaimed": "1000"
+    },
+    {
+      "channelId": "0x65d6bd9393e9493adaefa6f906a828ebb2ad3ac238cd94f92d08f76062e2efa9",
+      "known": true,
+      "balance": "10000",
+      "totalClaimed": "1000"
+    },
+    {
+      "channelId": "0x44d1ff53ca91dd46b4972cd0cd5c32f382262cb15fd745a21f2ff14c744dabf4",
+      "known": true,
+      "balance": "40000",
+      "totalClaimed": "20000"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 16,
+    "Claimed": 77,
+    "WithdrawInitiated": 1,
+    "WithdrawFinalized": 1
+  },
+  "transactionMetadata": {
+    "source": "chain-events.jsonl",
+    "eventfulTransactions": 57,
+    "receiptGasAvailable": false,
+    "revertedEventlessTransactionsIncluded": false
+  }
+}

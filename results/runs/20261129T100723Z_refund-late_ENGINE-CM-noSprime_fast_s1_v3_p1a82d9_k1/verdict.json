@@ -1,0 +1,139 @@
+{
+  "id": "20261129T100723Z_refund-late_ENGINE-CM-noSprime_fast_s1_v3_p1a82d9_k1",
+  "scenario": "refund-late",
+  "config": "ENGINE:CM-noSprime",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+    "accounts": 64
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 10,
+    "g4Definition": "L_eff",
+    "g4Holds": true,
+    "lEffMaxMs": null,
+    "lEffMedianMs": null,
+    "g4EnvMaxMs": null,
+    "tauDeclS": 5,
+    "tauMaxMs": 667,
+    "tauHolds": true
+  },
+  "classification": "in-assumption",
+  "claimTiming": [],
+  "withdrawalTiming": [
+    {
+      "channelId": "0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461",
+      "tx": "0x317eda0aa4f8cc6c0cf9b56fba5790c0f9a380c2f9d54b3f7c7941b2b3b1d23e",
+      "logIndex": 0,
+      "block": "47591106",
+      "h": "47591106",
+      "blockTs": 1795946858,
+      "seenAtMs": 1795946858667,
+      "tauObsMs": 667
+    }
+  ],
+  "deadline": [
+    {
+      "channelId": "0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461",
+      "role": "victim",
+      "tw": 1795946858,
+      "d": 1795947758,
+      "tf": 1795947760,
+      "w": "5000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    }
+  ],
+  "p2Violations": 0,
+  "withdrawals": 1,
+  "exposedAtTwChannels": 0,
+  "exposedUnpaidAtFinalize": "0",
+  "oracle": {
+    "totals": {
+      "C": "0",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "0",
+      "L_hoàn": "5000",
+      "L_chứng_cứ": "0",
+      "L_khác": "0",
+      "Q": "0",
+      "Z": "0"
+    },
+    "totalObligated": "5000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "5000",
+  "forfeited": "0",
+  "lossInclForfeit": "5000",
+  "clientLedger": {
+    "served": 5,
+    "committed": 5,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": {
+    "requests": [
+      {
+        "success": false,
+        "errorReason": "Refund failed: relay_withheld",
+        "amount": "5000"
+      }
+    ],
+    "gate": [
+      {
+        "ok": true,
+        "reason": null,
+        "detail": {
+          "r": "5000",
+          "ceiling": "5000",
+          "balS": "10000",
+          "ch": "5000",
+          "w": "5000"
+        }
+      }
+    ],
+    "withheld": 1,
+    "lateRelay": "success",
+    "refunded": [
+      {
+        "tx": "0x758f7763c28df01f13494ff54430423442184dfcb66ecbb7de3db8d3a9ab0499",
+        "amount": "5000",
+        "ts": 1795947762
+      }
+    ]
+  },
+  "requests": {
+    "victim": {
+      "sent": 5,
+      "ok": 5,
+      "rejected": 0,
+      "errors": 0
+    }
+  },
+  "gateRejects": {},
+  "claims": {
+    "submitted": 0,
+    "succeeded": 0,
+    "failures": {},
+    "txs": 0,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "0",
+    "gasWei": "0",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

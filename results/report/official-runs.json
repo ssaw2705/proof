@@ -1,0 +1,5517 @@
+[
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "mode": "pair",
+   "stagS": 115
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T144346Z_bind_ENGINE-CM_capacity_s1_v4_p1e4146_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "mode": "pair",
+   "stagS": 115
+  },
+  "env": {},
+  "config": "ENGINE:CM-noBind",
+  "seed": 1,
+  "run": "20261130T144346Z_bind_ENGINE-CM-noBind_capacity_s1_v4_p1e4146_k2",
+  "classification": "in-assumption",
+  "p2": 4,
+  "loss": "4000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "mode": "pair",
+   "stagS": 115
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T144346Z_bind_ENGINE-CM_capacity_s2_v4_p1e4146_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "mode": "pair",
+   "stagS": 115
+  },
+  "env": {},
+  "config": "ENGINE:CM-noBind",
+  "seed": 2,
+  "run": "20261130T150614Z_bind_ENGINE-CM-noBind_capacity_s2_v4_p1e4146_k2",
+  "classification": "in-assumption",
+  "p2": 3,
+  "loss": "3000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "mode": "edge",
+   "k": 12,
+   "stagS": 20
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T150614Z_bind_ENGINE-CM_fast_s1_v4_p65e175_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "mode": "edge",
+   "k": 12,
+   "stagS": 20
+  },
+  "env": {},
+  "config": "ENGINE:CM-noDelta",
+  "seed": 1,
+  "run": "20261130T150614Z_bind_ENGINE-CM-noDelta_fast_s1_v4_p65e175_k3",
+  "classification": "in-assumption",
+  "p2": 5,
+  "loss": "5000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "mode": "edge",
+   "k": 12,
+   "stagS": 20
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T152642Z_bind_ENGINE-CM_fast_s2_v4_p65e175_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "bind",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "mode": "edge",
+   "k": 12,
+   "stagS": 20
+  },
+  "env": {},
+  "config": "ENGINE:CM-noDelta",
+  "seed": 2,
+  "run": "20261130T152645Z_bind_ENGINE-CM-noDelta_fast_s2_v4_p65e175_k3",
+  "classification": "in-assumption",
+  "p2": 5,
+  "loss": "5000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "outage",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "outS": 930
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261130T152845Z_outage_B1_fast_s1_v4_pf9048a_k2",
+  "classification": "out-of-assumption",
+  "p2": 3,
+  "loss": "9000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "outage",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "outS": 300
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261130T154658Z_outage_B1_fast_s1_v4_pa0694a_k1",
+  "classification": "out-of-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "outage",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "outS": 930
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261130T154716Z_outage_B1_fast_s2_v4_pf9048a_k3",
+  "classification": "out-of-assumption",
+  "p2": 3,
+  "loss": "9000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "outage",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "outS": 300
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261130T154808Z_outage_B1_fast_s2_v4_pa0694a_k2",
+  "classification": "out-of-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 1,
+  "run": "20261130T160537Z_xclass_ENGINE-B4_fast_s1_v4_p3f2f88_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "11000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 1,
+  "run": "20261130T160623Z_xclass_ENGINE-B4q_fast_s1_v4_p3f2f88_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "13000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q-ctx",
+  "seed": 1,
+  "run": "20261130T160643Z_xclass_ENGINE-B4q-ctx_fast_s1_v4_p3f2f88_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T161516Z_xclass_ENGINE-CM_fast_s1_v4_p3f2f88_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "3000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 1,
+  "run": "20261130T161604Z_xclass_ENGINE-CM-E2_fast_s1_v4_p3f2f88_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 1,
+  "run": "20261130T161626Z_xclass_ENGINE-B4_fast_s1_v4_pa19b10_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "54000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 1,
+  "run": "20261130T162459Z_xclass_ENGINE-B4q_fast_s1_v4_pa19b10_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "63000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q-ctx",
+  "seed": 1,
+  "run": "20261130T162545Z_xclass_ENGINE-B4q-ctx_fast_s1_v4_pa19b10_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "22000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T162623Z_xclass_ENGINE-CM_fast_s1_v4_pa19b10_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "40000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 1,
+  "run": "20261130T163455Z_xclass_ENGINE-CM-E2_fast_s1_v4_pa19b10_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "40000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 2,
+  "run": "20261130T163537Z_xclass_ENGINE-B4_fast_s2_v4_p3f2f88_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 2,
+  "run": "20261130T163618Z_xclass_ENGINE-B4q_fast_s2_v4_p3f2f88_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "9000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q-ctx",
+  "seed": 2,
+  "run": "20261130T164448Z_xclass_ENGINE-B4q-ctx_fast_s2_v4_p3f2f88_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T164516Z_xclass_ENGINE-CM_fast_s2_v4_p3f2f88_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "12000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 2,
+  "run": "20261130T164559Z_xclass_ENGINE-CM-E2_fast_s2_v4_p3f2f88_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "20000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 2,
+  "run": "20261130T165428Z_xclass_ENGINE-B4_fast_s2_v4_pa19b10_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 2,
+  "run": "20261130T165452Z_xclass_ENGINE-B4q_fast_s2_v4_pa19b10_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "70000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:B4q-ctx",
+  "seed": 2,
+  "run": "20261130T165541Z_xclass_ENGINE-B4q-ctx_fast_s2_v4_pa19b10_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "42000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T170422Z_xclass_ENGINE-CM_fast_s2_v4_pa19b10_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "55000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 2,
+  "run": "20261130T170444Z_xclass_ENGINE-CM-E2_fast_s2_v4_pa19b10_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "60000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261130T170536Z_mixed_B1_fast_s1_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 5,
+  "loss": "112000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261130T171419Z_mixed_ENGINE-B5_fast_s1_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T171439Z_mixed_ENGINE-CM_fast_s1_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261130T172424Z_mixed_B1_fast_s2_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 8,
+  "loss": "185000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261130T173313Z_mixed_ENGINE-B5_fast_s2_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T173336Z_mixed_ENGINE-CM_fast_s2_v4_p1a82d9_k3",
+  "classification": "out-of-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 3,
+  "run": "20261130T174351Z_mixed_B1_fast_s3_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 8,
+  "loss": "106000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 3,
+  "run": "20261130T175244Z_mixed_ENGINE-B5_fast_s3_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 3,
+  "run": "20261130T175309Z_mixed_ENGINE-CM_fast_s3_v4_p1a82d9_k3",
+  "classification": "out-of-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 4,
+  "run": "20261130T180322Z_mixed_B1_fast_s4_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 4,
+  "loss": "136000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 4,
+  "run": "20261130T181214Z_mixed_ENGINE-B5_fast_s4_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 4,
+  "run": "20261130T181246Z_mixed_ENGINE-CM_fast_s4_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 5,
+  "run": "20261130T182238Z_mixed_B1_fast_s5_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 10,
+  "loss": "216000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 5,
+  "run": "20261130T183131Z_mixed_ENGINE-B5_fast_s5_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 5,
+  "run": "20261130T183203Z_mixed_ENGINE-CM_fast_s5_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T184208Z_capacity_ENGINE-CM_capacity_s1_v4_p222298_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261130T185102Z_capacity_ENGINE-CM-nocnt_capacity_s1_v4_p222298_k1",
+  "classification": "in-assumption",
+  "p2": 3,
+  "loss": "3000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T185132Z_capacity_ENGINE-CM_capacity_s2_v4_p222298_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 2,
+  "run": "20261130T185912Z_capacity_ENGINE-CM-nocnt_capacity_s2_v4_p222298_k2",
+  "classification": "in-assumption",
+  "p2": 3,
+  "loss": "3000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 101,
+  "run": "20261130T190759Z_reservice-time_ENGINE-CM-per_capacity_s101_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 101,
+  "run": "20261130T190833Z_reservice-time_ENGINE-CM-perM30_capacity_s101_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 101,
+  "run": "20261130T191615Z_reservice-time_ENGINE-CM-perM60_capacity_s101_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM120",
+  "seed": 101,
+  "run": "20261130T192456Z_reservice-time_ENGINE-CM-perM120_capacity_s101_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 102,
+  "run": "20261130T192532Z_reservice-time_ENGINE-CM-per_capacity_s102_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 102,
+  "run": "20261130T193312Z_reservice-time_ENGINE-CM-perM30_capacity_s102_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 102,
+  "run": "20261130T194204Z_reservice-time_ENGINE-CM-perM60_capacity_s102_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM120",
+  "seed": 102,
+  "run": "20261130T194231Z_reservice-time_ENGINE-CM-perM120_capacity_s102_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 101,
+  "run": "20261130T195012Z_burst_ENGINE-CM-per_capacity_s101_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 101,
+  "run": "20261130T195915Z_burst_ENGINE-CM-perM30_capacity_s101_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 101,
+  "run": "20261130T195933Z_burst_ENGINE-CM-perM60_capacity_s101_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM120",
+  "seed": 101,
+  "run": "20261130T200940Z_burst_ENGINE-CM-perM120_capacity_s101_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 102,
+  "run": "20261130T201843Z_burst_ENGINE-CM-per_capacity_s102_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 102,
+  "run": "20261130T201858Z_burst_ENGINE-CM-perM30_capacity_s102_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 102,
+  "run": "20261130T202907Z_burst_ENGINE-CM-perM60_capacity_s102_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM120",
+  "seed": 102,
+  "run": "20261130T203808Z_burst_ENGINE-CM-perM120_capacity_s102_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": true,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 3,
+  "run": "20261130T203825Z_reservice-time_ENGINE-CM_capacity_s3_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 3,
+  "run": "20261130T204832Z_burst_ENGINE-CM_capacity_s3_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 3,
+  "run": "20261130T205526Z_wload_ENGINE-CM_capacity_s3_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 3,
+  "run": "20261130T205735Z_reservice-time_ENGINE-CM-perM60_capacity_s3_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 3,
+  "run": "20261130T210753Z_burst_ENGINE-CM-perM60_capacity_s3_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 3,
+  "run": "20261130T211434Z_wload_ENGINE-CM-perM60_capacity_s3_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 4,
+  "run": "20261130T211451Z_reservice-time_ENGINE-CM_capacity_s4_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 4,
+  "run": "20261130T212721Z_burst_ENGINE-CM_capacity_s4_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 4,
+  "run": "20261130T213148Z_wload_ENGINE-CM_capacity_s4_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 4,
+  "run": "20261130T213401Z_reservice-time_ENGINE-CM-perM60_capacity_s4_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 4,
+  "run": "20261130T214648Z_burst_ENGINE-CM-perM60_capacity_s4_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM60",
+  "seed": 4,
+  "run": "20261130T215057Z_wload_ENGINE-CM-perM60_capacity_s4_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 3,
+  "run": "20261130T215112Z_reservice-time_ENGINE-CM-per_capacity_s3_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 3,
+  "run": "20261130T220613Z_burst_ENGINE-CM-per_capacity_s3_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 3,
+  "run": "20261130T220808Z_reservice-time_B1_capacity_s3_v4_p1a82d9_k3",
+  "classification": "inconclusive",
+  "p2": 1,
+  "loss": "8000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 3,
+  "run": "20261130T221023Z_burst_B1_capacity_s3_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 2,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 3,
+  "run": "20261130T222507Z_reservice-time_ENGINE-B5_capacity_s3_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 3,
+  "run": "20261130T222536Z_burst_ENGINE-B5_capacity_s3_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 4,
+  "run": "20261130T222948Z_reservice-time_ENGINE-CM-per_capacity_s4_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 4,
+  "run": "20261130T224206Z_burst_ENGINE-CM-per_capacity_s4_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 4,
+  "run": "20261130T224501Z_reservice-time_B1_capacity_s4_v4_p1a82d9_k2",
+  "classification": "inconclusive",
+  "p2": 1,
+  "loss": "8000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 4,
+  "run": "20261130T224645Z_burst_B1_capacity_s4_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 2,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 4,
+  "run": "20261130T230127Z_reservice-time_ENGINE-B5_capacity_s4_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 4,
+  "run": "20261130T230158Z_burst_ENGINE-B5_capacity_s4_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T230612Z_reservice-time_ENGINE-CM_capacity_s1_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 1,
+  "run": "20261130T231824Z_reservice-time_ENGINE-CM-per_capacity_s1_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 1,
+  "run": "20261130T232120Z_reservice-time_ENGINE-CM-edf_capacity_s1_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261130T232308Z_reservice-time_ENGINE-B5_capacity_s1_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261130T233520Z_reservice-time_B1_capacity_s1_v4_p1a82d9_k3",
+  "classification": "inconclusive",
+  "p2": 1,
+  "loss": "8000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261130T233817Z_burst_ENGINE-CM_capacity_s1_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 1,
+  "run": "20261130T234002Z_burst_ENGINE-CM-per_capacity_s1_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261130T235215Z_burst_ENGINE-B5_capacity_s1_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261130T235742Z_reservice-time_ENGINE-CM_capacity_s2_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 2,
+  "run": "20261130T235924Z_reservice-time_ENGINE-CM-per_capacity_s2_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 2,
+  "run": "20261201T001138Z_reservice-time_ENGINE-CM-edf_capacity_s2_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261201T001438Z_reservice-time_ENGINE-B5_capacity_s2_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261201T001619Z_reservice-time_B1_capacity_s2_v4_p1a82d9_k1",
+  "classification": "inconclusive",
+  "p2": 1,
+  "loss": "8000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261201T002834Z_burst_ENGINE-CM_capacity_s2_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 2,
+  "run": "20261201T003135Z_burst_ENGINE-CM-per_capacity_s2_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261201T003315Z_burst_ENGINE-B5_capacity_s2_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261201T004757Z_reservice-time_ENGINE-CM_capacity_s1_v4_p2e593d_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 1,
+  "run": "20261201T005100Z_reservice-time_ENGINE-CM-per_capacity_s1_v4_p2e593d_k2",
+  "classification": "in-assumption",
+  "p2": 5,
+  "loss": "5000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261201T005240Z_reservice-time_ENGINE-B5_capacity_s1_v4_p2e593d_k1",
+  "classification": "inconclusive",
+  "p2": 3,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261201T010456Z_reservice-time_ENGINE-CM_capacity_s2_v4_p2e593d_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-per",
+  "seed": 2,
+  "run": "20261201T010757Z_reservice-time_ENGINE-CM-per_capacity_s2_v4_p2e593d_k2",
+  "classification": "in-assumption",
+  "p2": 5,
+  "loss": "5000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261201T010940Z_reservice-time_ENGINE-B5_capacity_s2_v4_p2e593d_k1",
+  "classification": "inconclusive",
+  "p2": 3,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "stress",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261201T012151Z_reservice-time_ENGINE-CM_stress_s1_v4_p1a82d9_k3",
+  "classification": "out-of-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "83ba0a7dedc563a3eff7067c0fe64fab85b7b878",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 3,
+  "run": "20261202T004025Z_reservice-time_ENGINE-CM-perM30_capacity_s3_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "738d5ac7be54a8066ae072b6d3815105f228fa8e",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 3,
+  "run": "20261202T004025Z_burst_ENGINE-CM-perM30_capacity_s3_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "738d5ac7be54a8066ae072b6d3815105f228fa8e",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 3,
+  "run": "20261202T004025Z_wload_ENGINE-CM-perM30_capacity_s3_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "738d5ac7be54a8066ae072b6d3815105f228fa8e",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 4,
+  "run": "20261202T005819Z_reservice-time_ENGINE-CM-perM30_capacity_s4_v4_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "738d5ac7be54a8066ae072b6d3815105f228fa8e",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 4,
+  "run": "20261202T010038Z_burst_ENGINE-CM-perM30_capacity_s4_v4_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "738d5ac7be54a8066ae072b6d3815105f228fa8e",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v4",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-perM30",
+  "seed": 4,
+  "run": "20261202T010038Z_wload_ENGINE-CM-perM30_capacity_s4_v4_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "738d5ac7be54a8066ae072b6d3815105f228fa8e",
+  "mechanismsSha256": "d92dd33ce28738f16e632bf8805840b9658f0e1789dcb663935a4ff9ac53730a",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 20
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T070726Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_pe38327_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 26
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T070726Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_p02e18b_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 30
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T072436Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_pe0ced6_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 31
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T072438Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_p04f46a_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 32
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T072440Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_pcda32e_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 33
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T074131Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_pa07b51_k1",
+  "classification": "in-assumption",
+  "p2": 2,
+  "loss": "2000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "n": 40
+  },
+  "env": {},
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261129T074134Z_capacity_ENGINE-CM-nocnt_capacity_s1_v3_pb75453_k2",
+  "classification": "in-assumption",
+  "p2": 9,
+  "loss": "9000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T074135Z_reservice-amt_ENGINE-CM_capacity_s1_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 1,
+  "run": "20261129T075829Z_reservice-amt_ENGINE-CM-edf_capacity_s1_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261129T075831Z_reservice-amt_ENGINE-B5_capacity_s1_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T081524Z_reservice-amt_ENGINE-CM_capacity_s1_v3_p2e593d_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 1,
+  "run": "20261129T083216Z_reservice-amt_ENGINE-CM-edf_capacity_s1_v3_p2e593d_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261129T083218Z_reservice-amt_ENGINE-B5_capacity_s1_v3_p2e593d_k1",
+  "classification": "in-assumption",
+  "p2": 3,
+  "loss": "1000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T083219Z_reservice-amt_ENGINE-CM_capacity_s2_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 2,
+  "run": "20261129T084910Z_reservice-amt_ENGINE-CM-edf_capacity_s2_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261129T084911Z_reservice-amt_ENGINE-B5_capacity_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T090607Z_reservice-amt_ENGINE-CM_capacity_s2_v3_p2e593d_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 2,
+  "run": "20261129T092257Z_reservice-amt_ENGINE-CM-edf_capacity_s2_v3_p2e593d_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-amt",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261129T092258Z_reservice-amt_ENGINE-B5_capacity_s2_v3_p2e593d_k3",
+  "classification": "in-assumption",
+  "p2": 3,
+  "loss": "1000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T092300Z_reservice-time_ENGINE-CM_capacity_s1_v3_p0ec9cd_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 1,
+  "run": "20261129T093950Z_reservice-time_ENGINE-CM-edf_capacity_s1_v3_p0ec9cd_k3",
+  "classification": "in-assumption",
+  "p2": 2,
+  "loss": "2000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T093953Z_reservice-time_ENGINE-CM_capacity_s2_v3_p0ec9cd_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "env": {},
+  "config": "ENGINE:CM-edf",
+  "seed": 2,
+  "run": "20261129T093954Z_reservice-time_ENGINE-CM-edf_capacity_s2_v3_p0ec9cd_k1",
+  "classification": "in-assumption",
+  "p2": 2,
+  "loss": "2000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "recovery",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T095648Z_recovery_ENGINE-CM_capacity_s1_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "recovery",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "config": "ENGINE:CM-noR",
+  "seed": 1,
+  "run": "20261129T095649Z_recovery_ENGINE-CM-noR_capacity_s1_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "15000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "recovery",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "config": "B1",
+  "seed": 1,
+  "run": "20261129T100017Z_recovery_B1_capacity_s1_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "15000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "recovery",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T100020Z_recovery_ENGINE-CM_capacity_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "recovery",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "config": "ENGINE:CM-noR",
+  "seed": 2,
+  "run": "20261129T100348Z_recovery_ENGINE-CM-noR_capacity_s2_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "15000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "recovery",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "config": "B1",
+  "seed": 2,
+  "run": "20261129T100351Z_recovery_B1_capacity_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "15000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "refund-late",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T100718Z_refund-late_ENGINE-CM_fast_s1_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "refund-late",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "config": "ENGINE:CM-noSprime",
+  "seed": 1,
+  "run": "20261129T100723Z_refund-late_ENGINE-CM-noSprime_fast_s1_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "5000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "refund-late",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T102341Z_refund-late_ENGINE-CM_fast_s2_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "refund-late",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "config": "ENGINE:CM-noSprime",
+  "seed": 2,
+  "run": "20261129T102345Z_refund-late_ENGINE-CM-noSprime_fast_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "5000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "crash-e",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T104001Z_crash-e_ENGINE-CM_fast_s1_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "crash-e",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-noE",
+  "seed": 1,
+  "run": "20261129T104012Z_crash-e_ENGINE-CM-noE_fast_s1_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "24000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "crash-e",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T104140Z_crash-e_ENGINE-CM_fast_s2_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "crash-e",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-noE",
+  "seed": 2,
+  "run": "20261129T104150Z_crash-e_ENGINE-CM-noE_fast_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "24000",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261129T104319Z_benign_B1_fast_s1_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B2",
+  "seed": 1,
+  "run": "20261129T104331Z_benign_ENGINE-B2_fast_s1_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261129T104631Z_benign_ENGINE-B5_fast_s1_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T104652Z_benign_ENGINE-CM_fast_s1_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261129T104702Z_benign_B1_fast_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B2",
+  "seed": 2,
+  "run": "20261129T105007Z_benign_ENGINE-B2_fast_s2_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261129T105023Z_benign_ENGINE-B5_fast_s2_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T105034Z_benign_ENGINE-CM_fast_s2_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 3,
+  "run": "20261129T105338Z_benign_B1_fast_s3_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B2",
+  "seed": 3,
+  "run": "20261129T105354Z_benign_ENGINE-B2_fast_s3_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 3,
+  "run": "20261129T105407Z_benign_ENGINE-B5_fast_s3_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 3,
+  "run": "20261129T105713Z_benign_ENGINE-CM_fast_s3_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 4,
+  "run": "20261129T105726Z_benign_B1_fast_s4_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B2",
+  "seed": 4,
+  "run": "20261129T105739Z_benign_ENGINE-B2_fast_s4_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 4,
+  "run": "20261129T110045Z_benign_ENGINE-B5_fast_s4_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 4,
+  "run": "20261129T110100Z_benign_ENGINE-CM_fast_s4_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 5,
+  "run": "20261129T110112Z_benign_B1_fast_s5_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B2",
+  "seed": 5,
+  "run": "20261129T110418Z_benign_ENGINE-B2_fast_s5_v3_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 5,
+  "run": "20261129T110435Z_benign_ENGINE-B5_fast_s5_v3_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "benign",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 5,
+  "run": "20261129T110446Z_benign_ENGINE-CM_fast_s5_v3_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-60IP1M6",
+  "gitHead": "9faae306673e379c9411e543134e38f78e2e516c",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261129T122909Z_xclass_B1_fast_s1_v3_p869098_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "B3a",
+  "seed": 1,
+  "run": "20261129T122909Z_xclass_B3a_fast_s1_v3_p869098_k2",
+  "classification": "out-of-assumption",
+  "p2": 0,
+  "loss": "70000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B3b",
+  "seed": 1,
+  "run": "20261129T122909Z_xclass_ENGINE-B3b_fast_s1_v3_p869098_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "70000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 1,
+  "run": "20261129T123645Z_xclass_ENGINE-B4_fast_s1_v3_p869098_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "1000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 1,
+  "run": "20261129T123648Z_xclass_ENGINE-B4q_fast_s1_v3_p869098_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261129T123648Z_xclass_ENGINE-B5_fast_s1_v3_p869098_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T124422Z_xclass_ENGINE-CM_fast_s1_v3_p869098_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "4000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 1,
+  "run": "20261129T124423Z_xclass_ENGINE-CM-E2_fast_s1_v3_p869098_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 1,
+  "run": "20261129T124425Z_xclass_B1_fast_s1_v3_p5542a5_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "120000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "B3a",
+  "seed": 1,
+  "run": "20261129T125157Z_xclass_B3a_fast_s1_v3_p5542a5_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "200000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B3b",
+  "seed": 1,
+  "run": "20261129T125159Z_xclass_ENGINE-B3b_fast_s1_v3_p5542a5_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "222000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 1,
+  "run": "20261129T125212Z_xclass_ENGINE-B4_fast_s1_v3_p5542a5_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 1,
+  "run": "20261129T125945Z_xclass_ENGINE-B4q_fast_s1_v3_p5542a5_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261129T125946Z_xclass_ENGINE-B5_fast_s1_v3_p5542a5_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T130002Z_xclass_ENGINE-CM_fast_s1_v3_p5542a5_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 1,
+  "run": "20261129T130732Z_xclass_ENGINE-CM-E2_fast_s1_v3_p5542a5_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "60000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261129T130734Z_xclass_B1_fast_s2_v3_p869098_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "B3a",
+  "seed": 2,
+  "run": "20261129T130749Z_xclass_B3a_fast_s2_v3_p869098_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "10000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B3b",
+  "seed": 2,
+  "run": "20261129T131510Z_xclass_ENGINE-B3b_fast_s2_v3_p869098_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "60000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 2,
+  "run": "20261129T131522Z_xclass_ENGINE-B4_fast_s2_v3_p869098_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "1000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 2,
+  "run": "20261129T131527Z_xclass_ENGINE-B4q_fast_s2_v3_p869098_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "1000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261129T132248Z_xclass_ENGINE-B5_fast_s2_v3_p869098_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "1000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T132300Z_xclass_ENGINE-CM_fast_s2_v3_p869098_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "2000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 2,
+  "run": "20261129T132303Z_xclass_ENGINE-CM-E2_fast_s2_v3_p869098_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "20000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "B1",
+  "seed": 2,
+  "run": "20261129T133024Z_xclass_B1_fast_s2_v3_p5542a5_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "120000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "B3a",
+  "seed": 2,
+  "run": "20261129T133037Z_xclass_B3a_fast_s2_v3_p5542a5_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "80000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B3b",
+  "seed": 2,
+  "run": "20261129T133040Z_xclass_ENGINE-B3b_fast_s2_v3_p5542a5_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "180000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B4",
+  "seed": 2,
+  "run": "20261129T133813Z_xclass_ENGINE-B4_fast_s2_v3_p5542a5_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B4q",
+  "seed": 2,
+  "run": "20261129T133826Z_xclass_ENGINE-B4q_fast_s2_v3_p5542a5_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261129T133829Z_xclass_ENGINE-B5_fast_s2_v3_p5542a5_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T134601Z_xclass_ENGINE-CM_fast_s2_v3_p5542a5_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "36000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 2,
+  "run": "20261129T134614Z_xclass_ENGINE-CM-E2_fast_s2_v3_p5542a5_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "60000",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "kL": 5
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 1,
+  "run": "20261129T155427Z_burst_ENGINE-B5_capacity_s1_v3_p808443_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "kL": 5
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261129T160521Z_burst_ENGINE-CM_capacity_s1_v3_p808443_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "kL": 5
+  },
+  "env": {},
+  "config": "ENGINE:B5",
+  "seed": 2,
+  "run": "20261129T161312Z_burst_ENGINE-B5_capacity_s2_v3_p808443_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v3",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "kL": 5
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261129T161351Z_burst_ENGINE-CM_capacity_s2_v3_p808443_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "DESKTOP-3UDAR72",
+  "gitHead": "3ddaa2c0cb05ce15308c52333a019e893fbd71ca",
+  "mechanismsSha256": "0608e36e6b13ba328e6f5cb2af14b72cb9d9141a9ac5600f1d51cd353b34caaa",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xwithdraw",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261206T181803Z_xwithdraw_ENGINE-CM_capacity_s1_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xwithdraw",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-skipAll",
+  "seed": 1,
+  "run": "20261206T181803Z_xwithdraw_ENGINE-CM-skipAll_capacity_s1_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "10000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xwithdraw",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261206T181803Z_xwithdraw_ENGINE-CM_capacity_s2_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xwithdraw",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-skipAll",
+  "seed": 2,
+  "run": "20261206T183842Z_xwithdraw_ENGINE-CM-skipAll_capacity_s2_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "11000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xwithdraw",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 3,
+  "run": "20261206T183842Z_xwithdraw_ENGINE-CM_capacity_s3_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xwithdraw",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-skipAll",
+  "seed": 3,
+  "run": "20261206T183844Z_xwithdraw_ENGINE-CM-skipAll_capacity_s3_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "11000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261206T185921Z_capacity_ENGINE-CM_capacity_s1_v5_p698769_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-nocnt",
+  "seed": 1,
+  "run": "20261206T185921Z_capacity_ENGINE-CM-nocnt_capacity_s1_v5_p698769_k1",
+  "classification": "in-assumption",
+  "p2": 8,
+  "loss": "8000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261206T185926Z_capacity_ENGINE-CM_capacity_s2_v5_p698769_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "capacity",
+  "profile": "capacity",
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-nocnt",
+  "seed": 2,
+  "run": "20261206T191625Z_capacity_ENGINE-CM-nocnt_capacity_s2_v5_p698769_k1",
+  "classification": "in-assumption",
+  "p2": 8,
+  "loss": "8000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261206T191625Z_reservice-time_ENGINE-CM_capacity_s1_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-per",
+  "seed": 1,
+  "run": "20261206T191630Z_reservice-time_ENGINE-CM-per_capacity_s1_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261206T193324Z_reservice-time_ENGINE-CM_capacity_s2_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-per",
+  "seed": 2,
+  "run": "20261206T193326Z_reservice-time_ENGINE-CM-per_capacity_s2_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261206T193332Z_burst_ENGINE-CM_capacity_s1_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-per",
+  "seed": 1,
+  "run": "20261206T195019Z_burst_ENGINE-CM-per_capacity_s1_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261206T195023Z_burst_ENGINE-CM_capacity_s2_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "config": "ENGINE:CM-per",
+  "seed": 2,
+  "run": "20261206T195258Z_burst_ENGINE-CM-per_capacity_s2_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 1,
+  "loss": "1000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 1,
+  "run": "20261206T200947Z_mixed_ENGINE-CM-amt_fast_s1_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 2,
+  "run": "20261206T200950Z_mixed_ENGINE-CM-amt_fast_s2_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 3,
+  "run": "20261206T201222Z_mixed_ENGINE-CM-amt_fast_s3_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 4,
+  "run": "20261206T202837Z_mixed_ENGINE-CM-amt_fast_s4_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "mixed",
+  "profile": "fast",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 5,
+  "run": "20261206T202916Z_mixed_ENGINE-CM-amt_fast_s5_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 1,
+  "run": "20261206T203155Z_reservice-time_ENGINE-CM-amt_capacity_s1_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 2,
+  "run": "20261206T204750Z_reservice-time_ENGINE-CM-amt_capacity_s2_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 3,
+  "run": "20261206T204846Z_reservice-time_ENGINE-CM-amt_capacity_s3_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 4,
+  "run": "20261206T204851Z_reservice-time_ENGINE-CM-amt_capacity_s4_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 1,
+  "run": "20261206T210447Z_reservice-time_ENGINE-CM-amt_capacity_s1_v5_p2e593d_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 2,
+  "run": "20261206T210542Z_reservice-time_ENGINE-CM-amt_capacity_s2_v5_p2e593d_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 1,
+  "run": "20261206T210545Z_burst_ENGINE-CM-amt_capacity_s1_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 2,
+  "run": "20261206T212143Z_burst_ENGINE-CM-amt_capacity_s2_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 3,
+  "run": "20261206T212238Z_burst_ENGINE-CM-amt_capacity_s3_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "burst",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 4,
+  "run": "20261206T212511Z_burst_ENGINE-CM-amt_capacity_s4_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 3,
+  "run": "20261206T214107Z_wload_ENGINE-CM-amt_capacity_s3_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-amt",
+  "seed": 4,
+  "run": "20261206T214203Z_wload_ENGINE-CM-amt_capacity_s4_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 1,
+  "run": "20261206T214435Z_reservice-time_ENGINE-CM-lambda_capacity_s1_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 2,
+  "run": "20261206T220033Z_reservice-time_ENGINE-CM-lambda_capacity_s2_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 3,
+  "run": "20261206T220129Z_reservice-time_ENGINE-CM-lambda_capacity_s3_v5_p1a82d9_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 4,
+  "run": "20261206T220133Z_reservice-time_ENGINE-CM-lambda_capacity_s4_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 1,
+  "run": "20261206T221732Z_reservice-time_ENGINE-CM-lambda_capacity_s1_v5_p2e593d_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "reservice-time",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 2,
+  "run": "20261206T221825Z_reservice-time_ENGINE-CM-lambda_capacity_s2_v5_p2e593d_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 3,
+  "run": "20261206T221828Z_wload_ENGINE-CM-lambda_capacity_s3_v5_p1a82d9_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "wload",
+  "profile": "capacity",
+  "params": {
+   "accounts": 64
+  },
+  "env": {},
+  "config": "ENGINE:CM-lambda",
+  "seed": 4,
+  "run": "20261206T223427Z_wload_ENGINE-CM-lambda_capacity_s4_v5_p1a82d9_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261206T223520Z_xclass_ENGINE-CM_fast_s1_v5_p3f2f88_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "3000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 1,
+  "run": "20261206T223753Z_xclass_ENGINE-CM-E2_fast_s1_v5_p3f2f88_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "0",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261206T224457Z_xclass_ENGINE-CM_fast_s2_v5_p3f2f88_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "3000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 2,
+  "run": "20261206T224731Z_xclass_ENGINE-CM-E2_fast_s2_v5_p3f2f88_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "20000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 1,
+  "run": "20261206T225349Z_xclass_ENGINE-CM_fast_s1_v5_pa19b10_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "24000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 1,
+  "run": "20261206T225435Z_xclass_ENGINE-CM-E2_fast_s1_v5_pa19b10_k3",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "60000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM",
+  "seed": 2,
+  "run": "20261206T225710Z_xclass_ENGINE-CM_fast_s2_v5_pa19b10_k1",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "38000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ },
+ {
+  "campaign": "v5",
+  "scenario": "xclass",
+  "profile": "fast",
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "env": {},
+  "config": "ENGINE:CM-E2",
+  "seed": 2,
+  "run": "20261206T230339Z_xclass_ENGINE-CM-E2_fast_s2_v5_pa19b10_k2",
+  "classification": "in-assumption",
+  "p2": 0,
+  "loss": "60000",
+  "host": "host-a",
+  "gitHead": "46482db217cd1ac144a5c2f0a603f80fba06787b",
+  "mechanismsSha256": "2d131a477c4733afaeb2f27372d793cd77e7b6677391155c489dd8d8d302d5c8",
+  "calibration": false,
+  "publish": "ok"
+ }
+]

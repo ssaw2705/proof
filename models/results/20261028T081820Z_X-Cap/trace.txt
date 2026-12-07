@@ -1,0 +1,33 @@
+State 1: <Initial predicate>
+    now = 0
+    bal = <<2, 2>>
+    chD = <<0, 0>>
+    chV = <<0, 0>>
+    crashed = FALSE
+    failCount = 0
+    forf = <<0, 0>>
+    infl = <<<<>>, <<>>>>
+    lost = <<0, 0>>
+    pend = <<0, 0>>
+    pendUsed = <<FALSE, FALSE>>
+    quar = <<FALSE, FALSE>>
+    refundAmt = <<0, 0>>
+    refundUsed = <<FALSE, FALSE>>
+    reqs = <<0, 0>>
+    resync = FALSE
+    rolled = FALSE
+    rowFail = <<0, 0>>
+    sigOK = <<TRUE, TRUE>>
+    snap = <<0, 0>>
+    snapTaken = FALSE
+    st = <<<<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+    tc = <<0, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+    wAmt = <<0, 0>>
+    wAt = <<0, 0>>
+    wCount = <<0, 0>>
+State 2: <Serve>
+    chD = <<1, 0>>
+    chV = <<1, 0>>
+    reqs = <<1, 0>>
+    st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>

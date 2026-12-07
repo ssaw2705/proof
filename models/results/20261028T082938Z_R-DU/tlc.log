@@ -1,0 +1,27 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 27 and seed 7183747505900570661 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 15140] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T082938Z_R-DU\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 15:29:38)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 15:29:39.
+Progress(14) at 2026-10-28 15:29:42: 481,747 states generated (481,747 s/min), 288,967 distinct states found (288,967 ds/min), 141,858 states left on queue.
+Progress(21) at 2026-10-28 15:30:42: 14,334,609 states generated (13,852,862 s/min), 6,609,696 distinct states found (6,320,729 ds/min), 1,363,295 states left on queue.
+Progress(28) at 2026-10-28 15:31:42: 28,679,735 states generated (14,345,126 s/min), 11,722,403 distinct states found (5,112,707 ds/min), 95,624 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.1E-5
+  based on the actual fingerprints:  val = 1.7E-6
+28889290 states generated, 11776414 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 31.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 3).
+Finished in 02min 05s at (2026-10-28 15:31:44)

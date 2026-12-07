@@ -1,0 +1,10 @@
+{
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+    "accounts": 64
+  },
+  "tag": "v3"
+}

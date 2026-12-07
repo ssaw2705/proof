@@ -1,0 +1,90 @@
+{
+  "scenario": "bind",
+  "roles": [
+    {
+      "role": "edge0",
+      "idx": 0,
+      "label": "b-0",
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "payer": "0x019cAe829E4c418188d84363B5a861E9c81dE51d"
+    },
+    {
+      "role": "edge1",
+      "idx": 1,
+      "label": "b-1",
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "payer": "0xE9677A16a098E7cbaa1875010596B228fDf08D52"
+    },
+    {
+      "role": "edge0",
+      "idx": 2,
+      "label": "b-2",
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "payer": "0x75e15F8f878d85584d2ad2858b8B99222089cA84"
+    },
+    {
+      "role": "edge1",
+      "idx": 3,
+      "label": "b-3",
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "payer": "0xe0775a3e80cDcA139203344B8C1b0f96cA6009b8"
+    },
+    {
+      "role": "edge0",
+      "idx": 4,
+      "label": "b-4",
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "payer": "0xfF431F328973e76cd84ffd425bf84f0B2E5F142A"
+    },
+    {
+      "role": "edge1",
+      "idx": 5,
+      "label": "b-5",
+      "channelId": "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3",
+      "payer": "0x6FC1Ae7145606A28423C7850f8cE426ec537ea57"
+    },
+    {
+      "role": "edge0",
+      "idx": 6,
+      "label": "b-6",
+      "channelId": "0xaa244166a67366990d1b08bc609725151e07293c15569140e4045915c5bf2d4b",
+      "payer": "0x3975ECE39684C2288AcA6cC7a85ee44d6e05dc15"
+    },
+    {
+      "role": "edge1",
+      "idx": 7,
+      "label": "b-7",
+      "channelId": "0x1c0c3a67643d521aca9fb1d6848daec2eb277a01ab6c15e84e5bd45546d66479",
+      "payer": "0x7C7bD3d5f401395B270675f3d2E50b541438E93c"
+    },
+    {
+      "role": "edge0",
+      "idx": 8,
+      "label": "b-8",
+      "channelId": "0x8fdc69bf87c1dad92e36611231afe526f5becf707690b3684affe88e1422384e",
+      "payer": "0xDCE135DB755BB724791A9553210a49210c6C64cb"
+    },
+    {
+      "role": "edge1",
+      "idx": 9,
+      "label": "b-9",
+      "channelId": "0x192a810abcb887b57cc70624deb123ab718c6d556fa5a2e8d1d2b2fa2f578de8",
+      "payer": "0x7618fdFCAE40F25c7F1aCB6995AB023eb59f0794"
+    },
+    {
+      "role": "edge0",
+      "idx": 10,
+      "label": "b-10",
+      "channelId": "0x60e31dd437c999e6a57a14065647c594fcce67b7c5de3bb8a275f745c2781077",
+      "payer": "0xeB88a2a7567B0DEF2d3b5D3E1fc25A0CAE98e583"
+    },
+    {
+      "role": "edge1",
+      "idx": 11,
+      "label": "b-11",
+      "channelId": "0x9b378bce7ced080881d30104bbc66959e4c254c1b64117edd7a2e2f3a21a3697",
+      "payer": "0x9a79e88cD384D18567f5C19F1A81120eeA867EA3"
+    }
+  ],
+  "durationS": 1189
+}

@@ -1,0 +1,13 @@
+{
+  "scenario": "recovery",
+  "config": "B1",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+    "accounts": 64
+  },
+  "env": {
+    "XG_B": "3"
+  },
+  "tag": "v3"
+}

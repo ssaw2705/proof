@@ -1,0 +1,54 @@
+{
+  "name": "Q-v1-time-B3-tw",
+  "model": "ClaimQueue",
+  "mode": "reach",
+  "purpose": "Họ (b) phục vụ lại, B = 3: 3 kênh chen, 4 nạn nhân nhận phí lúc t_w",
+  "maps": "09 Bổ đề 6 (b-ii) với B = 3",
+  "expect": "violate",
+  "params": {
+    "NChan": 7,
+    "Dep": 3,
+    "D": 5,
+    "Lmax": 1,
+    "M": 1,
+    "B": 3,
+    "Late": 1,
+    "Tau": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "TimeMode": "per",
+    "KeyMode": "deadline",
+    "Rules": [
+      "EDFU",
+      "CNT",
+      "SR16"
+    ],
+    "Scenario": "chaser-tw"
+  },
+  "invariants": [
+    "TypeOK",
+    "P2"
+  ],
+  "started": "2026-11-13T20:39:43.669480+00:00",
+  "ended": "2026-11-14T00:00:37.682800+00:00",
+  "wall_seconds": 12054.0,
+  "exit_code": null,
+  "spec_sha256": "a5d1506640cb5979a7838385a5be5655299a83a1429650b114cf59f69d8213dd",
+  "tla2tools_sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+  "tlc_version": "2.19 of 08 August 2024 (rev: 5a47802)",
+  "java": "Temurin 21.0.12.1",
+  "command": "java.exe -XX:+UseParallelGC -Xmx2g -cp D:\\Study\\HK5\\Blockchain\\x402guard\\tools\\tla\\tla2tools.jar tlc2.TLC -workers 6 -deadlock -metadir D:/Study/HK5/Blockchain/x402guard/tools/tmp/tlcmeta\\tlc_meta_20261113T203943Z_Q-v1-time-B3-tw -config config.cfg MC.tla",
+  "outcome": "budget",
+  "time": "> 30 min",
+  "depth": 25,
+  "generated": 68659197,
+  "distinct": 5232986,
+  "left": 331664,
+  "matches_expectation": false
+}

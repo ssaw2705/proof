@@ -1,0 +1,78 @@
+State 1: <Initial predicate>
+    now = 0
+    bal = <<2, 2>>
+    chD = <<0, 0>>
+    chV = <<0, 0>>
+    crashed = FALSE
+    failCount = 0
+    forf = <<0, 0>>
+    infl = <<<<>>, <<>>>>
+    lost = <<0, 0>>
+    pend = <<0, 0>>
+    pendUsed = <<FALSE, FALSE>>
+    quar = <<FALSE, FALSE>>
+    refundAmt = <<0, 0>>
+    refundUsed = <<FALSE, FALSE>>
+    reqs = <<0, 0>>
+    resync = FALSE
+    rolled = FALSE
+    rowFail = <<0, 0>>
+    sigOK = <<TRUE, TRUE>>
+    snap = <<0, 0>>
+    snapTaken = FALSE
+    st = <<<<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+    tc = <<0, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+    wAmt = <<0, 0>>
+    wAt = <<0, 0>>
+    wCount = <<0, 0>>
+State 2: <Crash>
+    crashed = TRUE
+State 3: <Begin>
+    infl = <<<<0>>, <<>>>>
+    reqs = <<1, 0>>
+State 4: <Commit>
+    chD = <<1, 0>>
+    chV = <<1, 0>>
+    infl = <<<<>>, <<>>>>
+    st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+State 5: <Snap>
+    snap = <<1, 0>>
+    snapTaken = TRUE
+State 6: <Begin>
+    infl = <<<<1>>, <<>>>>
+    reqs = <<2, 0>>
+State 7: <Commit>
+    chD = <<2, 0>>
+    chV = <<2, 0>>
+    infl = <<<<>>, <<>>>>
+    st = <<<<"OPEN", "OPEN", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+State 8: <Submit>
+    tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 1]
+State 9: <Rollback>
+    chD = <<1, 0>>
+    chV = <<1, 0>>
+    forf = <<1, 0>>
+    resync = TRUE
+    rolled = TRUE
+    st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+State 10: <RefundSel>
+    bal = <<1, 2>>
+    refundUsed = <<TRUE, FALSE>>
+State 11: <Initiate>
+    wAmt = <<1, 0>>
+    wCount = <<1, 0>>
+State 12: <Tick>
+    now = 1
+State 13: <Land>
+    failCount = 1
+    quar = <<TRUE, FALSE>>
+    resync = FALSE
+    rowFail = <<1, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+State 14: <Tick>
+    now = 2
+State 15: <Tick>
+    now = 3
+State 16: <Tick>
+    now = 4

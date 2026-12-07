@@ -1,0 +1,522 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47591105",
+  "endBlock": "47591682",
+  "tStar": 1796062362000,
+  "H": 1796062362000,
+  "thetaLateMs": 600000,
+  "tsSlackMs": 2000,
+  "nObligations": 4953,
+  "totalObligated": "4953000",
+  "totals": {
+    "C": "4953000",
+    "C_trễ": "0",
+    "F": "0",
+    "L_rút": "0",
+    "L_hoàn": "0",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "0",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [
+    {
+      "channelId": "0x056eac7095ead83e86986c1f68b4b250a8e5a916c74a614b8320e6be651ae676",
+      "claimed": "109000",
+      "allocated": "109000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x158db09dbb1785fe7946eebb948bde5a6aaa74d1a74d65a0247fdfd265700da4",
+      "claimed": "348000",
+      "allocated": "348000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x1c4a55178b184b3b9cd8ef990efda6127ccea7445c05c8d5270a2c3b4b39ca99",
+      "claimed": "373000",
+      "allocated": "373000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x37505e6f63bec7c6eb54d8ec2cbc48473f9093590b5dddac09c1479d1800b75b",
+      "claimed": "124000",
+      "allocated": "124000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x3ce84b1e0d58c320f66711bbeb0c094a85f5683ae5f0309f80cb7da6e775dd01",
+      "claimed": "117000",
+      "allocated": "117000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x4b3a71d24b30cf00ce8f5b27251269ab41382a37f68b3bda1650a5b26f80b24b",
+      "claimed": "119000",
+      "allocated": "119000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x4c219b271cf4fbcf192cbf5b7058412d8488817bee2c7750a40a2471762c2896",
+      "claimed": "95000",
+      "allocated": "95000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x6dcedc2641b64fec79ed4a546527d52f60f8a34afe6e8b60e0757e1acfe5eccf",
+      "claimed": "105000",
+      "allocated": "105000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x6eb53d40f8b8b68cdd6d4fb44aedeabdfa64eb18a18d1d8be0558909f1218e67",
+      "claimed": "383000",
+      "allocated": "383000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34",
+      "claimed": "103000",
+      "allocated": "103000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x74b0281c9685b73e4142ecb38949f7d09069389a6a1e711741e440c72ca96d41",
+      "claimed": "384000",
+      "allocated": "384000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x7f2ddff394395304fc110fca479ae4edcef9cc0e5c9db7cd167d624652bce356",
+      "claimed": "103000",
+      "allocated": "103000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x86863ba5d6fbcf6069563a5850a7cf043500646e9df3e8327db95b10814192ea",
+      "claimed": "116000",
+      "allocated": "116000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x88da51976f3068285f17b3eb928bf1d133efc2a2240a38ad4d14f2640ed98f42",
+      "claimed": "109000",
+      "allocated": "109000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8c4f5d635859df203b32363a4da6aff03159662b2614f42f71899aecd7bcb330",
+      "claimed": "112000",
+      "allocated": "112000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a",
+      "claimed": "358000",
+      "allocated": "358000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x99ac4c538a81a82c3512f67779385287dc925ce44b1337483f09007bc077f76b",
+      "claimed": "365000",
+      "allocated": "365000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x9c6af73e7a28e4c35fde8a9e19cbc3c648d92dcdb18d98e349fbe4d003a9ab12",
+      "claimed": "110000",
+      "allocated": "110000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xa0f610035fe3944ec13b6bd1029358d78c0cb22fe1e2409145c29c0c0cb2a23e",
+      "claimed": "133000",
+      "allocated": "133000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7",
+      "claimed": "362000",
+      "allocated": "362000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xc7af4c5cccd072a43f3fe8a63249b080ee42abac69b533e5fe69e06677fe769f",
+      "claimed": "105000",
+      "allocated": "105000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xd72d2098a951ed12b7cbf0bbe0cda79a78dc4079217027c77366713aa30fc67f",
+      "claimed": "354000",
+      "allocated": "354000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xdde80c1ee4961b103793ab097bd4de5b9c081ebba650442c1b20936b84ddb533",
+      "claimed": "99000",
+      "allocated": "99000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xe7db846637106bc7948eb1f2fc62872a025f935be71f116b640f37ddeb1f75d7",
+      "claimed": "367000",
+      "allocated": "367000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    }
+  ],
+  "epochs": {
+    "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xd72d2098a951ed12b7cbf0bbe0cda79a78dc4079217027c77366713aa30fc67f": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x88da51976f3068285f17b3eb928bf1d133efc2a2240a38ad4d14f2640ed98f42": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x86863ba5d6fbcf6069563a5850a7cf043500646e9df3e8327db95b10814192ea": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x158db09dbb1785fe7946eebb948bde5a6aaa74d1a74d65a0247fdfd265700da4": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xdde80c1ee4961b103793ab097bd4de5b9c081ebba650442c1b20936b84ddb533": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x99ac4c538a81a82c3512f67779385287dc925ce44b1337483f09007bc077f76b": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x6eb53d40f8b8b68cdd6d4fb44aedeabdfa64eb18a18d1d8be0558909f1218e67": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x9c6af73e7a28e4c35fde8a9e19cbc3c648d92dcdb18d98e349fbe4d003a9ab12": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x1c4a55178b184b3b9cd8ef990efda6127ccea7445c05c8d5270a2c3b4b39ca99": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xc7af4c5cccd072a43f3fe8a63249b080ee42abac69b533e5fe69e06677fe769f": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x6dcedc2641b64fec79ed4a546527d52f60f8a34afe6e8b60e0757e1acfe5eccf": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x74b0281c9685b73e4142ecb38949f7d09069389a6a1e711741e440c72ca96d41": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x37505e6f63bec7c6eb54d8ec2cbc48473f9093590b5dddac09c1479d1800b75b": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xa0f610035fe3944ec13b6bd1029358d78c0cb22fe1e2409145c29c0c0cb2a23e": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x3ce84b1e0d58c320f66711bbeb0c094a85f5683ae5f0309f80cb7da6e775dd01": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x8c4f5d635859df203b32363a4da6aff03159662b2614f42f71899aecd7bcb330": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x4b3a71d24b30cf00ce8f5b27251269ab41382a37f68b3bda1650a5b26f80b24b": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x4c219b271cf4fbcf192cbf5b7058412d8488817bee2c7750a40a2471762c2896": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x7f2ddff394395304fc110fca479ae4edcef9cc0e5c9db7cd167d624652bce356": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xe7db846637106bc7948eb1f2fc62872a025f935be71f116b640f37ddeb1f75d7": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x056eac7095ead83e86986c1f68b4b250a8e5a916c74a614b8320e6be651ae676": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a",
+      "known": true,
+      "balance": "358000",
+      "totalClaimed": "358000"
+    },
+    {
+      "channelId": "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "103000"
+    },
+    {
+      "channelId": "0xd72d2098a951ed12b7cbf0bbe0cda79a78dc4079217027c77366713aa30fc67f",
+      "known": true,
+      "balance": "354000",
+      "totalClaimed": "354000"
+    },
+    {
+      "channelId": "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7",
+      "known": true,
+      "balance": "362000",
+      "totalClaimed": "362000"
+    },
+    {
+      "channelId": "0x88da51976f3068285f17b3eb928bf1d133efc2a2240a38ad4d14f2640ed98f42",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "109000"
+    },
+    {
+      "channelId": "0x86863ba5d6fbcf6069563a5850a7cf043500646e9df3e8327db95b10814192ea",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "116000"
+    },
+    {
+      "channelId": "0x158db09dbb1785fe7946eebb948bde5a6aaa74d1a74d65a0247fdfd265700da4",
+      "known": true,
+      "balance": "348000",
+      "totalClaimed": "348000"
+    },
+    {
+      "channelId": "0xdde80c1ee4961b103793ab097bd4de5b9c081ebba650442c1b20936b84ddb533",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "99000"
+    },
+    {
+      "channelId": "0x99ac4c538a81a82c3512f67779385287dc925ce44b1337483f09007bc077f76b",
+      "known": true,
+      "balance": "365000",
+      "totalClaimed": "365000"
+    },
+    {
+      "channelId": "0x6eb53d40f8b8b68cdd6d4fb44aedeabdfa64eb18a18d1d8be0558909f1218e67",
+      "known": true,
+      "balance": "383000",
+      "totalClaimed": "383000"
+    },
+    {
+      "channelId": "0x9c6af73e7a28e4c35fde8a9e19cbc3c648d92dcdb18d98e349fbe4d003a9ab12",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "110000"
+    },
+    {
+      "channelId": "0x1c4a55178b184b3b9cd8ef990efda6127ccea7445c05c8d5270a2c3b4b39ca99",
+      "known": true,
+      "balance": "373000",
+      "totalClaimed": "373000"
+    },
+    {
+      "channelId": "0xc7af4c5cccd072a43f3fe8a63249b080ee42abac69b533e5fe69e06677fe769f",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "105000"
+    },
+    {
+      "channelId": "0x6dcedc2641b64fec79ed4a546527d52f60f8a34afe6e8b60e0757e1acfe5eccf",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "105000"
+    },
+    {
+      "channelId": "0x74b0281c9685b73e4142ecb38949f7d09069389a6a1e711741e440c72ca96d41",
+      "known": true,
+      "balance": "384000",
+      "totalClaimed": "384000"
+    },
+    {
+      "channelId": "0x37505e6f63bec7c6eb54d8ec2cbc48473f9093590b5dddac09c1479d1800b75b",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "124000"
+    },
+    {
+      "channelId": "0xa0f610035fe3944ec13b6bd1029358d78c0cb22fe1e2409145c29c0c0cb2a23e",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "133000"
+    },
+    {
+      "channelId": "0x3ce84b1e0d58c320f66711bbeb0c094a85f5683ae5f0309f80cb7da6e775dd01",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "117000"
+    },
+    {
+      "channelId": "0x8c4f5d635859df203b32363a4da6aff03159662b2614f42f71899aecd7bcb330",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "112000"
+    },
+    {
+      "channelId": "0x4b3a71d24b30cf00ce8f5b27251269ab41382a37f68b3bda1650a5b26f80b24b",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "119000"
+    },
+    {
+      "channelId": "0x4c219b271cf4fbcf192cbf5b7058412d8488817bee2c7750a40a2471762c2896",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "95000"
+    },
+    {
+      "channelId": "0x7f2ddff394395304fc110fca479ae4edcef9cc0e5c9db7cd167d624652bce356",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "103000"
+    },
+    {
+      "channelId": "0xe7db846637106bc7948eb1f2fc62872a025f935be71f116b640f37ddeb1f75d7",
+      "known": true,
+      "balance": "367000",
+      "totalClaimed": "367000"
+    },
+    {
+      "channelId": "0x056eac7095ead83e86986c1f68b4b250a8e5a916c74a614b8320e6be651ae676",
+      "known": true,
+      "balance": "400000",
+      "totalClaimed": "109000"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 24,
+    "Claimed": 3169,
+    "WithdrawInitiated": 9,
+    "WithdrawFinalized": 9
+  },
+  "transactionMetadata": {
+    "source": "chain-events.jsonl",
+    "eventfulTransactions": 496,
+    "receiptGasAvailable": false,
+    "revertedEventlessTransactionsIncluded": false
+  }
+}

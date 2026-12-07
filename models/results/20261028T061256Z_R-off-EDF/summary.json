@@ -1,0 +1,83 @@
+{
+  "name": "R-off-EDF",
+  "family": "R",
+  "family_doc": "Rút tiền, thời gian, năng lực claim (lớp F/R)",
+  "purpose": "Thứ tự theo id thay vì hạn sớm nhất",
+  "maps": "I1 (EDF)",
+  "expect": "?",
+  "rules": [
+    "SR10",
+    "SR12",
+    "SR16",
+    "SR17",
+    "SR2",
+    "SR3",
+    "SR4a",
+    "SR4b",
+    "SR5",
+    "SR6",
+    "SR8"
+  ],
+  "features": [
+    "WITHDRAW"
+  ],
+  "params": {
+    "NChan": 3,
+    "XtxSet": [],
+    "XctxSet": [],
+    "Dep": 2,
+    "D": 4,
+    "Lmax": 1,
+    "TauObs": 0,
+    "M": 1,
+    "B": 1,
+    "Hmax": 9,
+    "Rmax": 2,
+    "Wmax": 2,
+    "Cap": 1,
+    "GammaX": 1,
+    "Kq": 1,
+    "Rho": 2,
+    "XReserve": 0,
+    "ModeX": "CAP",
+    "EnvFailFrom": 0,
+    "EnvFailTo": 0,
+    "Rules": [
+      "SR10",
+      "SR12",
+      "SR16",
+      "SR17",
+      "SR2",
+      "SR3",
+      "SR4a",
+      "SR4b",
+      "SR5",
+      "SR6",
+      "SR8"
+    ],
+    "Features": [
+      "WITHDRAW"
+    ]
+  },
+  "invariants": [
+    "P3_Collect",
+    "P2_Deadline",
+    "NoStuck"
+  ],
+  "started": "2026-10-28T06:12:56.418734+00:00",
+  "ended": "2026-10-28T06:14:13.956889+00:00",
+  "wall_seconds": 77.5,
+  "exit_code": 0,
+  "spec_sha256": "fc89245b773a1c61e535848ab6249049a424196d116343b4469700af46b99858",
+  "tla2tools_sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+  "tlc_version": "2.19 of 08 August 2024 (rev: 5a47802)",
+  "java": "Temurin 21.0.12.1",
+  "command": "java.exe -XX:+UseParallelGC -Xmx4g -cp C:\\Users\\user\\OneDrive\\Documents\\Repository\\x402guard\\tools\\tla\\tla2tools.jar tlc2.TLC -workers 8 -deadlock -metadir C:\\Users\\user\\OneDrive\\Documents\\Repository\\x402guard\\models\\results\\20261028T061256Z_R-off-EDF\\_meta -config C:\\Users\\user\\OneDrive\\Documents\\Repository\\x402guard\\models\\results\\20261028T061256Z_R-off-EDF\\config.cfg BatchSettlement.tla",
+  "outcome": "hold",
+  "generated": 28889290,
+  "distinct": 11776414,
+  "left": 0,
+  "depth": 31,
+  "time": "01min 17s",
+  "matches_expectation": true
+}

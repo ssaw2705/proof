@@ -1,0 +1,180 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 6 and seed 732247022877044319 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 1804] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Batch-\x402guard\models\results\20261206T173029Z_QE-E1-early-P2\MC.tla
+Parsing file D:\Batch-\x402guard\models\results\20261206T173029Z_QE-E1-early-P2\ClaimQueueEps.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueueEps
+Semantic processing of module MC
+Starting... (2026-12-07 00:30:29)
+Computing initial states...
+Computed 2 initial states...
+Finished computing initial states: 3 distinct states generated at 2026-12-07 00:30:30.
+Error: Invariant P2 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 2: <Initiate line 175, col 5 to line 178, col 63 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<8, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 3: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<7, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 4: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<6, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 5: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<5, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 6: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<4, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 7: <Accept line 141, col 5 to line 144, col 67 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<4, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 8: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = -1
+/\ txIn = 0
+/\ idle = 1
+/\ ch = <<1, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<3, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 9: <Drift line 219, col 5 to line 221, col 66 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = 1
+/\ txIn = 0
+/\ idle = 1
+/\ ch = <<1, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<3, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 10: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = 1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<2, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 11: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = 1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<1, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 12: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<2, 2>>
+/\ off = 1
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 0>>
+/\ w = <<2, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+180283 states generated, 48562 distinct states found, 12002 states left on queue.
+The depth of the complete state graph search is 13.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 7 and the 95th percentile is 3).
+Finished in 01s at (2026-12-07 00:30:31)

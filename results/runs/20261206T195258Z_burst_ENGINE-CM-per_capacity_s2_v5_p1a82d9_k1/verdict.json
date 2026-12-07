@@ -1,0 +1,302 @@
+{
+  "id": "20261206T195258Z_burst_ENGINE-CM-per_capacity_s2_v5_p1a82d9_k1",
+  "scenario": "burst",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+    "accounts": 64
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 30,
+    "g4Definition": "L_eff",
+    "g4Holds": true,
+    "lEffMaxMs": 26307,
+    "lEffMedianMs": 26078,
+    "g4EnvMaxMs": 25619,
+    "tauDeclS": 5,
+    "tauMaxMs": 897,
+    "tauHolds": true,
+    "deltaS": 1,
+    "reactionHolds": true
+  },
+  "classification": "in-assumption",
+  "workerReaction": {
+    "measured": true,
+    "intervals": 2,
+    "maxMs": 15,
+    "episodes": 5,
+    "neverMarked": 1,
+    "neverSubmitted": [
+      {
+        "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+        "readyAtMs": 1796587710839
+      }
+    ]
+  },
+  "heldClaimsWithoutHash": [],
+  "admissionToCommitMs": [
+    2193,
+    2080,
+    1938,
+    1653,
+    1805,
+    55,
+    55,
+    63,
+    53,
+    69
+  ],
+  "refusedAtCommit": {
+    "deposit": 0,
+    "voucher": 0
+  },
+  "claimTiming": [
+    {
+      "tx": "0x30951243f4432f6c1ad7f997af31ed0aefb9ced5ab8f35a3f7804fb8cba137c9",
+      "claimId": "6a5e21ca-9c33-41f6-8f31-0d688632f469",
+      "sSendMs": 1796586874140,
+      "sWorkerMs": 1796586850117,
+      "oMs": 1796586875156,
+      "h": "47591146",
+      "block": "47591146",
+      "blockTs": 1796586874,
+      "sMarkMs": 1796586850094,
+      "lEffMs": 25062,
+      "g4EnvMs": 23883,
+      "landing": "landed"
+    },
+    {
+      "tx": "0xe1d4325b71e04de052b823c3a23df4ce08439d6f077dbca064791ea1800f611d",
+      "claimId": "12e16d46-f295-4af6-86e9-7246fc9141fb",
+      "sSendMs": 1796586899204,
+      "sWorkerMs": 1796586875178,
+      "oMs": 1796586901363,
+      "h": "47591159",
+      "block": "47591159",
+      "blockTs": 1796586900,
+      "sMarkMs": 1796586875164,
+      "lEffMs": 26199,
+      "g4EnvMs": 24822,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x20191c466565195c28334093d0256de5dbdf7b30d716978eedfd9b3fd82ad736",
+      "claimId": "6ea52b91-4d0d-49df-9263-cb0865147f7e",
+      "sSendMs": 1796586925398,
+      "sWorkerMs": 1796586901381,
+      "oMs": 1796586927678,
+      "h": "47591172",
+      "block": "47591172",
+      "blockTs": 1796586927,
+      "sMarkMs": 1796586901371,
+      "lEffMs": 26307,
+      "g4EnvMs": 25619,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x7bede0c33b7ba9eb73ad98225451fdd08a6d2621b2ac62a608dc85988fb41773",
+      "claimId": "322614bd-47fa-40b8-ac97-f6d51a5337be",
+      "sSendMs": 1796587734847,
+      "sWorkerMs": 1796587710820,
+      "oMs": 1796587736880,
+      "h": "47591575",
+      "block": "47591575",
+      "blockTs": 1796587736,
+      "sMarkMs": 1796587710804,
+      "lEffMs": 26076,
+      "g4EnvMs": 25180,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x71c67f59a6486a617ebf34794481704c1908bbb853074e77bb08cbd0951ad1e9",
+      "claimId": "ab94ab8f-7fdf-4c9a-b8e0-54585ffc61fa",
+      "sSendMs": 1796587760930,
+      "sWorkerMs": 1796587736900,
+      "oMs": 1796587762965,
+      "h": "47591588",
+      "block": "47591588",
+      "blockTs": 1796587762,
+      "sMarkMs": 1796587736887,
+      "lEffMs": 26078,
+      "g4EnvMs": 25100,
+      "landing": "landed"
+    }
+  ],
+  "withdrawalTiming": [
+    {
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "tx": "0xc52c0d18dfded2a661bb8875b8c0cd08843ef00ff286de6b1be0ad34a1617135",
+      "logIndex": 0,
+      "block": "47591181",
+      "h": "47591181",
+      "blockTs": 1796586945,
+      "seenAtMs": 1796586945897,
+      "tauObsMs": 897
+    },
+    {
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "tx": "0x2fd193eaa7c21fd2ff04280ac86a414456c208115a1e4698145765188da9c0b2",
+      "logIndex": 1,
+      "block": "47591181",
+      "h": "47591181",
+      "blockTs": 1796586945,
+      "seenAtMs": 1796586945897,
+      "tauObsMs": 897
+    },
+    {
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "tx": "0x205e03e559170ced4d4c5bfe2afb06161829920f7740bf4c629dddf5eabbb2e8",
+      "logIndex": 2,
+      "block": "47591181",
+      "h": "47591181",
+      "blockTs": 1796586945,
+      "seenAtMs": 1796586945897,
+      "tauObsMs": 897
+    },
+    {
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "tx": "0xfde2f5dae4954e5a39aee67e124027e7714b5dd85ca6800b2dfd6a30b5fdbec3",
+      "logIndex": 3,
+      "block": "47591181",
+      "h": "47591181",
+      "blockTs": 1796586945,
+      "seenAtMs": 1796586945897,
+      "tauObsMs": 897
+    },
+    {
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "tx": "0x1b71c6c8d06fed951ddbebda0ad243c58049f0c284e80517c9f7e943c1bf7802",
+      "logIndex": 4,
+      "block": "47591181",
+      "h": "47591181",
+      "blockTs": 1796586945,
+      "seenAtMs": 1796586945897,
+      "tauObsMs": 897
+    }
+  ],
+  "deadline": [
+    {
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "role": "burst",
+      "tw": 1796586945,
+      "d": 1796587845,
+      "tf": 1796587848,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "role": "burst",
+      "tw": 1796586945,
+      "d": 1796587845,
+      "tf": 1796587848,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "role": "burst",
+      "tw": 1796586945,
+      "d": 1796587845,
+      "tf": 1796587848,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": true,
+      "exposedUnpaidAtDminusM": "1000",
+      "exposedUnpaidAtFinalize": "1000"
+    },
+    {
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "role": "burst",
+      "tw": 1796586945,
+      "d": 1796587845,
+      "tf": 1796587848,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "role": "burst",
+      "tw": 1796586945,
+      "d": 1796587845,
+      "tf": 1796587848,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    }
+  ],
+  "p2Violations": 1,
+  "withdrawals": 5,
+  "exposedAtTwChannels": 0,
+  "exposedUnpaidAtFinalize": "1000",
+  "oracle": {
+    "totals": {
+      "C": "9000",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "1000",
+      "L_hoàn": "0",
+      "L_chứng_cứ": "0",
+      "L_khác": "0",
+      "Q": "0",
+      "Z": "0"
+    },
+    "totalObligated": "10000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "1000",
+  "forfeited": "0",
+  "lossInclForfeit": "1000",
+  "clientLedger": {
+    "served": 10,
+    "committed": 10,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": null,
+  "outage": null,
+  "honestProgress": null,
+  "requests": {
+    "burst": {
+      "sent": 10,
+      "ok": 10,
+      "rejected": 0,
+      "errors": 0
+    }
+  },
+  "gateRejects": {},
+  "claims": {
+    "submitted": 5,
+    "succeeded": 5,
+    "failures": {},
+    "txs": 5,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "412588",
+    "gasWei": "412588002888116",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

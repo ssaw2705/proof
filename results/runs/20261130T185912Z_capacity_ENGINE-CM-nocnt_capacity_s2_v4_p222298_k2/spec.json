@@ -1,0 +1,11 @@
+{
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+    "accounts": 64,
+    "n": 34
+  },
+  "tag": "v4"
+}

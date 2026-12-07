@@ -1,0 +1,28 @@
+{
+  "scenario": "reservice-time",
+  "d": 1795946112,
+  "roles": [
+    {
+      "role": "chaser",
+      "idx": 0,
+      "label": "t-1",
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "payer": "0xE9677A16a098E7cbaa1875010596B228fDf08D52"
+    },
+    {
+      "role": "victim",
+      "idx": 0,
+      "label": "t-0",
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "payer": "0x019cAe829E4c418188d84363B5a861E9c81dE51d"
+    },
+    {
+      "role": "victim",
+      "idx": 1,
+      "label": "t-2",
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "payer": "0x75e15F8f878d85584d2ad2858b8B99222089cA84"
+    }
+  ],
+  "durationS": 998
+}

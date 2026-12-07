@@ -1,0 +1,1 @@
+{ "scenario": "recovery", "config": "ENGINE:CM-noR", "profile": "fast", "seed": 1, "params": { "k": 3, "R1": 5, "R2": 5, "I": 1000, "holdMs": 45000, "postS": 40, "tail": 60, "accounts": 8 }, "tag": "smoke3" }

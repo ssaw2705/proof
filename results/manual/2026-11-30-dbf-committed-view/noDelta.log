@@ -1,0 +1,177 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 51 and seed -946569592614065322 with 6 workers on 16 cores with 1820MB heap and 64MB offheap memory [pid: 26180] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\AppData\Local\Temp\claude\4c23217ddd96c160\8b09237d-8273-4dc5-85fe-8555a5b4d19c\scratchpad\tla-x\committed\CQC.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CQC
+Starting... (2026-11-30 17:38:14)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-30 17:38:14.
+Error: Invariant P2 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 2: <Reserve line 110, col 5 to line 115, col 56 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 0>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<1, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 3: <Commit line 120, col 5 to line 125, col 52 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 0>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 4: <Reserve line 110, col 5 to line 115, col 56 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 0>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 1>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 5: <Commit line 120, col 5 to line 125, col 52 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 6: <Initiate line 138, col 5 to line 141, col 58 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<3, 0>>
+/\ rem = <<4, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 7: <Initiate line 138, col 5 to line 141, col 58 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<4, 4>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 8: <Tick line 171, col 5 to line 179, col 44 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 1
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<3, 3>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 9: <Submit line 156, col 5 to line 161, col 50 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 1
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<3, 3>>
+/\ res = <<0, 0>>
+/\ fl = <<1, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 10: <Tick line 171, col 5 to line 179, col 44 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<2, 2>>
+/\ res = <<0, 0>>
+/\ fl = <<1, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 11: <Land line 164, col 5 to line 168, col 52 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<2, 2>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<1, 0>>
+/\ age = <<0, 0>>
+
+State 12: <Tick line 171, col 5 to line 179, col 44 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 1
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<1, 1>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<1, 0>>
+/\ age = <<0, 0>>
+
+State 13: <Tick line 171, col 5 to line 179, col 44 of module CQC>
+/\ bal = <<3, 3>>
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<1, 1>>
+/\ w = <<3, 3>>
+/\ rem = <<0, 0>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<1, 0>>
+/\ age = <<0, 0>>
+
+181332 states generated, 64618 distinct states found, 23716 states left on queue.
+The depth of the complete state graph search is 13.
+The average outdegree of the complete state graph is 2 (minimum is 0, the maximum 10 and the 95th percentile is 4).
+Finished in 01s at (2026-11-30 17:38:15)

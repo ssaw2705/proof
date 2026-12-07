@@ -1,0 +1,27 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 125 and seed -763827896627381743 with 6 workers on 16 cores with 1820MB heap and 64MB offheap memory [pid: 26368] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Study\HK5\Blockchain\x402guard\models\results\20261113T203750Z_Q-dbf-B2-scn\MC.tla
+Parsing file D:\Study\HK5\Blockchain\x402guard\models\results\20261113T203750Z_Q-dbf-B2-scn\ClaimQueue.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueue
+Semantic processing of module MC
+Starting... (2026-11-14 03:37:51)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-14 03:37:51.
+Progress(19) at 2026-11-14 03:37:54: 475,337 states generated (475,337 s/min), 65,896 distinct states found (65,896 ds/min), 14,014 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 3.1E-9
+  based on the actual fingerprints:  val = 5.3E-10
+693137 states generated, 96752 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 27.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 7 and the 95th percentile is 3).
+Finished in 04s at (2026-11-14 03:37:55)

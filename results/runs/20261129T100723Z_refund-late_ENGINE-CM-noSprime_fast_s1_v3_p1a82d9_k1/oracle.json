@@ -1,0 +1,54 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47591102",
+  "endBlock": "47591586",
+  "tStar": 1795947822000,
+  "H": 1795947822000,
+  "thetaLateMs": 600000,
+  "tsSlackMs": 2000,
+  "nObligations": 5,
+  "totalObligated": "5000",
+  "totals": {
+    "C": "0",
+    "C_trễ": "0",
+    "F": "0",
+    "L_rút": "0",
+    "L_hoàn": "5000",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "0",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [],
+  "epochs": {
+    "0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461",
+      "known": true,
+      "balance": "0",
+      "totalClaimed": "0"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 1,
+    "WithdrawInitiated": 1,
+    "WithdrawFinalized": 1,
+    "Refunded": 1
+  },
+  "transactionMetadata": {
+    "source": "chain-events.jsonl",
+    "eventfulTransactions": 4,
+    "receiptGasAvailable": false,
+    "revertedEventlessTransactionsIncluded": false
+  }
+}

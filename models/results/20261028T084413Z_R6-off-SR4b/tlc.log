@@ -1,0 +1,28 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 38 and seed -7622640822681020914 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 8796] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T084413Z_R6-off-SR4b\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 15:44:13)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 15:44:13.
+Progress(12) at 2026-10-28 15:44:16: 789,849 states generated (789,849 s/min), 325,526 distinct states found (325,526 ds/min), 176,170 states left on queue.
+Progress(18) at 2026-10-28 15:45:16: 16,666,417 states generated (15,876,568 s/min), 6,984,545 distinct states found (6,659,019 ds/min), 2,097,196 states left on queue.
+Progress(21) at 2026-10-28 15:46:16: 33,172,049 states generated (16,505,632 s/min), 13,620,037 distinct states found (6,635,492 ds/min), 2,756,041 states left on queue.
+Progress(23) at 2026-10-28 15:47:16: 49,191,264 states generated (16,019,215 s/min), 19,690,338 distinct states found (6,070,301 ds/min), 1,965,724 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 4.5E-5
+  based on the actual fingerprints:  val = 7.8E-6
+58947281 states generated, 22924792 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 29.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 3).
+Finished in 03min 41s at (2026-10-28 15:47:55)

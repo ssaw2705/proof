@@ -1,0 +1,440 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47591102",
+  "endBlock": "47591202",
+  "tStar": 1795950494000,
+  "H": 1795950494000,
+  "thetaLateMs": 600000,
+  "tsSlackMs": 3000,
+  "nObligations": 800,
+  "totalObligated": "800000",
+  "totals": {
+    "C": "800000",
+    "C_trễ": "0",
+    "F": "0",
+    "L_rút": "0",
+    "L_hoàn": "0",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "0",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [
+    {
+      "channelId": "0x0c5366567468041bc66ee4ca374298a3b19691062ce689c565b3a912befb657e",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x0d20b4def695ff116ce7e7dcec4b6d0d0ea22f1c6564dbde6b57f94affb12cdd",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x34565bf4d79a177fb9f178d30a76f0a3339c799dd81a3e152514f3d4956af15a",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x3882722d2336f96e7a0089ad872fc1fc2701dcc5ad622119062d305ae0dd059a",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x3b4037bc2ce467af1f9d0004bf29d6a2660b3a06f004a571feb4d762680f2d7f",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x49016c983edcdbd08bb406cfd82f49341ef29394900097fe108253fee43bdf8f",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x5bcd18ff5f7e575484830dca8df06f8607581dfca9a62c45e3b878d462719adc",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x73c685962f5c64e254b18fffa1478f6e9bf36a1de15d1180d49c5ce11be393de",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x7bd6afaddbd81ee97fe3511f011c4efc72762095a27c5fc723a6c3c697fc0630",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x86a7aa67173697bd9c55ee8476fa99021e0f1859fb7f3e3c5d0326796aa9019a",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8debb81e1800d8f479ed4df6e398e9bef81bb100e3a4319151274b81b4d3ece6",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x968666e6d6da1cb730c739aed3ab43a76d9fa56f00098bc51e135679d5780e25",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x975e0a51609833d3bd11a9cc8877ef85ef9380a816f27d8d2a24dd1d0de06c7f",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xa117706ec3091b9bb318dedbd30157437e376c8f2a393b3365c8e14b2d61ca27",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xb07f1c5875b6b4d207792731fddadd7b187fcffc2dfc086bc1cb7f174327a980",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xbc716fd40f57259a576e2ba564e4289c4ab4515ac24df01e4e80b0aec489413b",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xc94575e68bc9b5a88f7591d88f555405098d45c3f4b9ff6acd086afadf4915a4",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xcb74afc9b41d05a3da104ce75f8ba510bf6c5bc55c72577856a8150cf99e98fa",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xdb038c2996b725b1fee901db656e5fc2126cbc322808e42e2603ab2a9f0dc7c8",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xfdf7b5aee46cd031606db59026bf832607270b865f8fdb164be1966b61883f3a",
+      "claimed": "40000",
+      "allocated": "40000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    }
+  ],
+  "epochs": {
+    "0x86a7aa67173697bd9c55ee8476fa99021e0f1859fb7f3e3c5d0326796aa9019a": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x5bcd18ff5f7e575484830dca8df06f8607581dfca9a62c45e3b878d462719adc": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xdb038c2996b725b1fee901db656e5fc2126cbc322808e42e2603ab2a9f0dc7c8": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x3b4037bc2ce467af1f9d0004bf29d6a2660b3a06f004a571feb4d762680f2d7f": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xcb74afc9b41d05a3da104ce75f8ba510bf6c5bc55c72577856a8150cf99e98fa": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xb07f1c5875b6b4d207792731fddadd7b187fcffc2dfc086bc1cb7f174327a980": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x7bd6afaddbd81ee97fe3511f011c4efc72762095a27c5fc723a6c3c697fc0630": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x8debb81e1800d8f479ed4df6e398e9bef81bb100e3a4319151274b81b4d3ece6": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xa117706ec3091b9bb318dedbd30157437e376c8f2a393b3365c8e14b2d61ca27": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x975e0a51609833d3bd11a9cc8877ef85ef9380a816f27d8d2a24dd1d0de06c7f": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x0c5366567468041bc66ee4ca374298a3b19691062ce689c565b3a912befb657e": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x0d20b4def695ff116ce7e7dcec4b6d0d0ea22f1c6564dbde6b57f94affb12cdd": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xbc716fd40f57259a576e2ba564e4289c4ab4515ac24df01e4e80b0aec489413b": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x73c685962f5c64e254b18fffa1478f6e9bf36a1de15d1180d49c5ce11be393de": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xfdf7b5aee46cd031606db59026bf832607270b865f8fdb164be1966b61883f3a": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x3882722d2336f96e7a0089ad872fc1fc2701dcc5ad622119062d305ae0dd059a": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x49016c983edcdbd08bb406cfd82f49341ef29394900097fe108253fee43bdf8f": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x968666e6d6da1cb730c739aed3ab43a76d9fa56f00098bc51e135679d5780e25": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x34565bf4d79a177fb9f178d30a76f0a3339c799dd81a3e152514f3d4956af15a": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xc94575e68bc9b5a88f7591d88f555405098d45c3f4b9ff6acd086afadf4915a4": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0x86a7aa67173697bd9c55ee8476fa99021e0f1859fb7f3e3c5d0326796aa9019a",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x5bcd18ff5f7e575484830dca8df06f8607581dfca9a62c45e3b878d462719adc",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xdb038c2996b725b1fee901db656e5fc2126cbc322808e42e2603ab2a9f0dc7c8",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x3b4037bc2ce467af1f9d0004bf29d6a2660b3a06f004a571feb4d762680f2d7f",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xcb74afc9b41d05a3da104ce75f8ba510bf6c5bc55c72577856a8150cf99e98fa",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xb07f1c5875b6b4d207792731fddadd7b187fcffc2dfc086bc1cb7f174327a980",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x7bd6afaddbd81ee97fe3511f011c4efc72762095a27c5fc723a6c3c697fc0630",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x8debb81e1800d8f479ed4df6e398e9bef81bb100e3a4319151274b81b4d3ece6",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xa117706ec3091b9bb318dedbd30157437e376c8f2a393b3365c8e14b2d61ca27",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x975e0a51609833d3bd11a9cc8877ef85ef9380a816f27d8d2a24dd1d0de06c7f",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x0c5366567468041bc66ee4ca374298a3b19691062ce689c565b3a912befb657e",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x0d20b4def695ff116ce7e7dcec4b6d0d0ea22f1c6564dbde6b57f94affb12cdd",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xbc716fd40f57259a576e2ba564e4289c4ab4515ac24df01e4e80b0aec489413b",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x73c685962f5c64e254b18fffa1478f6e9bf36a1de15d1180d49c5ce11be393de",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xfdf7b5aee46cd031606db59026bf832607270b865f8fdb164be1966b61883f3a",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x3882722d2336f96e7a0089ad872fc1fc2701dcc5ad622119062d305ae0dd059a",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x49016c983edcdbd08bb406cfd82f49341ef29394900097fe108253fee43bdf8f",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x968666e6d6da1cb730c739aed3ab43a76d9fa56f00098bc51e135679d5780e25",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0x34565bf4d79a177fb9f178d30a76f0a3339c799dd81a3e152514f3d4956af15a",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    },
+    {
+      "channelId": "0xc94575e68bc9b5a88f7591d88f555405098d45c3f4b9ff6acd086afadf4915a4",
+      "known": true,
+      "balance": "200000",
+      "totalClaimed": "40000"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 20,
+    "Claimed": 20
+  },
+  "transactionMetadata": {
+    "source": "chain-events.jsonl",
+    "eventfulTransactions": 21,
+    "receiptGasAvailable": false,
+    "revertedEventlessTransactionsIncluded": false
+  }
+}

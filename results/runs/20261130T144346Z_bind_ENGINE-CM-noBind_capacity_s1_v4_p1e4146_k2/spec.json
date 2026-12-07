@@ -1,0 +1,12 @@
+{
+  "scenario": "bind",
+  "config": "ENGINE:CM-noBind",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+    "accounts": 64,
+    "mode": "pair",
+    "stagS": 115
+  },
+  "tag": "v4"
+}

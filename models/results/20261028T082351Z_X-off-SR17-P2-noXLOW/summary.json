@@ -1,0 +1,90 @@
+{
+  "name": "X-off-SR17-P2-noXLOW",
+  "family": "X",
+  "family_doc": "Lớp X_ctx (kênh 1) dùng chung pipeline với lớp F (kênh 2)",
+  "purpose": "Chỉ E1, không XLOW: kênh lớp F trễ hạn",
+  "maps": "Đ9′ (a); GT-11",
+  "expect": "violate",
+  "rules": [
+    "EDF",
+    "EDFu",
+    "SR10",
+    "SR12",
+    "SR16",
+    "SR2",
+    "SR3",
+    "SR4b",
+    "SR4dbf",
+    "SR5",
+    "SR6",
+    "SR8"
+  ],
+  "features": [
+    "WITHDRAW"
+  ],
+  "params": {
+    "NChan": 2,
+    "XtxSet": [],
+    "XctxSet": [
+      1
+    ],
+    "Dep": 2,
+    "Dep1": 2,
+    "D": 6,
+    "Lmax": 1,
+    "TauObs": 0,
+    "M": 1,
+    "B": 2,
+    "Hmax": 8,
+    "Rmax": 2,
+    "Rmax1": 2,
+    "Wmax": 1,
+    "Cap": 1,
+    "GammaX": 1,
+    "Kq": 1,
+    "Rho": 2,
+    "XReserve": 1,
+    "ModeX": "CAP",
+    "EnvFailFrom": 0,
+    "EnvFailTo": 0,
+    "Rules": [
+      "EDF",
+      "EDFu",
+      "SR10",
+      "SR12",
+      "SR16",
+      "SR2",
+      "SR3",
+      "SR4b",
+      "SR4dbf",
+      "SR5",
+      "SR6",
+      "SR8"
+    ],
+    "Features": [
+      "WITHDRAW"
+    ]
+  },
+  "invariants": [
+    "P3_Collect",
+    "P2_Deadline"
+  ],
+  "started": "2026-10-28T08:23:51.797302+00:00",
+  "ended": "2026-10-28T08:23:57.126907+00:00",
+  "wall_seconds": 5.3,
+  "exit_code": 12,
+  "spec_sha256": "795491b67dfdd049c47d57593f699bd7e8d1ef1ff4a745615d66415fc6727431",
+  "tla2tools_sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+  "tlc_version": "2.19 of 08 August 2024 (rev: 5a47802)",
+  "java": "Temurin 21.0.12.1",
+  "command": "java.exe -XX:+UseParallelGC -Xmx2g -cp C:\\Users\\user\\OneDrive\\Documents\\Repository\\x402guard\\tools\\tla\\tla2tools.jar tlc2.TLC -workers 2 -deadlock -metadir C:\\Users\\user\\AppData\\Local\\Temp\\tlc_meta_20261028T082351Z_X-off-SR17-P2-noXLOW -config config.cfg BatchSettlement.tla",
+  "outcome": "violate",
+  "violated": "P2_Deadline",
+  "generated": 131015,
+  "distinct": 74561,
+  "left": 12787,
+  "depth": 16,
+  "time": "04s",
+  "trace_length": 16,
+  "matches_expectation": true
+}

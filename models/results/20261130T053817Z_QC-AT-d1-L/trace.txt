@@ -1,0 +1,40 @@
+State 1: <Initial predicate>
+    age = <<0, 0>>
+    bal = <<3, 3>>
+    ch = <<0, 0>>
+    fl = <<0, 0>>
+    idle = 0
+    rem = <<0, 0>>
+    res = <<0, 0>>
+    tc = <<0, 0>>
+    txIn = 0
+    w = <<0, 0>>
+State 2: <Accept>
+    ch = <<1, 0>>
+State 3: <Initiate>
+    rem = <<4, 0>>
+    w = <<3, 0>>
+State 4: <Accept>
+    ch = <<1, 1>>
+State 5: <Initiate>
+    rem = <<4, 4>>
+    w = <<3, 3>>
+State 6: <Tick>
+    idle = 1
+    rem = <<3, 3>>
+State 7: <Submit>
+    fl = <<1, 0>>
+    idle = 0
+    txIn = 1
+State 8: <Tick>
+    rem = <<2, 2>>
+    txIn = 0
+State 9: <Land>
+    fl = <<0, 0>>
+    tc = <<1, 0>>
+State 10: <Tick>
+    idle = 1
+    rem = <<1, 1>>
+State 11: <Tick>
+    idle = 0
+    rem = <<0, 0>>

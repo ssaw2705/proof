@@ -1,0 +1,14 @@
+{
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+    "accounts": 80,
+    "n": 70
+  },
+  "env": {
+    "XG_B": "2"
+  },
+  "tag": "v5"
+}

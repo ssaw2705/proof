@@ -1,0 +1,201 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 72 and seed -7833892222419931307 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 9452] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 13:09:07)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 13:09:07.
+Error: Invariant W_P5_NoPaid is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ chD = <<0, 0, 0>>
+/\ bal = <<2, 2, 2>>
+/\ pendUsed = <<FALSE, FALSE, FALSE>>
+/\ chV = <<0, 0, 0>>
+/\ wAt = <<0, 0, 0>>
+/\ reqs = <<0, 0, 0>>
+/\ refundAmt = <<0, 0, 0>>
+/\ refundUsed = <<FALSE, FALSE, FALSE>>
+/\ snap = <<0, 0, 0>>
+/\ quar = <<FALSE, FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0, 0>>
+/\ rowFail = <<0, 0, 0>>
+/\ st = << <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">> >>
+/\ tc = <<0, 0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0, 0>>
+/\ infl = <<<<>>, <<>>, <<>>>>
+/\ forf = <<0, 0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0, 0>>
+
+State 2: <Tick line 386, col 5 to line 393, col 57 of module BatchSettlement>
+/\ chD = <<0, 0, 0>>
+/\ bal = <<2, 2, 2>>
+/\ pendUsed = <<FALSE, FALSE, FALSE>>
+/\ chV = <<0, 0, 0>>
+/\ wAt = <<0, 0, 0>>
+/\ reqs = <<0, 0, 0>>
+/\ refundAmt = <<0, 0, 0>>
+/\ refundUsed = <<FALSE, FALSE, FALSE>>
+/\ snap = <<0, 0, 0>>
+/\ quar = <<FALSE, FALSE, FALSE>>
+/\ now = 1
+/\ pend = <<0, 0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0, 0>>
+/\ rowFail = <<0, 0, 0>>
+/\ st = << <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">> >>
+/\ tc = <<0, 0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0, 0>>
+/\ infl = <<<<>>, <<>>, <<>>>>
+/\ forf = <<0, 0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0, 0>>
+
+State 3: <Serve line 178, col 5 to line 187, col 34 of module BatchSettlement>
+/\ chD = <<1, 0, 0>>
+/\ bal = <<2, 2, 2>>
+/\ pendUsed = <<FALSE, FALSE, FALSE>>
+/\ chV = <<1, 0, 0>>
+/\ wAt = <<0, 0, 0>>
+/\ reqs = <<1, 0, 0>>
+/\ refundAmt = <<0, 0, 0>>
+/\ refundUsed = <<FALSE, FALSE, FALSE>>
+/\ snap = <<0, 0, 0>>
+/\ quar = <<FALSE, FALSE, FALSE>>
+/\ now = 1
+/\ pend = <<0, 0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0, 0>>
+/\ rowFail = <<0, 0, 0>>
+/\ st = << <<"OPEN", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">> >>
+/\ tc = <<0, 0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0, 0>>
+/\ infl = <<<<>>, <<>>, <<>>>>
+/\ forf = <<0, 0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0, 0>>
+
+State 4: <Submit line 349, col 5 to line 355, col 64 of module BatchSettlement>
+/\ chD = <<1, 0, 0>>
+/\ bal = <<2, 2, 2>>
+/\ pendUsed = <<FALSE, FALSE, FALSE>>
+/\ chV = <<1, 0, 0>>
+/\ wAt = <<0, 0, 0>>
+/\ reqs = <<1, 0, 0>>
+/\ refundAmt = <<0, 0, 0>>
+/\ refundUsed = <<FALSE, FALSE, FALSE>>
+/\ snap = <<0, 0, 0>>
+/\ quar = <<FALSE, FALSE, FALSE>>
+/\ now = 1
+/\ pend = <<0, 0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0, 0>>
+/\ rowFail = <<0, 0, 0>>
+/\ st = << <<"OPEN", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">> >>
+/\ tc = <<0, 0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 1]}, landAt |-> 2]
+/\ sigOK = <<TRUE, TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0, 0>>
+/\ infl = <<<<>>, <<>>, <<>>>>
+/\ forf = <<0, 0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0, 0>>
+
+State 5: <Tick line 386, col 5 to line 393, col 57 of module BatchSettlement>
+/\ chD = <<1, 0, 0>>
+/\ bal = <<2, 2, 2>>
+/\ pendUsed = <<FALSE, FALSE, FALSE>>
+/\ chV = <<1, 0, 0>>
+/\ wAt = <<0, 0, 0>>
+/\ reqs = <<1, 0, 0>>
+/\ refundAmt = <<0, 0, 0>>
+/\ refundUsed = <<FALSE, FALSE, FALSE>>
+/\ snap = <<0, 0, 0>>
+/\ quar = <<FALSE, FALSE, FALSE>>
+/\ now = 2
+/\ pend = <<0, 0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0, 0>>
+/\ rowFail = <<0, 0, 0>>
+/\ st = << <<"OPEN", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">> >>
+/\ tc = <<0, 0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 1]}, landAt |-> 2]
+/\ sigOK = <<TRUE, TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0, 0>>
+/\ infl = <<<<>>, <<>>, <<>>>>
+/\ forf = <<0, 0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0, 0>>
+
+State 6: <Land line 360, col 5 to line 381, col 88 of module BatchSettlement>
+/\ chD = <<1, 0, 0>>
+/\ bal = <<2, 2, 2>>
+/\ pendUsed = <<FALSE, FALSE, FALSE>>
+/\ chV = <<1, 0, 0>>
+/\ wAt = <<0, 0, 0>>
+/\ reqs = <<1, 0, 0>>
+/\ refundAmt = <<0, 0, 0>>
+/\ refundUsed = <<FALSE, FALSE, FALSE>>
+/\ snap = <<0, 0, 0>>
+/\ quar = <<FALSE, FALSE, FALSE>>
+/\ now = 2
+/\ pend = <<0, 0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0, 0>>
+/\ rowFail = <<0, 0, 0>>
+/\ st = << <<"PAID", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">>,
+   <<"NONE", "NONE", "NONE">> >>
+/\ tc = <<1, 0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0, 0>>
+/\ infl = <<<<>>, <<>>, <<>>>>
+/\ forf = <<0, 0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0, 0>>
+
+3061 states generated, 1653 distinct states found, 1193 states left on queue.
+The depth of the complete state graph search is 9.
+The average outdegree of the complete state graph is 4 (minimum is 0, the maximum 10 and the 95th percentile is 8).
+Finished in 00s at (2026-10-28 13:09:07)

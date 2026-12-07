@@ -1,0 +1,21 @@
+{
+  "channelId": "0xc7cb2156add2a269b6ba4905bd2dbbeef15a294c5be6ad1586ff356f2b2b6ed6",
+  "channelConfig": {
+    "payer": "0x40daa9c322D9D665115d6c13232b0e85f1f40c01",
+    "payerAuthorizer": "0x40daa9c322D9D665115d6c13232b0e85f1f40c01",
+    "receiver": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "receiverAuthorizer": "0x976EA74026E726554dB657fA54763abd0C3a0aa9",
+    "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+    "withdrawDelay": 900,
+    "salt": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "chargedCumulativeAmount": "1000",
+  "signedMaxClaimable": "1000",
+  "signature": "0x2871b2503439a72991faa9bc071f9829dda9c68ae2bcfb054084d325ce1d363c3c8fb077291c3a59fcd6beddd41274a1567e02aacb0d6fdc06c1c93ce3a6d1061c",
+  "balance": "10000",
+  "totalClaimed": "0",
+  "withdrawRequestedAt": 0,
+  "refundNonce": 0,
+  "onchainSyncedAt": 1796583587174,
+  "lastRequestTimestamp": 1796583587174
+}

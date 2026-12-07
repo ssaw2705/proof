@@ -1,0 +1,89 @@
+State 1: <Initial predicate>
+    now = 0
+    bal = <<2, 2, 2>>
+    chD = <<0, 0, 0>>
+    chV = <<0, 0, 0>>
+    crashed = FALSE
+    failCount = 0
+    forf = <<0, 0, 0>>
+    infl = <<<<>>, <<>>, <<>>>>
+    lost = <<0, 0, 0>>
+    pend = <<0, 0, 0>>
+    pendUsed = <<FALSE, FALSE, FALSE>>
+    quar = <<FALSE, FALSE, FALSE>>
+    refundAmt = <<0, 0, 0>>
+    refundUsed = <<FALSE, FALSE, FALSE>>
+    reqs = <<0, 0, 0>>
+    rolled = FALSE
+    rowFail = <<0, 0, 0>>
+    sigOK = <<TRUE, TRUE, TRUE>>
+    snap = <<0, 0, 0>>
+    snapTaken = FALSE
+    st = << <<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">> >>
+    tc = <<0, 0, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+    wAmt = <<0, 0, 0>>
+    wAt = <<0, 0, 0>>
+    wCount = <<0, 0, 0>>
+State 2: <Tick>
+    now = 1
+State 3: <Serve>
+    chD = <<1, 0, 0>>
+    chV = <<1, 0, 0>>
+    reqs = <<1, 0, 0>>
+    st = << <<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">> >>
+State 4: <Submit>
+    tx = [rows |-> {[ch |-> 1, t |-> 1]}, landAt |-> 2]
+State 5: <Serve>
+    chD = <<2, 0, 0>>
+    chV = <<2, 0, 0>>
+    reqs = <<2, 0, 0>>
+    st = << <<"OPEN", "OPEN", "NONE">>, <<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">> >>
+State 6: <Initiate>
+    wAmt = <<1, 0, 0>>
+    wAt = <<1, 0, 0>>
+    wCount = <<1, 0, 0>>
+State 7: <Serve>
+    chD = <<2, 1, 0>>
+    chV = <<2, 1, 0>>
+    reqs = <<2, 1, 0>>
+    st = << <<"OPEN", "OPEN", "NONE">>, <<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">> >>
+State 8: <Initiate>
+    wAmt = <<1, 1, 0>>
+    wAt = <<1, 1, 0>>
+    wCount = <<1, 1, 0>>
+State 9: <Serve>
+    chD = <<2, 1, 1>>
+    chV = <<2, 1, 1>>
+    reqs = <<2, 1, 1>>
+    st = << <<"OPEN", "OPEN", "NONE">>, <<"OPEN", "NONE", "NONE">>, <<"OPEN", "NONE", "NONE">> >>
+State 10: <Initiate>
+    wAmt = <<1, 1, 2>>
+    wAt = <<1, 1, 1>>
+    wCount = <<1, 1, 1>>
+State 11: <Tick>
+    now = 2
+State 12: <Land>
+    st = << <<"PAID", "OPEN", "NONE">>, <<"OPEN", "NONE", "NONE">>, <<"OPEN", "NONE", "NONE">> >>
+    tc = <<1, 0, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+State 13: <Submit>
+    tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 3]
+State 14: <Tick>
+    now = 3
+State 15: <Land>
+    st = << <<"PAID", "PAID", "NONE">>, <<"OPEN", "NONE", "NONE">>, <<"OPEN", "NONE", "NONE">> >>
+    tc = <<2, 0, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+State 16: <Submit>
+    tx = [rows |-> {[ch |-> 2, t |-> 1]}, landAt |-> 4]
+State 17: <Tick>
+    now = 4
+State 18: <Land>
+    st = << <<"PAID", "PAID", "NONE">>, <<"PAID", "NONE", "NONE">>, <<"OPEN", "NONE", "NONE">> >>
+    tc = <<2, 1, 0>>
+    tx = [rows |-> {}, landAt |-> 0]
+State 19: <Tick>
+    now = 5
+State 20: <Tick>
+    now = 6

@@ -1,0 +1,9 @@
+{"ts":1795946854780,"event":"scenario-start","spec":{"scenario":"refund-late","config":"ENGINE:CM-noSprime","profile":"fast","seed":1,"params":{"accounts":64},"env":{"XG_PERIOD":"3600"},"tag":"v3"}}
+{"ts":1795946857029,"event":"open","label":"f-0","channelId":"0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461","status":200}
+{"ts":1795946859106,"event":"initiate","label":"f-0","channelId":"0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461","block":"47591106","status":"success","w":"5000","d":1795947758}
+{"ts":1795947694871,"event":"late-window","at":1795947694,"start":1795947693,"dMinusM":1795947698}
+{"ts":1795947699118,"event":"refund","success":false,"errorReason":"client-error","amount":"5000","price":"1000","ch":"5000","onchain":{"balance":"10000","totalClaimed":"0","withdrawAmount":"5000","initiatedAt":1795946858,"finalizeAfter":1795947758}}
+{"ts":1795947760705,"event":"finalize","label":"f-0","channelId":"0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461","block":"47591555","status":"success"}
+{"ts":1795947762745,"event":"late-relay","status":"success","tx":"0x758f7763c28df01f13494ff54430423442184dfcb66ecbb7de3db8d3a9ab0499","block":"47591556","amount":"5000","nonce":"0"}
+{"ts":1795947762748,"event":"final","onchain":{"balance":"0","totalClaimed":"0","withdrawAmount":"0","initiatedAt":0,"finalizeAfter":0}}
+{"ts":1795947822764,"event":"scenario-end","durationS":968}

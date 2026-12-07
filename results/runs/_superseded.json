@@ -1,0 +1,68 @@
+{
+ "note": "Ba nhóm lượt bị thay thế, dữ liệu giữ nguyên, campaign chạy lại các spec tương ứng: (1) engine 97c65d26 trước bản sửa PR3-01/PR3-02 (lượt rà 3): bước chọn lô của worker không được tuần tự hóa với cổng nhận, cổng của CM, CM-per, CM-edf dùng β nên có thể bị ảnh hưởng; (2) một thư mục trùng tên giữa hai slot; (3) lượt giao với một khoảng máy standby. Lý do từng lượt ở reasons.",
+ "runs": [
+  "20261114T010218Z_reservice-time_ENGINE-CM_capacity_s1_v2",
+  "20261114T010218Z_reservice-time_ENGINE-CM-per_capacity_s1_v2",
+  "20261114T010219Z_reservice-time_ENGINE-CM-edf_capacity_s1_v2",
+  "20261114T011914Z_burst_ENGINE-CM_capacity_s1_v2",
+  "20261114T013607Z_burst_ENGINE-CM-per_capacity_s1_v2",
+  "20261114T013833Z_reservice-amt_ENGINE-CM_capacity_s1_v2",
+  "20261114T050653Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2",
+  "20261114T024603Z_burst_ENGINE-CM-per_capacity_s2_v2",
+  "20261114T024607Z_burst_ENGINE-B5_capacity_s2_v2",
+  "20261114T024859Z_reservice-amt_ENGINE-CM_capacity_s2_v2",
+  "20261114T043305Z_reservice-amt_ENGINE-B5_capacity_s2_v2",
+  "20261114T043305Z_reservice-amt_ENGINE-CM-edf_capacity_s2_v2",
+  "20261114T043322Z_capacity_ENGINE-CM-nocnt_capacity_s2_v2",
+  "20261114T044958Z_reservice-time_ENGINE-CM_stress_s1_v2",
+  "20261114T045000Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2",
+  "20261114T045017Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2"
+ ],
+ "reasons": {
+  "20261114T010218Z_reservice-time_ENGINE-CM_capacity_s1_v2": "engine 97c65d26 (trước PR3-01/02)",
+  "20261114T010218Z_reservice-time_ENGINE-CM-per_capacity_s1_v2": "engine 97c65d26 (trước PR3-01/02)",
+  "20261114T010219Z_reservice-time_ENGINE-CM-edf_capacity_s1_v2": "engine 97c65d26 (trước PR3-01/02)",
+  "20261114T011914Z_burst_ENGINE-CM_capacity_s1_v2": "engine 97c65d26 (trước PR3-01/02)",
+  "20261114T013607Z_burst_ENGINE-CM-per_capacity_s1_v2": "engine 97c65d26 (trước PR3-01/02)",
+  "20261114T013833Z_reservice-amt_ENGINE-CM_capacity_s1_v2": "engine 97c65d26 (trước PR3-01/02)",
+  "20261114T050653Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2": "Trùng tên thư mục: slot 2 (n=30) và slot 3 (n=40) cùng bắt đầu lúc 05:06:53 UTC nên ghi chung một thư mục; slot 2 dừng sau 16 s (initiateWithdraw revert vì dữ liệu lẫn), slot 3 bị dừng tay lúc 05:10 UTC. Hai spec chạy lại; harness/run.ts từ nay thêm hậu tố _k<slot> và không tái dùng thư mục có sẵn.",
+  "20261114T024603Z_burst_ENGINE-CM-per_capacity_s2_v2": "Máy vào Modern Standby trong lượt, 02:57:33–04:31:31 UTC (5 638 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T024607Z_burst_ENGINE-B5_capacity_s2_v2": "Máy vào Modern Standby trong lượt, 02:57:33–04:31:31 UTC (5 638 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T024859Z_reservice-amt_ENGINE-CM_capacity_s2_v2": "Máy vào Modern Standby trong lượt, 02:57:33–04:31:31 UTC (5 638 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T043305Z_reservice-amt_ENGINE-B5_capacity_s2_v2": "Máy vào Modern Standby trong lượt, 04:46:19–04:46:25 UTC (6 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T043305Z_reservice-amt_ENGINE-CM-edf_capacity_s2_v2": "Máy vào Modern Standby trong lượt, 04:46:19–04:46:25 UTC (6 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T043322Z_capacity_ENGINE-CM-nocnt_capacity_s2_v2": "Máy vào Modern Standby trong lượt, 04:46:19–04:46:25 UTC (6 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T044958Z_reservice-time_ENGINE-CM_stress_s1_v2": "Máy vào Modern Standby trong lượt, 04:56:26–05:05:12 UTC (526 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T045000Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2": "Máy vào Modern Standby trong lượt, 04:56:26–05:05:12 UTC (526 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả.",
+  "20261114T045017Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2": "Máy vào Modern Standby trong lượt, 04:56:26–05:05:12 UTC (526 s) (results/runs/_host-standby.json, nhật ký System Kernel-Power 506/507). Mốc thời gian Anvil theo đồng hồ thật nên mọi deadline bị lệch; quy tắc: lượt nào giao với một khoảng standby thì bị thay thế và chạy lại, bất kể độ dài khoảng hay kết quả."
+ },
+ "groups": [
+  {
+   "note": "Hai lượt capacity ENGINE:CM-nocnt seed 1 với n = 26 và n = 30 khởi động cùng một giây trên slot 2 và 3; tên thư mục lượt (testbed/harness/run.ts) không có params và slot, mkdirSync(recursive) không báo lỗi, nên cả hai ghi chung một thư mục (log của cổng 20210 và 20310, 56 lần mở kênh, spec.json của lượt ghi sau). Verdict của thư mục này không thuộc lượt nào. Sửa 26/11/2026: tên có băm params và slot, tạo thư mục độc quyền; hai spec được chạy lại.",
+   "runs": [
+    "20261126T025242Z_capacity_ENGINE-CM-nocnt_capacity_s1_v2"
+   ]
+  },
+  {
+   "note": "Lần chạy đầu của phần 3 (26/11/2026, 06:42–07:32 UTC) với bộ phát hiện máy tạm dừng của 0340860d: spawnSync(chain/setup.ts) trong testbed/harness/run.ts chặn vòng lặp sự kiện 7–10 s ngay đầu lượt, nhịp 1 s ghi một khoảng tạm dừng giả (host-pauses.json, mốc trùng giờ bắt đầu lượt) và lượt bị đánh dấu aborted. Ba lượt cuối bị dừng tay khi phát hiện lỗi, không có STATUS. Máy không ngủ. Sửa: đặt lại mốc nhịp sau spawnSync; cả chín spec được chạy lại từ 11:01 UTC.",
+   "runs": [
+    "20261126T064206Z_burst_ENGINE-CM-per_capacity_s1_v2_p1a82d9_k2",
+    "20261126T064206Z_burst_ENGINE-CM-per_capacity_s2_v2_p1a82d9_k3",
+    "20261126T064206Z_reservice-time_ENGINE-CM-per_capacity_s1_v2_p1a82d9_k1",
+    "20261126T065902Z_reservice-amt_ENGINE-CM-edf_capacity_s2_v2_p1a82d9_k1",
+    "20261126T070129Z_burst_ENGINE-CM-per_capacity_s101_v2_p1a82d9_k2",
+    "20261126T070129Z_reservice-time_ENGINE-CM-perM120_capacity_s101_v2_p1a82d9_k3",
+    "20261126T071559Z_burst_ENGINE-CM-perM120_capacity_s101_v2_p1a82d9_k1",
+    "20261126T071826Z_reservice-time_ENGINE-CM-perM60_capacity_s102_v2_p1a82d9_k3",
+    "20261126T072053Z_burst_ENGINE-CM-perM60_capacity_s102_v2_p1a82d9_k2"
+   ]
+  },
+  {
+   "note": "Lỗi (K) ở bước ghi, campaign v3 phần 2 (tìm thấy 29/11/2026, sửa 30/11/2026 ở bản mã đóng băng thứ hai, ghi trong docs/reports/protocol_v2_3.md mục \"Lỗi (K) ở bước ghi\"). Trong hai lượt capacity ENGINE:CM n = 34 này, engine từ chối ghi phí của 8 request nạp ở bước ghi (sự kiện gate với payload deposit-commit, ok = false, lý do capacity của bộ đếm N_max), nhưng client vẫn nhận 200: SDK 2.28 (x402ResourceServer.settlePayment) bỏ qua lỗi ErrChannelBusy mà scheme ném trong hook afterSettle. clientLedger: servedNotCommitted = 8 ở mỗi lượt. Không có phí đã ghi nào bị mất (P2 = 0, tổn thất 0), nhưng lần từ chối không được thực thi. Tiêu chí thay thế: lượt có ít nhất một sự kiện như trên; mọi lượt khác của phần 1 và phần 2 có 0 sự kiện, không chạy vào nhánh đã sửa và được giữ. Hai spec được chạy lại trên bản mã mới, cùng máy của phần 2.",
+   "runs": [
+    "20261129T065020Z_capacity_ENGINE-CM_capacity_s1_v3_p222298_k1",
+    "20261129T065020Z_capacity_ENGINE-CM_capacity_s2_v3_p222298_k3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "20261206T214203Z_wload_ENGINE-CM-amt_capacity_s4_v5_p1a82d9_k3",
+  "scenario": "wload",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+    "accounts": 64
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 30,
+    "g4Definition": "L_eff",
+    "g4Holds": true,
+    "lEffMaxMs": 26283,
+    "lEffMedianMs": 26071,
+    "g4EnvMaxMs": 25221,
+    "tauDeclS": 5,
+    "tauMaxMs": 1761,
+    "tauHolds": true,
+    "deltaS": 1,
+    "reactionHolds": true
+  },
+  "classification": "in-assumption",
+  "workerReaction": {
+    "measured": true,
+    "intervals": 4,
+    "maxMs": 7,
+    "episodes": 4,
+    "neverMarked": 0,
+    "neverSubmitted": []
+  },
+  "heldClaimsWithoutHash": [],
+  "admissionToCommitMs": [
+    2199,
+    2079,
+    1787,
+    1644,
+    1516,
+    1974
+  ],
+  "refusedAtCommit": {
+    "deposit": 0,
+    "voucher": 0
+  },
+  "claimTiming": [
+    {
+      "tx": "0x9d718705ee1182d3145e20f57dd019a699e28d0045aa9a532f9f05b08081ecc1",
+      "claimId": "4fdf5a79-5b41-42b9-a8d2-29481905c917",
+      "sSendMs": 1796593366474,
+      "sWorkerMs": 1796593342456,
+      "oMs": 1796593368723,
+      "h": "47591120",
+      "block": "47591120",
+      "blockTs": 1796593367,
+      "sMarkMs": 1796593342440,
+      "lEffMs": 26283,
+      "g4EnvMs": 24544,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x949e78c4b3a8d5c598b11e5e150c359d362d6ba17da583cbc9c01631e59ac81b",
+      "claimId": "3a75fc56-f785-4e6a-a141-589d3e00e47b",
+      "sSendMs": 1796593396791,
+      "sWorkerMs": 1796593372779,
+      "oMs": 1796593398818,
+      "h": "47591135",
+      "block": "47591135",
+      "blockTs": 1796593398,
+      "sMarkMs": 1796593372767,
+      "lEffMs": 26051,
+      "g4EnvMs": 25221,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x4dd2b559281529efe3f61113412e12942571226d02fb4e9df59f5bd254dfbc73",
+      "claimId": "79abfaff-60f0-43a3-badd-3a3703a0f528",
+      "sSendMs": 1796593423095,
+      "sWorkerMs": 1796593399075,
+      "oMs": 1796593425132,
+      "h": "47591148",
+      "block": "47591148",
+      "blockTs": 1796593424,
+      "sMarkMs": 1796593399061,
+      "lEffMs": 26071,
+      "g4EnvMs": 24925,
+      "landing": "landed"
+    },
+    {
+      "tx": "0xf7b6b3146d058442e242a778c4576e212c6e6e4a9464a08ad02bcab1fcfedffb",
+      "claimId": "a00c9347-b782-4df1-a211-c0253bfdc5cb",
+      "sSendMs": 1796593449161,
+      "sWorkerMs": 1796593425150,
+      "oMs": 1796593451197,
+      "h": "47591161",
+      "block": "47591161",
+      "blockTs": 1796593450,
+      "sMarkMs": 1796593425140,
+      "lEffMs": 26057,
+      "g4EnvMs": 24850,
+      "landing": "landed"
+    },
+    {
+      "tx": "0xc656ae97bbef8de70e0d483259c8433f1f9748122e568fc9cb03fcdd7f1630f3",
+      "claimId": "89031163-90e5-46a9-87ca-32812fb937d1",
+      "sSendMs": 1796593475234,
+      "sWorkerMs": 1796593451213,
+      "oMs": 1796593477276,
+      "h": "47591174",
+      "block": "47591174",
+      "blockTs": 1796593476,
+      "sMarkMs": 1796593451204,
+      "lEffMs": 26072,
+      "g4EnvMs": 24787,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x43684d9b3d71f9ed7a02848a3fd11db6b4df1984b9c64118f42b924a43c03f16",
+      "claimId": "bcb554aa-0845-440f-a396-0bf35f74a6ac",
+      "sSendMs": 1796593501309,
+      "sWorkerMs": 1796593477294,
+      "oMs": 1796593503346,
+      "h": "47591187",
+      "block": "47591187",
+      "blockTs": 1796593502,
+      "sMarkMs": 1796593477283,
+      "lEffMs": 26063,
+      "g4EnvMs": 24706,
+      "landing": "landed"
+    }
+  ],
+  "withdrawalTiming": [
+    {
+      "channelId": "0x9b3f4cfe7d0317654b73bb86e9b0b985f125429683545d6115b8945ee46fe738",
+      "tx": "0x9c75240fdc2aa8d0009a34d646b2ba0a0cbbf1837cc87e0045d7c578f2d2fe91",
+      "logIndex": 0,
+      "block": "47591107",
+      "h": "47591107",
+      "blockTs": 1796593341,
+      "seenAtMs": 1796593342435,
+      "tauObsMs": 1435
+    },
+    {
+      "channelId": "0xc910cf303323a4c19638ee2ce36bfc3f258ebef964c485fb68fd2f9631e89125",
+      "tx": "0x50ee2e27aa023514df03910243f38ec8f02d316b73ec22d19b0600090cff6c07",
+      "logIndex": 0,
+      "block": "47591122",
+      "h": "47591122",
+      "blockTs": 1796593371,
+      "seenAtMs": 1796593372761,
+      "tauObsMs": 1761
+    },
+    {
+      "channelId": "0xa67e51738b8368f1d2cf73b15ecdc96f4335e60f4c332098c327c95e89d2ad1d",
+      "tx": "0x296532f1042a135eb4098feee9d18c5b2965591b9c978d56f0d1c68597264f52",
+      "logIndex": 0,
+      "block": "47591137",
+      "h": "47591137",
+      "blockTs": 1796593402,
+      "seenAtMs": 1796593402094,
+      "tauObsMs": 94
+    },
+    {
+      "channelId": "0x777bc70ed7eca328be5b4bcf39aa7560d927fc2aa6f0b755732c65636c83ee1b",
+      "tx": "0x37893e5add515a8ff262f7268cf6f12ce065b974eea10b9e26b272f3265ac8c1",
+      "logIndex": 0,
+      "block": "47591152",
+      "h": "47591152",
+      "blockTs": 1796593432,
+      "seenAtMs": 1796593432772,
+      "tauObsMs": 772
+    },
+    {
+      "channelId": "0x04ba163f2d3df6328f74da5dc0fdf7522b08aeddb89e1ff8fd6f1d9d1834c869",
+      "tx": "0x847108e6e5c1fdb2480226ce69312e927ff82f5e4e2bb1ab1bfdea75021ddcc9",
+      "logIndex": 0,
+      "block": "47591167",
+      "h": "47591167",
+      "blockTs": 1796593462,
+      "seenAtMs": 1796593463140,
+      "tauObsMs": 1140
+    },
+    {
+      "channelId": "0xa9754d95ff0340f5d8110aaf4138d4e631dee964a646965424c3b4a72a5e7832",
+      "tx": "0x6f5a0cef552770e22d1d54dcc75eef02e4f916446978a650dda072df1280b42b",
+      "logIndex": 0,
+      "block": "47591182",
+      "h": "47591182",
+      "blockTs": 1796593492,
+      "seenAtMs": 1796593492820,
+      "tauObsMs": 820
+    }
+  ],
+  "deadline": [
+    {
+      "channelId": "0x9b3f4cfe7d0317654b73bb86e9b0b985f125429683545d6115b8945ee46fe738",
+      "role": "honest",
+      "tw": 1796593341,
+      "d": 1796594241,
+      "tf": 1796594243,
+      "w": "600000",
+      "exposedAtTw": "1000",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0xc910cf303323a4c19638ee2ce36bfc3f258ebef964c485fb68fd2f9631e89125",
+      "role": "honest",
+      "tw": 1796593371,
+      "d": 1796594271,
+      "tf": 1796594273,
+      "w": "600000",
+      "exposedAtTw": "1000",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0xa67e51738b8368f1d2cf73b15ecdc96f4335e60f4c332098c327c95e89d2ad1d",
+      "role": "honest",
+      "tw": 1796593402,
+      "d": 1796594302,
+      "tf": 1796594305,
+      "w": "600000",
+      "exposedAtTw": "1000",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0x777bc70ed7eca328be5b4bcf39aa7560d927fc2aa6f0b755732c65636c83ee1b",
+      "role": "honest",
+      "tw": 1796593432,
+      "d": 1796594332,
+      "tf": 1796594335,
+      "w": "600000",
+      "exposedAtTw": "1000",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0x04ba163f2d3df6328f74da5dc0fdf7522b08aeddb89e1ff8fd6f1d9d1834c869",
+      "role": "honest",
+      "tw": 1796593462,
+      "d": 1796594362,
+      "tf": 1796594365,
+      "w": "599000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0xa9754d95ff0340f5d8110aaf4138d4e631dee964a646965424c3b4a72a5e7832",
+      "role": "honest",
+      "tw": 1796593492,
+      "d": 1796594392,
+      "tf": 1796594395,
+      "w": "600000",
+      "exposedAtTw": "1000",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    }
+  ],
+  "p2Violations": 0,
+  "withdrawals": 6,
+  "exposedAtTwChannels": 5,
+  "exposedUnpaidAtFinalize": "0",
+  "oracle": {
+    "totals": {
+      "C": "6000",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "0",
+      "L_hoàn": "0",
+      "L_chứng_cứ": "0",
+      "L_khác": "0",
+      "Q": "0",
+      "Z": "0"
+    },
+    "totalObligated": "6000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "0",
+  "forfeited": "0",
+  "lossInclForfeit": "0",
+  "clientLedger": {
+    "served": 6,
+    "committed": 6,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": null,
+  "outage": null,
+  "honestProgress": {
+    "fromS": 1796593339,
+    "untilS": 1796594486.578,
+    "paidBlocks": 6,
+    "maxGapS": 985,
+    "unpaidAtEnd": "0"
+  },
+  "requests": {
+    "honest": {
+      "sent": 1678,
+      "ok": 6,
+      "rejected": 1672,
+      "errors": 0
+    }
+  },
+  "gateRejects": {
+    "withdrawal-time": 1672
+  },
+  "claims": {
+    "submitted": 6,
+    "succeeded": 6,
+    "failures": {},
+    "txs": 6,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "378696",
+    "gasWei": "378696002650872",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

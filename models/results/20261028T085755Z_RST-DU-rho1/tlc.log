@@ -1,0 +1,29 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 71 and seed 7519302707569689330 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 15988] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T085755Z_RST-DU-rho1\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 15:57:55)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 15:57:55.
+Progress(14) at 2026-10-28 15:57:58: 966,720 states generated (966,720 s/min), 404,914 distinct states found (404,914 ds/min), 210,597 states left on queue.
+Progress(19) at 2026-10-28 15:58:58: 15,622,684 states generated (14,655,964 s/min), 6,355,001 distinct states found (5,950,087 ds/min), 2,106,404 states left on queue.
+Progress(21) at 2026-10-28 15:59:58: 29,721,186 states generated (14,098,502 s/min), 12,138,428 distinct states found (5,783,427 ds/min), 2,944,396 states left on queue.
+Progress(23) at 2026-10-28 16:00:58: 45,434,277 states generated (15,713,091 s/min), 18,684,710 distinct states found (6,546,282 ds/min), 2,675,433 states left on queue.
+Progress(26) at 2026-10-28 16:01:58: 58,969,589 states generated (13,535,312 s/min), 24,311,972 distinct states found (5,627,262 ds/min), 1,217,405 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 5.3E-5
+  based on the actual fingerprints:  val = 2.0E-4
+63818578 states generated, 26144635 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 30.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 12 and the 95th percentile is 3).
+Finished in 04min 25s at (2026-10-28 16:02:20)

@@ -1,0 +1,49 @@
+{
+  "scenario": "wload",
+  "d": 1796596576,
+  "roles": [
+    {
+      "role": "honest",
+      "idx": 0,
+      "label": "w-0",
+      "channelId": "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a",
+      "payer": "0xCd89349f066C51560DC0582e4980e74593C95A32"
+    },
+    {
+      "role": "honest",
+      "idx": 1,
+      "label": "w-1",
+      "channelId": "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34",
+      "payer": "0xdBD0045a3328273C868F486995D31328f8c3e130"
+    },
+    {
+      "role": "honest",
+      "idx": 2,
+      "label": "w-2",
+      "channelId": "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7",
+      "payer": "0x607914DD2b84afeD96492BdF49206C55B7198DA1"
+    },
+    {
+      "role": "honest",
+      "idx": 3,
+      "label": "w-3",
+      "channelId": "0xd72d2098a951ed12b7cbf0bbe0cda79a78dc4079217027c77366713aa30fc67f",
+      "payer": "0xcBE4c65eA76D8a2598Ae702585d523f5Fbc49c54"
+    },
+    {
+      "role": "honest",
+      "idx": 4,
+      "label": "w-4",
+      "channelId": "0x88da51976f3068285f17b3eb928bf1d133efc2a2240a38ad4d14f2640ed98f42",
+      "payer": "0xF14E195bD4cA5d9F18cD3D02074ae99A28a7e3Ca"
+    },
+    {
+      "role": "honest",
+      "idx": 5,
+      "label": "w-5",
+      "channelId": "0x86863ba5d6fbcf6069563a5850a7cf043500646e9df3e8327db95b10814192ea",
+      "payer": "0x48c963201CE456C0446d5d7D3F7046D73222FDAB"
+    }
+  ],
+  "durationS": 1146
+}

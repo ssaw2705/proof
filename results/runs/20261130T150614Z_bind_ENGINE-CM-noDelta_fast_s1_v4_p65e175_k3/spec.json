@@ -1,0 +1,13 @@
+{
+  "scenario": "bind",
+  "config": "ENGINE:CM-noDelta",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+    "accounts": 64,
+    "mode": "edge",
+    "k": 12,
+    "stagS": 20
+  },
+  "tag": "v4"
+}

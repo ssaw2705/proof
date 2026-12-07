@@ -1,0 +1,27 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 4 and seed -2145991277619485732 with 6 workers on 16 cores with 1820MB heap and 64MB offheap memory [pid: 22920] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\AppData\Local\Temp\claude\4c23217ddd96c160\8b09237d-8273-4dc5-85fe-8555a5b4d19c\scratchpad\tla-x\committed\CQC.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CQC
+Starting... (2026-11-30 17:35:40)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-30 17:35:40.
+Progress(13) at 2026-11-30 17:35:43: 1,162,132 states generated (1,162,132 s/min), 438,265 distinct states found (438,265 ds/min), 191,620 states left on queue.
+Progress(22) at 2026-11-30 17:36:43: 22,826,515 states generated (21,664,383 s/min), 7,378,640 distinct states found (6,940,375 ds/min), 1,283,772 states left on queue.
+Progress(27) at 2026-11-30 17:37:43: 47,303,063 states generated (24,476,548 s/min), 13,511,678 distinct states found (6,133,038 ds/min), 846,441 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 3.9E-5
+  based on the actual fingerprints:  val = 1.4E-7
+60934560 states generated, 16127832 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 38.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 11 and the 95th percentile is 3).
+Finished in 02min 32s at (2026-11-30 17:38:12)

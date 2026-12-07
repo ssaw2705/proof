@@ -1,0 +1,100 @@
+{
+  "id": "20261129T104001Z_crash-e_ENGINE-CM_fast_s1_v3_p1a82d9_k2",
+  "scenario": "crash-e",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+    "accounts": 64
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 10,
+    "g4Definition": "L_eff",
+    "g4Holds": true,
+    "lEffMaxMs": 1058,
+    "lEffMedianMs": 1058,
+    "g4EnvMaxMs": -200,
+    "tauDeclS": 5,
+    "tauMaxMs": "not-applicable",
+    "tauHolds": "not-applicable"
+  },
+  "classification": "in-assumption",
+  "claimTiming": [
+    {
+      "tx": "0x4013e9e29880af40b6eddd913b0d11cb53b7abb5a382c38304ceb74818ab0991",
+      "claimId": "33465aee-297b-46f6-8326-e3ec8d31c302",
+      "sSendMs": 1795948881210,
+      "sWorkerMs": 1795948881200,
+      "oMs": 1795948882242,
+      "h": "47591138",
+      "block": "47591138",
+      "blockTs": 1795948881,
+      "sMarkMs": 1795948881184,
+      "lEffMs": 1058,
+      "g4EnvMs": -200,
+      "landing": "landed"
+    }
+  ],
+  "withdrawalTiming": [],
+  "deadline": [],
+  "p2Violations": 0,
+  "withdrawals": 0,
+  "exposedAtTwChannels": 0,
+  "exposedUnpaidAtFinalize": "0",
+  "oracle": {
+    "totals": {
+      "C": "48000",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "0",
+      "L_hoàn": "0",
+      "L_chứng_cứ": "0",
+      "L_khác": "0",
+      "Q": "0",
+      "Z": "0"
+    },
+    "totalObligated": "48000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "0",
+  "forfeited": "0",
+  "lossInclForfeit": "0",
+  "clientLedger": {
+    "served": 48,
+    "committed": 48,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": null,
+  "requests": {
+    "honest": {
+      "sent": 48,
+      "ok": 48,
+      "rejected": 0,
+      "errors": 0
+    }
+  },
+  "gateRejects": {},
+  "claims": {
+    "submitted": 1,
+    "succeeded": 1,
+    "failures": {},
+    "txs": 1,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "124452",
+    "gasWei": "124452000871164",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

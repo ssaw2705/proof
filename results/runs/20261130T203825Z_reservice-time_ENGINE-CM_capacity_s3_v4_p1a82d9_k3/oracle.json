@@ -1,0 +1,102 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47591105",
+  "endBlock": "47591605",
+  "tStar": 1796072122000,
+  "H": 1796072122000,
+  "thetaLateMs": 600000,
+  "tsSlackMs": 3000,
+  "nObligations": 707,
+  "totalObligated": "707000",
+  "totals": {
+    "C": "705000",
+    "C_trễ": "2000",
+    "F": "0",
+    "L_rút": "0",
+    "L_hoàn": "0",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "0",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [
+    {
+      "channelId": "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34",
+      "claimed": "705000",
+      "allocated": "705000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a",
+      "claimed": "1000",
+      "allocated": "1000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7",
+      "claimed": "1000",
+      "allocated": "1000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    }
+  ],
+  "epochs": {
+    "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ],
+    "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0x8d593d0c7230e1c0c115795857607c51b8abf57a2253d37d0439532db364169a",
+      "known": true,
+      "balance": "1000",
+      "totalClaimed": "1000"
+    },
+    {
+      "channelId": "0x733e310efbafc425c3c4af976ca63a1096ebd1d013c8532a2c07d81d1a559c34",
+      "known": true,
+      "balance": "705000",
+      "totalClaimed": "705000"
+    },
+    {
+      "channelId": "0xc105ca06c1e52878889c737f6e89b4bb865d0dac7c94240843f23f8fe046adf7",
+      "known": true,
+      "balance": "1000",
+      "totalClaimed": "1000"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 4,
+    "WithdrawInitiated": 3,
+    "Claimed": 31,
+    "WithdrawFinalized": 3
+  },
+  "transactionMetadata": {
+    "source": "chain-events.jsonl",
+    "eventfulTransactions": 41,
+    "receiptGasAvailable": false,
+    "revertedEventlessTransactionsIncluded": false
+  }
+}

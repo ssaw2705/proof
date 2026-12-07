@@ -1,0 +1,13 @@
+{
+  "scenario": "refund-late",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+    "accounts": 64
+  },
+  "env": {
+    "XG_PERIOD": "3600"
+  },
+  "tag": "v3"
+}

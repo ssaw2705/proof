@@ -1,0 +1,54 @@
+State 1: <Initial predicate>
+    age = <<0>>
+    bal = <<3>>
+    ch = <<0>>
+    fl = <<0>>
+    idle = 0
+    rem = <<0>>
+    res = <<0>>
+    tc = <<0>>
+    txIn = 0
+    w = <<0>>
+State 2: <Reserve>
+    res = <<1>>
+State 3: <Commit>
+    ch = <<1>>
+    res = <<0>>
+State 4: <Initiate>
+    rem = <<10>>
+    w = <<2>>
+State 5: <Tick>
+    rem = <<9>>
+State 6: <Tick>
+    rem = <<8>>
+State 7: <Tick>
+    rem = <<7>>
+State 8: <Tick>
+    rem = <<6>>
+State 9: <Tick>
+    rem = <<5>>
+State 10: <Reserve>
+    res = <<2>>
+State 11: <Tick>
+    age = <<1>>
+    rem = <<4>>
+State 12: <Submit>
+    fl = <<1>>
+    txIn = 2
+State 13: <Commit>
+    age = <<0>>
+    ch = <<2>>
+    res = <<0>>
+State 14: <Tick>
+    rem = <<3>>
+    txIn = 1
+State 15: <Tick>
+    rem = <<2>>
+    txIn = 0
+State 16: <Land>
+    fl = <<0>>
+    tc = <<1>>
+State 17: <Tick>
+    rem = <<1>>
+State 18: <Tick>
+    rem = <<0>>

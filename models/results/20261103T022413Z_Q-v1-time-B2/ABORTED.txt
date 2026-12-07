@@ -1,0 +1,3 @@
+Lượt bị TLC dừng sau khoảng 3 giây lúc 02:24Z ngày 03/11/2026, chưa có kết luận (summary.json ghi "error").
+Nguyên nhân: ổ C: hết chỗ (còn 0,28 GB) khi TLC ghi hàng đợi trạng thái vào thư mục metadir mặc định trong %TEMP% (xem cuối tlc.log: "There is not enough space on the disk"). Không phải lỗi của mô hình hay cấu hình.
+Đã chạy lại thành một thư mục mới với TLC_METADIR trên ổ D:. Không dùng thư mục này làm bằng chứng.

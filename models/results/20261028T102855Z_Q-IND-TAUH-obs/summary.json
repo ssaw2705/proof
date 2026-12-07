@@ -1,0 +1,49 @@
+{
+  "name": "Q-IND-TAUH-obs",
+  "model": "ClaimQueue",
+  "mode": "ind",
+  "purpose": "Quy nạp với độ trễ khác nhau, khóa theo thứ tự thấy",
+  "maps": "09 Bổ đề 5′ (b)",
+  "expect": "hold",
+  "params": {
+    "NChan": 3,
+    "Dep": 2,
+    "D": 6,
+    "Lmax": 1,
+    "M": 1,
+    "B": 1,
+    "Late": 1,
+    "Tau": [
+      2,
+      0,
+      0
+    ],
+    "TimeMode": "dbf",
+    "KeyMode": "obs",
+    "Rules": [
+      "EDFU",
+      "CNT",
+      "SR16"
+    ]
+  },
+  "invariants": [
+    "IndInv",
+    "P2"
+  ],
+  "started": "2026-10-28T10:28:55.924718+00:00",
+  "ended": "2026-10-28T10:32:22.181949+00:00",
+  "wall_seconds": 206.3,
+  "exit_code": 0,
+  "spec_sha256": "a5d1506640cb5979a7838385a5be5655299a83a1429650b114cf59f69d8213dd",
+  "tla2tools_sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+  "tlc_version": "2.19 of 08 August 2024 (rev: 5a47802)",
+  "java": "Temurin 21.0.12.1",
+  "command": "java.exe -XX:+UseParallelGC -Xmx4g -cp C:\\Users\\user\\OneDrive\\Documents\\Repository\\x402guard\\tools\\tla\\tla2tools.jar tlc2.TLC -workers 8 -deadlock -metadir C:\\Users\\user\\AppData\\Local\\Temp\\tlc_meta_20261028T102855Z_Q-IND-TAUH-obs -config config.cfg MC.tla",
+  "outcome": "hold",
+  "generated": 26433366,
+  "distinct": 6004740,
+  "left": 0,
+  "depth": 1,
+  "time": "03min 25s",
+  "matches_expectation": true
+}

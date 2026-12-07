@@ -1,0 +1,85 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 129 and seed 3663764073291020894 with 4 workers on 16 cores with 2731MB heap and 64MB offheap memory [pid: 3420] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T095435Z_Q-v1-time\MC.tla
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T095435Z_Q-v1-time\ClaimQueue.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueue
+Semantic errors:
+
+*** Errors: 6
+
+line 141, col 45 to line 141, col 45 of module ClaimQueue
+
+Could not find declaration or definition of symbol '-.'.
+
+
+line 141, col 45 to line 141, col 49 of module ClaimQueue
+
+Couldn't resolve prefix operator symbol `-.'.
+
+
+line 173, col 51 to line 173, col 51 of module ClaimQueue
+
+Could not find declaration or definition of symbol '-.'.
+
+
+line 173, col 51 to line 173, col 55 of module ClaimQueue
+
+Couldn't resolve prefix operator symbol `-.'.
+
+
+line 199, col 25 to line 199, col 25 of module ClaimQueue
+
+Could not find declaration or definition of symbol '-.'.
+
+
+line 199, col 25 to line 199, col 29 of module ClaimQueue
+
+Couldn't resolve prefix operator symbol `-.'.
+
+
+
+Semantic processing of module MC
+Semantic errors:
+
+*** Errors: 6
+
+line 141, col 45 to line 141, col 45 of module ClaimQueue
+
+Could not find declaration or definition of symbol '-.'.
+
+
+line 141, col 45 to line 141, col 49 of module ClaimQueue
+
+Couldn't resolve prefix operator symbol `-.'.
+
+
+line 173, col 51 to line 173, col 51 of module ClaimQueue
+
+Could not find declaration or definition of symbol '-.'.
+
+
+line 173, col 51 to line 173, col 55 of module ClaimQueue
+
+Couldn't resolve prefix operator symbol `-.'.
+
+
+line 199, col 25 to line 199, col 25 of module ClaimQueue
+
+Could not find declaration or definition of symbol '-.'.
+
+
+line 199, col 25 to line 199, col 29 of module ClaimQueue
+
+Couldn't resolve prefix operator symbol `-.'.
+
+
+
+Starting... (2026-10-28 16:54:35)
+Error: Parsing or semantic analysis failed.
+Finished in 00s at (2026-10-28 16:54:35)

@@ -1,0 +1,142 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47591103",
+  "endBlock": "47591146",
+  "tStar": 1795949006000,
+  "H": 1795949006000,
+  "thetaLateMs": 600000,
+  "tsSlackMs": 2000,
+  "nObligations": 48,
+  "totalObligated": "48000",
+  "totals": {
+    "C": "24000",
+    "C_trễ": "0",
+    "F": "24000",
+    "L_rút": "0",
+    "L_hoàn": "0",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "0",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [
+    {
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "claimed": "8000",
+      "allocated": "8000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "claimed": "8000",
+      "allocated": "8000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    },
+    {
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "claimed": "8000",
+      "allocated": "8000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    }
+  ],
+  "epochs": {
+    "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0",
+        "closeT": 1795948929687,
+        "cause": "recreated"
+      },
+      {
+        "epoch": 2,
+        "openT": 1795948929687,
+        "beta": "0",
+        "closeT": 1795948935121,
+        "cause": "observed"
+      },
+      {
+        "epoch": 3,
+        "openT": 1795948935121,
+        "beta": "2000"
+      }
+    ],
+    "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0",
+        "closeT": 1795948929720,
+        "cause": "recreated"
+      },
+      {
+        "epoch": 2,
+        "openT": 1795948929720,
+        "beta": "0",
+        "closeT": 1795948935131,
+        "cause": "observed"
+      },
+      {
+        "epoch": 3,
+        "openT": 1795948935131,
+        "beta": "2000"
+      }
+    ],
+    "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0",
+        "closeT": 1795948929726,
+        "cause": "recreated"
+      },
+      {
+        "epoch": 2,
+        "openT": 1795948929726,
+        "beta": "0",
+        "closeT": 1795948935174,
+        "cause": "observed"
+      },
+      {
+        "epoch": 3,
+        "openT": 1795948935174,
+        "beta": "2000"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "known": true,
+      "balance": "50000",
+      "totalClaimed": "8000"
+    },
+    {
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "known": true,
+      "balance": "50000",
+      "totalClaimed": "8000"
+    },
+    {
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "known": true,
+      "balance": "50000",
+      "totalClaimed": "8000"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 3,
+    "Claimed": 3
+  },
+  "transactionMetadata": {
+    "source": "chain-events.jsonl",
+    "eventfulTransactions": 4,
+    "receiptGasAvailable": false,
+    "revertedEventlessTransactionsIncluded": false
+  }
+}

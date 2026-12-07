@@ -1,0 +1,243 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 77 and seed 3052761681036614489 with 6 workers on 16 cores with 1820MB heap and 64MB offheap memory [pid: 15116] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Study\HK5\Blockchain\x402guard\models\results\20261113T203928Z_Q-v1-time-B1-tw\MC.tla
+Parsing file D:\Study\HK5\Blockchain\x402guard\models\results\20261113T203928Z_Q-v1-time-B1-tw\ClaimQueue.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueue
+Semantic processing of module MC
+Starting... (2026-11-14 03:39:28)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-14 03:39:28.
+Error: Invariant P2 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<0, 0, 0>>
+/\ rem = <<0, 0, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 2: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<3, 0, 0>>
+/\ rem = <<5, 0, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 3: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<3, 3, 0>>
+/\ rem = <<5, 5, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 4: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<0, 1, 0>>
+/\ w = <<3, 3, 0>>
+/\ rem = <<5, 5, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 5: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<1, 1, 0>>
+/\ w = <<3, 3, 0>>
+/\ rem = <<5, 5, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 6: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<1, 1, 0>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<5, 5, 5>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 7: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<5, 5, 5>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 8: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 1
+/\ ch = <<1, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<5, 5, 5>>
+/\ fl = <<1, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 9: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 1
+/\ ch = <<2, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<5, 5, 5>>
+/\ fl = <<1, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 10: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<2, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<4, 4, 4>>
+/\ fl = <<1, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 11: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<2, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<4, 4, 4>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 12: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 1
+/\ ch = <<2, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<4, 4, 4>>
+/\ fl = <<2, 0, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 13: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 1
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<4, 4, 4>>
+/\ fl = <<2, 0, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 14: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<2, 0, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 15: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<2, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 16: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 1
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<3, 0, 0>>
+/\ tc = <<2, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 17: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<2, 2, 2>>
+/\ fl = <<3, 0, 0>>
+/\ tc = <<2, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 18: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<2, 2, 2>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<3, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 19: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 1
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<2, 2, 2>>
+/\ fl = <<0, 1, 0>>
+/\ tc = <<3, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 20: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<1, 1, 1>>
+/\ fl = <<0, 1, 0>>
+/\ tc = <<3, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 21: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<1, 1, 1>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<3, 1, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 22: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<3, 3, 3>>
+/\ txIn = 0
+/\ ch = <<3, 1, 1>>
+/\ w = <<3, 3, 3>>
+/\ rem = <<0, 0, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<3, 1, 0>>
+/\ vis = <<0, 0, 0>>
+
+3608 states generated, 760 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 22.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 4 and the 95th percentile is 2).
+Finished in 00s at (2026-11-14 03:39:29)

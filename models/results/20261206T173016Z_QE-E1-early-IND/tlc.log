@@ -1,0 +1,66 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 8 and seed -2139185870886409440 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 12032] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Batch-\x402guard\models\results\20261206T173016Z_QE-E1-early-IND\MC.tla
+Parsing file D:\Batch-\x402guard\models\results\20261206T173016Z_QE-E1-early-IND\ClaimQueueEps.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueueEps
+Semantic processing of module MC
+Starting... (2026-12-07 00:30:16)
+Computing initial states...
+Computed 2 initial states...
+Computed 4 initial states...
+Computed 8 initial states...
+Computed 16 initial states...
+Computed 32 initial states...
+Computed 64 initial states...
+Computed 128 initial states...
+Computed 256 initial states...
+Computed 512 initial states...
+Computed 1024 initial states...
+Computed 2048 initial states...
+Computed 4096 initial states...
+Computed 8192 initial states...
+Computed 16384 initial states...
+Computed 32768 initial states...
+Computed 65536 initial states...
+Computed 131072 initial states...
+Finished computing initial states: 137592 distinct states generated at 2026-12-07 00:30:18.
+Error: Invariant IndInv is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<0, 1>>
+/\ off = 0
+/\ txIn = 0
+/\ idle = 1
+/\ ch = <<0, 1>>
+/\ w = <<0, 1>>
+/\ rem = <<0, 2>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+State 2: <Tick line 208, col 5 to line 216, col 49 of module ClaimQueueEps>
+/\ bal = <<0, 1>>
+/\ off = 0
+/\ txIn = 0
+/\ idle = 0
+/\ ch = <<0, 1>>
+/\ w = <<0, 1>>
+/\ rem = <<0, 1>>
+/\ res = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ age = <<0, 0>>
+
+139574 states generated, 137595 distinct states found, 137244 states left on queue.
+The depth of the complete state graph search is 2.
+The average outdegree of the complete state graph is 0 (minimum is 0, the maximum 0 and the 95th percentile is 0).
+Finished in 02s at (2026-12-07 00:30:18)

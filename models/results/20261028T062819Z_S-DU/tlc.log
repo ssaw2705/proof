@@ -1,0 +1,486 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 67 and seed 5597088311247147864 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 26952] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 13:28:20)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 13:28:20.
+Progress(13) at 2026-10-28 13:28:23: 1,572,228 states generated (1,572,228 s/min), 508,073 distinct states found (508,073 ds/min), 279,210 states left on queue.
+Error: Invariant P2_Deadline is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ chD = <<0, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<0, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<0, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<0, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = FALSE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 2: <Crash line 314, col 5 to line 326, col 34 of module BatchSettlement>
+/\ chD = <<0, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<0, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<0, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<0, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 3: <Begin line 203, col 5 to line 211, col 57 of module BatchSettlement>
+/\ chD = <<0, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<0, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<1, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<0, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"NONE", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<0>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 4: <Commit line 214, col 5 to line 222, col 42 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<1, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<0, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = FALSE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 5: <Snap line 329, col 5 to line 334, col 51 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<1, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 6: <Begin line 203, col 5 to line 211, col 57 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<1>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 7: <Commit line 214, col 5 to line 222, col 42 of module BatchSettlement>
+/\ chD = <<2, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<2, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "OPEN", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 8: <Submit line 363, col 5 to line 369, col 72 of module BatchSettlement>
+/\ chD = <<2, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<2, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "OPEN", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 1]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<0, 0>>
+/\ rolled = FALSE
+/\ wCount = <<0, 0>>
+/\ resync = FALSE
+
+State 9: <Rollback line 337, col 5 to line 349, col 34 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<2, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<FALSE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 1]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<0, 0>>
+/\ resync = TRUE
+
+State 10: <RefundSel line 228, col 5 to line 238, col 42 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<0, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 1]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<0, 0>>
+/\ resync = TRUE
+
+State 11: <Initiate line 278, col 5 to line 284, col 51 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 0
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<1, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 1]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<1, 0>>
+/\ resync = TRUE
+
+State 12: <Tick line 401, col 5 to line 408, col 65 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<FALSE, FALSE>>
+/\ now = 1
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<1, 0>>
+/\ rowFail = <<0, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {[ch |-> 1, t |-> 2]}, landAt |-> 1]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 0
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<1, 0>>
+/\ resync = TRUE
+
+State 13: <Land line 374, col 5 to line 396, col 88 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<TRUE, FALSE>>
+/\ now = 1
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<1, 0>>
+/\ rowFail = <<1, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 1
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<1, 0>>
+/\ resync = FALSE
+
+State 14: <Tick line 401, col 5 to line 408, col 65 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<TRUE, FALSE>>
+/\ now = 2
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<1, 0>>
+/\ rowFail = <<1, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 1
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<1, 0>>
+/\ resync = FALSE
+
+State 15: <Tick line 401, col 5 to line 408, col 65 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<TRUE, FALSE>>
+/\ now = 3
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<1, 0>>
+/\ rowFail = <<1, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 1
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<1, 0>>
+/\ resync = FALSE
+
+State 16: <Tick line 401, col 5 to line 408, col 65 of module BatchSettlement>
+/\ chD = <<1, 0>>
+/\ bal = <<1, 2>>
+/\ pendUsed = <<FALSE, FALSE>>
+/\ chV = <<1, 0>>
+/\ wAt = <<0, 0>>
+/\ reqs = <<2, 0>>
+/\ refundAmt = <<0, 0>>
+/\ refundUsed = <<TRUE, FALSE>>
+/\ snap = <<1, 0>>
+/\ quar = <<TRUE, FALSE>>
+/\ now = 4
+/\ pend = <<0, 0>>
+/\ snapTaken = TRUE
+/\ wAmt = <<1, 0>>
+/\ rowFail = <<1, 0>>
+/\ st = <<<<"OPEN", "NONE", "NONE">>, <<"NONE", "NONE", "NONE">>>>
+/\ tc = <<0, 0>>
+/\ crashed = TRUE
+/\ tx = [rows |-> {}, landAt |-> 0]
+/\ sigOK = <<TRUE, TRUE>>
+/\ failCount = 1
+/\ lost = <<0, 0>>
+/\ infl = <<<<>>, <<>>>>
+/\ forf = <<1, 0>>
+/\ rolled = TRUE
+/\ wCount = <<1, 0>>
+/\ resync = FALSE
+
+32757635 states generated, 10063158 distinct states found, 3598898 states left on queue.
+The depth of the complete state graph search is 18.
+The average outdegree of the complete state graph is 2 (minimum is 0, the maximum 13 and the 95th percentile is 4).
+Finished in 49s at (2026-10-28 13:29:09)

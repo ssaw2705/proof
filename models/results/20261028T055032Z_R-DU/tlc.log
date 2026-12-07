@@ -1,0 +1,27 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 11 and seed -4786003641547845109 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 34860] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 12:50:33)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 12:50:33.
+Progress(15) at 2026-10-28 12:50:36: 284,652 states generated (284,652 s/min), 171,200 distinct states found (171,200 ds/min), 85,995 states left on queue.
+Progress(22) at 2026-10-28 12:51:36: 11,726,506 states generated (11,441,854 s/min), 5,579,686 distinct states found (5,408,486 ds/min), 1,280,524 states left on queue.
+Progress(28) at 2026-10-28 12:52:36: 27,168,187 states generated (15,441,681 s/min), 11,273,426 distinct states found (5,693,740 ds/min), 453,377 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.1E-5
+  based on the actual fingerprints:  val = 3.2E-6
+28889290 states generated, 11776414 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 31.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 3).
+Finished in 02min 13s at (2026-10-28 12:52:46)

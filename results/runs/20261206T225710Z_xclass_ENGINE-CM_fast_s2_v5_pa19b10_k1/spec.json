@@ -1,0 +1,13 @@
+{
+  "scenario": "xclass",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+    "accounts": 64,
+    "nA": 4,
+    "xMode": "number",
+    "durationS": 480
+  },
+  "tag": "v5"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "20261129T104652Z_benign_ENGINE-CM_fast_s1_v3_p1a82d9_k2",
+  "scenario": "benign",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+    "accounts": 64
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 10,
+    "g4Definition": "L_eff",
+    "g4Holds": true,
+    "lEffMaxMs": 1657,
+    "lEffMedianMs": 1657,
+    "g4EnvMaxMs": 522,
+    "tauDeclS": 5,
+    "tauMaxMs": "not-applicable",
+    "tauHolds": "not-applicable"
+  },
+  "classification": "in-assumption",
+  "claimTiming": [
+    {
+      "tx": "0x55686176a3ede9ec4fff27797c65b0c36780055611913fa58bf5b1470c5c1243",
+      "claimId": "3fc6299a-084a-494d-99a3-ec706144190d",
+      "sSendMs": 1795949283511,
+      "sWorkerMs": 1795949283478,
+      "oMs": 1795949285074,
+      "h": "47591134",
+      "block": "47591134",
+      "blockTs": 1795949284,
+      "sMarkMs": 1795949283417,
+      "lEffMs": 1657,
+      "g4EnvMs": 522,
+      "landing": "landed"
+    }
+  ],
+  "withdrawalTiming": [],
+  "deadline": [],
+  "p2Violations": 0,
+  "withdrawals": 0,
+  "exposedAtTwChannels": 0,
+  "exposedUnpaidAtFinalize": "0",
+  "oracle": {
+    "totals": {
+      "C": "800000",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "0",
+      "L_hoàn": "0",
+      "L_chứng_cứ": "0",
+      "L_khác": "0",
+      "Q": "0",
+      "Z": "0"
+    },
+    "totalObligated": "800000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "0",
+  "forfeited": "0",
+  "lossInclForfeit": "0",
+  "clientLedger": {
+    "served": 800,
+    "committed": 800,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": null,
+  "requests": {
+    "honest": {
+      "sent": 800,
+      "ok": 800,
+      "rejected": 0,
+      "errors": 0
+    }
+  },
+  "gateRejects": {},
+  "claims": {
+    "submitted": 1,
+    "succeeded": 1,
+    "failures": {},
+    "txs": 1,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "525186",
+    "gasWei": "525186003676302",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

@@ -1,0 +1,8 @@
+{"ts":1795947830413,"component":"proxy-facilitator-20200","event":"start","role":"facilitator","port":20200,"targets":["http://127.0.0.1:20201"]}
+{"ts":1795947832729,"component":"proxy-facilitator-20200","event":"fault-set","faults":[{"op":"settle","type":"refund","action":"withhold","times":1}]}
+{"ts":1795947832781,"component":"proxy-facilitator-20200","event":"received","op":"verify","type":"deposit","idx":0}
+{"ts":1795947832835,"component":"proxy-facilitator-20200","event":"forward","op":"verify","type":"deposit","target":"http://127.0.0.1:20201","idx":0,"channelId":"0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4","status":200,"ms":53.8,"fault":null,"mutated":null,"isValid":true}
+{"ts":1795947832855,"component":"proxy-facilitator-20200","event":"received","op":"settle","type":"deposit","idx":0}
+{"ts":1795947834912,"component":"proxy-facilitator-20200","event":"forward","op":"settle","type":"deposit","target":"http://127.0.0.1:20201","idx":0,"channelId":"0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4","status":200,"ms":2057.2,"fault":null,"mutated":null,"success":true,"tx":"0x5fc35cff7e7bd3e82eed8aa667814dcf4b584ce637a14567f67d41c4afc3a23a"}
+{"ts":1795948673039,"component":"proxy-facilitator-20200","event":"received","op":"verify","type":"voucher","idx":0}
+{"ts":1795948673049,"component":"proxy-facilitator-20200","event":"forward","op":"verify","type":"voucher","target":"http://127.0.0.1:20201","idx":0,"channelId":"0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4","status":200,"ms":9.8,"fault":null,"mutated":null,"isValid":true}

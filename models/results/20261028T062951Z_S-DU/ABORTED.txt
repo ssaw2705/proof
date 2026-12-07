@@ -1,0 +1,3 @@
+Lượt bị dừng tay lúc 06:43Z ngày 28/10/2026 sau khoảng 13 phút, chưa có kết luận (summary.json ghi "error" vì tiến trình bị giết).
+Lúc dừng, TLC đã duyệt 104 triệu trạng thái phân biệt, hàng đợi còn 4,4 triệu ở độ sâu 29 (xem tlc.log): lượt này gần xong, việc dừng là nhầm lẫn của người chạy.
+Đã chạy lại thành một thư mục mới. Không dùng thư mục này làm bằng chứng.

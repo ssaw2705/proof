@@ -1,0 +1,26 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 127 and seed 1464668137592262305 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 1804] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T083326Z_R-off-SR4a\BatchSettlement.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module BatchSettlement
+Starting... (2026-10-28 15:33:26)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 15:33:27.
+Progress(15) at 2026-10-28 15:33:30: 524,945 states generated (524,945 s/min), 340,802 distinct states found (340,802 ds/min), 161,581 states left on queue.
+Progress(26) at 2026-10-28 15:34:30: 21,737,391 states generated (21,212,446 s/min), 9,533,923 distinct states found (9,193,121 ds/min), 673,714 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 8.2E-6
+  based on the actual fingerprints:  val = 2.9E-6
+24954092 states generated, 10542702 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 31.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 3).
+Finished in 01min 12s at (2026-10-28 15:34:39)

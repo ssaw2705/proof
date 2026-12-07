@@ -1,0 +1,58 @@
+State 1: <Initial predicate>
+    bal = <<3, 3, 3, 3, 3>>
+    ch = <<0, 0, 0, 0, 0>>
+    fl = <<0, 0, 0, 0, 0>>
+    rem = <<0, 0, 0, 0, 0>>
+    tc = <<0, 0, 0, 0, 0>>
+    txIn = 0
+    vis = <<0, 0, 0, 0, 0>>
+    w = <<0, 0, 0, 0, 0>>
+State 2: <Initiate>
+    rem = <<5, 0, 0, 0, 0>>
+    w = <<3, 0, 0, 0, 0>>
+State 3: <Initiate>
+    rem = <<5, 5, 0, 0, 0>>
+    w = <<3, 3, 0, 0, 0>>
+State 4: <Initiate>
+    rem = <<5, 5, 5, 0, 0>>
+    w = <<3, 3, 3, 0, 0>>
+State 5: <Initiate>
+    rem = <<5, 5, 5, 5, 0>>
+    w = <<3, 3, 3, 3, 0>>
+State 6: <Initiate>
+    rem = <<5, 5, 5, 5, 5>>
+    w = <<3, 3, 3, 3, 3>>
+State 7: <Tick>
+    rem = <<4, 4, 4, 4, 4>>
+State 8: <Tick>
+    rem = <<3, 3, 3, 3, 3>>
+State 9: <Accept>
+    ch = <<1, 0, 0, 0, 0>>
+State 10: <Accept>
+    ch = <<1, 0, 0, 0, 1>>
+State 11: <Accept>
+    ch = <<1, 0, 0, 1, 1>>
+State 12: <Accept>
+    ch = <<1, 0, 1, 1, 1>>
+State 13: <Accept>
+    ch = <<1, 1, 1, 1, 1>>
+State 14: <Submit>
+    fl = <<1, 1, 0, 0, 0>>
+    txIn = 1
+State 15: <Tick>
+    rem = <<2, 2, 2, 2, 2>>
+    txIn = 0
+State 16: <Land>
+    fl = <<0, 0, 0, 0, 0>>
+    tc = <<1, 1, 0, 0, 0>>
+State 17: <Submit>
+    fl = <<0, 0, 1, 1, 0>>
+    txIn = 1
+State 18: <Tick>
+    rem = <<1, 1, 1, 1, 1>>
+    txIn = 0
+State 19: <Land>
+    fl = <<0, 0, 0, 0, 0>>
+    tc = <<1, 1, 1, 1, 0>>
+State 20: <Tick>
+    rem = <<0, 0, 0, 0, 0>>

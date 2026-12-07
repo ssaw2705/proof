@@ -1,0 +1,202 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 6 and seed 4307209322984158953 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 17444] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T101048Z_Q-v1-time-D6\MC.tla
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T101048Z_Q-v1-time-D6\ClaimQueue.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueue
+Semantic processing of module MC
+Starting... (2026-10-28 17:10:49)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 17:10:49.
+Progress(13) at 2026-10-28 17:10:52: 3,699,086 states generated (3,699,086 s/min), 982,110 distinct states found (982,110 ds/min), 581,696 states left on queue.
+Progress(17) at 2026-10-28 17:11:52: 65,022,584 states generated (61,323,498 s/min), 16,100,252 distinct states found (15,118,142 ds/min), 7,619,979 states left on queue.
+Progress(18) at 2026-10-28 17:12:52: 123,174,281 states generated (58,151,697 s/min), 30,060,415 distinct states found (13,960,163 ds/min), 13,159,847 states left on queue.
+Progress(19) at 2026-10-28 17:13:52: 180,883,270 states generated (57,708,989 s/min), 43,577,331 distinct states found (13,516,916 ds/min), 18,248,148 states left on queue.
+Progress(19) at 2026-10-28 17:14:52: 235,202,690 states generated (54,319,420 s/min), 56,709,421 distinct states found (13,132,090 ds/min), 22,710,039 states left on queue.
+Progress(20) at 2026-10-28 17:15:52: 284,500,620 states generated (49,297,930 s/min), 67,882,735 distinct states found (11,173,314 ds/min), 26,484,690 states left on queue.
+Progress(20) at 2026-10-28 17:16:52: 309,976,339 states generated (25,475,719 s/min), 73,527,566 distinct states found (5,644,831 ds/min), 28,238,202 states left on queue.
+Progress(20) at 2026-10-28 17:17:52: 333,448,474 states generated (23,472,135 s/min), 79,172,846 distinct states found (5,645,280 ds/min), 29,785,429 states left on queue.
+Progress(20) at 2026-10-28 17:18:52: 355,986,723 states generated (22,538,249 s/min), 84,527,105 distinct states found (5,354,259 ds/min), 31,507,435 states left on queue.
+Error: Invariant P2 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<0, 0, 0>>
+/\ rem = <<0, 0, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 2: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<4, 0, 0>>
+/\ rem = <<6, 0, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 3: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<4, 4, 0>>
+/\ rem = <<6, 6, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 4: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<6, 6, 6>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 5: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<5, 5, 5>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 6: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<4, 4, 4>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 7: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 0>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 8: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 0, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 9: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<0, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 10: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 11: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 1
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<3, 3, 3>>
+/\ fl = <<1, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 12: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<2, 2, 2>>
+/\ fl = <<1, 0, 0>>
+/\ tc = <<0, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 13: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<2, 2, 2>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 14: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 1
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<2, 2, 2>>
+/\ fl = <<0, 1, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 15: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<1, 1, 1>>
+/\ fl = <<0, 1, 0>>
+/\ tc = <<1, 0, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 16: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<1, 1, 1>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<1, 1, 0>>
+/\ vis = <<0, 0, 0>>
+
+State 17: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<4, 4, 4>>
+/\ txIn = 0
+/\ ch = <<1, 1, 1>>
+/\ w = <<4, 4, 4>>
+/\ rem = <<0, 0, 0>>
+/\ fl = <<0, 0, 0>>
+/\ tc = <<1, 1, 0>>
+/\ vis = <<0, 0, 0>>
+
+377692906 states generated, 89769814 distinct states found, 33082364 states left on queue.
+The depth of the complete state graph search is 20.
+The average outdegree of the complete state graph is 2 (minimum is 0, the maximum 16 and the 95th percentile is 4).
+Finished in 09min 04s at (2026-10-28 17:19:53)

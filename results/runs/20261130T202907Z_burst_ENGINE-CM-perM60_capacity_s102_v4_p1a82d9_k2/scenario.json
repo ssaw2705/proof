@@ -1,0 +1,29 @@
+{
+  "scenario": "burst",
+  "d": 1796071616,
+  "tStar": 1796071481,
+  "roles": [
+    {
+      "role": "burst",
+      "idx": 0,
+      "label": "u-2",
+      "channelId": "0x1ffb8122a939e36b5afab4ffc3d21eb954918655eeca932348130e7ea1546f6e",
+      "payer": "0x57C2F7Bb4D80180e2a7bde28D87cD61A681FDB9A"
+    },
+    {
+      "role": "burst",
+      "idx": 1,
+      "label": "u-0",
+      "channelId": "0x255f19fafcb53675c00ff4e776019be6c9b86784a16f2f6bd5fdcbc79db5520d",
+      "payer": "0xcE8d70B90CF8D5E3AcFe73e000873b27f522560b"
+    },
+    {
+      "role": "burst",
+      "idx": 2,
+      "label": "u-1",
+      "channelId": "0x2e061b8a2fd6e7caeb3236186a750f435d1db21884ca6f09822718974ee25a36",
+      "payer": "0x72F67921ac3D3a47C9c449B7C2018050239f6067"
+    }
+  ],
+  "durationS": 1146
+}

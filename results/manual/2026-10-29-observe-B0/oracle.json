@@ -1,0 +1,61 @@
+{
+  "ledgerSource": "truth-observe.jsonl (hook quan sát của merchant)",
+  "startBlock": "47598615",
+  "endBlock": "47598664",
+  "tStar": 1793289198000,
+  "H": 1793289198000,
+  "thetaLateMs": 600000,
+  "nObligations": 4,
+  "totalObligated": "4000",
+  "totals": {
+    "C": "2000",
+    "C_trễ": "0",
+    "F": "2000",
+    "L_rút": "0",
+    "L_hoàn": "0",
+    "L_chứng_cứ": "0",
+    "L_khác": "0",
+    "Q": "0",
+    "Z": "0"
+  },
+  "obligationSideOk": true,
+  "flowSideOk": true,
+  "flow": [
+    {
+      "channelId": "0x8c50c9baeb5587b4e7c067b735c5bc8cab8c6e5c47d98020f9f6538f6e4a3a51",
+      "claimed": "2000",
+      "allocated": "2000",
+      "unallocated": [],
+      "doubleAllocated": "0"
+    }
+  ],
+  "epochs": {
+    "0x8c50c9baeb5587b4e7c067b735c5bc8cab8c6e5c47d98020f9f6538f6e4a3a51": [
+      {
+        "epoch": 1,
+        "openT": null,
+        "beta": "0",
+        "closeT": 1793289117279,
+        "cause": "recreated"
+      },
+      {
+        "epoch": 2,
+        "openT": 1793289117279,
+        "beta": "0"
+      }
+    ]
+  },
+  "atH": [
+    {
+      "channelId": "0x8c50c9baeb5587b4e7c067b735c5bc8cab8c6e5c47d98020f9f6538f6e4a3a51",
+      "known": true,
+      "balance": "10000",
+      "totalClaimed": "2000"
+    }
+  ],
+  "chainEvents": {
+    "Deposited": 1,
+    "Claimed": 1,
+    "Settled": 1
+  }
+}

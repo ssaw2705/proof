@@ -1,0 +1,166 @@
+[
+ {
+  "scenario": "recovery",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4",
+  "env": {
+   "XG_B": "3"
+  }
+ },
+ {
+  "scenario": "recovery",
+  "config": "ENGINE:CM-noR",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4",
+  "env": {
+   "XG_B": "3"
+  }
+ },
+ {
+  "scenario": "recovery",
+  "config": "B1",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4",
+  "env": {
+   "XG_B": "3"
+  }
+ },
+ {
+  "scenario": "refund-late",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4",
+  "env": {
+   "XG_PERIOD": "3600"
+  }
+ },
+ {
+  "scenario": "refund-late",
+  "config": "ENGINE:CM-noSprime",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4",
+  "env": {
+   "XG_PERIOD": "3600"
+  }
+ },
+ {
+  "scenario": "refund-late",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4",
+  "env": {
+   "XG_PERIOD": "3600"
+  }
+ },
+ {
+  "scenario": "crash-e",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "crash-e",
+  "config": "ENGINE:CM-noE",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16,
+   "k": 12
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "mixed",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 16,
+   "k": 12
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16,
+   "chaserW": 1000
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16,
+   "chaserW": 1000
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16,
+   "kL": 5
+  },
+  "tag": "smoke4"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 16,
+   "kL": 5
+  },
+  "tag": "smoke4"
+ }
+]

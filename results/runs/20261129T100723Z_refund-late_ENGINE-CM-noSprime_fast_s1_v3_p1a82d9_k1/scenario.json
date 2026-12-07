@@ -1,0 +1,16 @@
+{
+  "scenario": "refund-late",
+  "d": 1795947758,
+  "withheld": 1,
+  "lateRelay": "success",
+  "roles": [
+    {
+      "role": "victim",
+      "idx": 0,
+      "label": "f-0",
+      "channelId": "0xbc4ea75195e77faa7b708f60ed7e0c950dc24ed6bc26a75d4b929dd3f3b5f461",
+      "payer": "0xf48328CE4f474E10A3B0C806Bf52e71E54FC16B1"
+    }
+  ],
+  "durationS": 968
+}

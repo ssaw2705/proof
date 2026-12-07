@@ -1,0 +1,234 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 20 and seed -6774022692697133801 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 31724] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T101007Z_Q-v1-amt\MC.tla
+Parsing file C:\Users\user\OneDrive\Documents\Repository\x402guard\models\results\20261028T101007Z_Q-v1-amt\ClaimQueue.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueue
+Semantic processing of module MC
+Starting... (2026-10-28 17:10:08)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-28 17:10:08.
+Progress(18) at 2026-10-28 17:10:11: 3,197,857 states generated (3,197,857 s/min), 1,132,475 distinct states found (1,132,475 ds/min), 298,275 states left on queue.
+Error: Invariant P2 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<0, 0>>
+/\ w = <<0, 0>>
+/\ rem = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 2: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<0, 0>>
+/\ w = <<1, 0>>
+/\ rem = <<5, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 3: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<1, 0>>
+/\ w = <<1, 0>>
+/\ rem = <<5, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 4: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<1, 1>>
+/\ w = <<1, 0>>
+/\ rem = <<5, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 5: <Initiate line 105, col 5 to line 109, col 42 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<1, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<5, 5>>
+/\ fl = <<0, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 6: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<1, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<5, 5>>
+/\ fl = <<1, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 7: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<2, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<5, 5>>
+/\ fl = <<1, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 8: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<2, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<4, 4>>
+/\ fl = <<1, 0>>
+/\ tc = <<0, 0>>
+/\ vis = <<0, 0>>
+
+State 9: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<2, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<4, 4>>
+/\ fl = <<0, 0>>
+/\ tc = <<1, 0>>
+/\ vis = <<0, 0>>
+
+State 10: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<2, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<4, 4>>
+/\ fl = <<2, 0>>
+/\ tc = <<1, 0>>
+/\ vis = <<0, 0>>
+
+State 11: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<3, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<4, 4>>
+/\ fl = <<2, 0>>
+/\ tc = <<1, 0>>
+/\ vis = <<0, 0>>
+
+State 12: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<3, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<3, 3>>
+/\ fl = <<2, 0>>
+/\ tc = <<1, 0>>
+/\ vis = <<0, 0>>
+
+State 13: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<3, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<3, 3>>
+/\ fl = <<0, 0>>
+/\ tc = <<2, 0>>
+/\ vis = <<0, 0>>
+
+State 14: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<3, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<3, 3>>
+/\ fl = <<3, 0>>
+/\ tc = <<2, 0>>
+/\ vis = <<0, 0>>
+
+State 15: <Accept line 98, col 5 to line 102, col 51 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<3, 3>>
+/\ fl = <<3, 0>>
+/\ tc = <<2, 0>>
+/\ vis = <<0, 0>>
+
+State 16: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<2, 2>>
+/\ fl = <<3, 0>>
+/\ tc = <<2, 0>>
+/\ vis = <<0, 0>>
+
+State 17: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<2, 2>>
+/\ fl = <<0, 0>>
+/\ tc = <<3, 0>>
+/\ vis = <<0, 0>>
+
+State 18: <Submit line 125, col 5 to line 129, col 45 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 1
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<2, 2>>
+/\ fl = <<4, 0>>
+/\ tc = <<3, 0>>
+/\ vis = <<0, 0>>
+
+State 19: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<1, 1>>
+/\ fl = <<4, 0>>
+/\ tc = <<3, 0>>
+/\ vis = <<0, 0>>
+
+State 20: <Land line 132, col 5 to line 136, col 41 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<1, 1>>
+/\ fl = <<0, 0>>
+/\ tc = <<4, 0>>
+/\ vis = <<0, 0>>
+
+State 21: <Tick line 139, col 5 to line 145, col 39 of module ClaimQueue>
+/\ bal = <<5, 5>>
+/\ txIn = 0
+/\ ch = <<4, 1>>
+/\ w = <<1, 5>>
+/\ rem = <<0, 0>>
+/\ fl = <<0, 0>>
+/\ tc = <<4, 0>>
+/\ vis = <<0, 0>>
+
+6987065 states generated, 2237329 distinct states found, 417103 states left on queue.
+The depth of the complete state graph search is 21.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 13 and the 95th percentile is 4).
+Finished in 06s at (2026-10-28 17:10:14)

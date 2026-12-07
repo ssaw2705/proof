@@ -1,0 +1,42 @@
+{
+  "name": "QC-IND-d1-B2",
+  "model": "ClaimQueueCommit",
+  "mode": "ind",
+  "purpose": "Như QC-IND-d1 với B = 2, 3 kênh",
+  "maps": "09 Bổ đề 5-Δ",
+  "expect": "hold",
+  "params": {
+    "NChan": 3,
+    "Dep": 2,
+    "D": 5,
+    "Lmax": 1,
+    "M": 1,
+    "B": 2,
+    "Late": 1,
+    "Delta": 1,
+    "TwoStep": false,
+    "Hgap": 0,
+    "Lchk": 2,
+    "Bind": true
+  },
+  "invariants": [
+    "IndInv",
+    "P2"
+  ],
+  "started": "2026-11-30T05:39:43.506051+00:00",
+  "ended": "2026-11-30T05:42:21.851085+00:00",
+  "wall_seconds": 158.3,
+  "exit_code": 0,
+  "spec_sha256": "254a50399ede6b19492c929a29bf0001cf4bce380d966b68b0668aa0aff2047b",
+  "tla2tools_sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+  "tlc_version": "2.19 of 08 August 2024 (rev: 5a47802)",
+  "java": "Temurin 21.0.12.1",
+  "command": "java.exe -XX:+UseParallelGC -Xmx2g -cp C:\\Users\\user\\OneDrive\\Documents\\Repository\\x402guard\\tools\\tla\\tla2tools.jar tlc2.TLC -workers 6 -deadlock -metadir C:/Users/user/AppData/Local/Temp/claude/4c23217ddd96c160/8b09237d-8273-4dc5-85fe-8555a5b4d19c/scratchpad/tlcmeta\\tlc_meta_20261130T053943Z_QC-IND-d1-B2 -config config.cfg MC.tla",
+  "outcome": "hold",
+  "generated": 18565924,
+  "distinct": 4200004,
+  "left": 0,
+  "depth": 1,
+  "time": "02min 37s",
+  "matches_expectation": true
+}

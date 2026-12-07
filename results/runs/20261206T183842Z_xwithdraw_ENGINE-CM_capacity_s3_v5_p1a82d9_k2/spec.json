@@ -1,0 +1,13 @@
+{
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+    "accounts": 64
+  },
+  "env": {
+    "XG_B": "2"
+  },
+  "tag": "v5"
+}

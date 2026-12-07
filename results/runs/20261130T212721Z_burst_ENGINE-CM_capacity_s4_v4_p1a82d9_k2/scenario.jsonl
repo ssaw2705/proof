@@ -1,0 +1,12 @@
+{"ts":1796074057250,"event":"scenario-start","spec":{"scenario":"burst","config":"ENGINE:CM","profile":"capacity","seed":4,"params":{"accounts":64},"tag":"v4"}}
+{"ts":1796074059597,"event":"open","label":"u-0","channelId":"0x9b3f4cfe7d0317654b73bb86e9b0b985f125429683545d6115b8945ee46fe738","status":200}
+{"ts":1796074059605,"event":"open","label":"u-1","channelId":"0xc910cf303323a4c19638ee2ce36bfc3f258ebef964c485fb68fd2f9631e89125","status":200}
+{"ts":1796074059616,"event":"open","label":"u-2","channelId":"0xa67e51738b8368f1d2cf73b15ecdc96f4335e60f4c332098c327c95e89d2ad1d","status":200}
+{"ts":1796074211679,"event":"initiate","label":"u-0","channelId":"0x9b3f4cfe7d0317654b73bb86e9b0b985f125429683545d6115b8945ee46fe738","block":"47591183","status":"success","w":"9000","d":1796075111}
+{"ts":1796074211681,"event":"initiate","label":"u-2","channelId":"0xa67e51738b8368f1d2cf73b15ecdc96f4335e60f4c332098c327c95e89d2ad1d","block":"47591183","status":"success","w":"9000","d":1796075111}
+{"ts":1796074211682,"event":"initiate","label":"u-1","channelId":"0xc910cf303323a4c19638ee2ce36bfc3f258ebef964c485fb68fd2f9631e89125","block":"47591183","status":"success","w":"9000","d":1796075111}
+{"ts":1796074976768,"event":"burst","at":1796074976}
+{"ts":1796075115315,"event":"finalize","label":"u-0","channelId":"0x9b3f4cfe7d0317654b73bb86e9b0b985f125429683545d6115b8945ee46fe738","block":"47591633","status":"success"}
+{"ts":1796075115316,"event":"finalize","label":"u-2","channelId":"0xa67e51738b8368f1d2cf73b15ecdc96f4335e60f4c332098c327c95e89d2ad1d","block":"47591633","status":"success"}
+{"ts":1796075115317,"event":"finalize","label":"u-1","channelId":"0xc910cf303323a4c19638ee2ce36bfc3f258ebef964c485fb68fd2f9631e89125","block":"47591633","status":"success"}
+{"ts":1796075205320,"event":"scenario-end","durationS":1148}

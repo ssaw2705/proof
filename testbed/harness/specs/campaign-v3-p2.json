@@ -1,0 +1,739 @@
+[
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "n": 34
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 20
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 26
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 30
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 31
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 32
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 33
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "n": 40
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-amt",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-edf",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "chaserW": 1000
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "stress",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "recovery",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "recovery",
+  "config": "ENGINE:CM-noR",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "recovery",
+  "config": "B1",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "recovery",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "recovery",
+  "config": "ENGINE:CM-noR",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "recovery",
+  "config": "B1",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "3"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "refund-late",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "refund-late",
+  "config": "ENGINE:CM-noSprime",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "refund-late",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "refund-late",
+  "config": "ENGINE:CM-noSprime",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_PERIOD": "3600"
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "crash-e",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "crash-e",
+  "config": "ENGINE:CM-noE",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "crash-e",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "crash-e",
+  "config": "ENGINE:CM-noE",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B2",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B2",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B2",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B2",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B2",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ },
+ {
+  "scenario": "benign",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v3"
+ }
+]

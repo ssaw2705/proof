@@ -1,0 +1,109 @@
+{
+  "id": "20261129T122909Z_xclass_B1_fast_s1_v3_p869098_k1",
+  "scenario": "xclass",
+  "config": "B1",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+    "accounts": 64,
+    "nA": 1
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 10,
+    "g4Definition": "G4_env",
+    "g4Holds": true,
+    "lEffMaxMs": null,
+    "lEffMedianMs": null,
+    "g4EnvMaxMs": 99,
+    "tauDeclS": 5,
+    "tauMaxMs": "not-applicable",
+    "tauHolds": "not-applicable"
+  },
+  "classification": "in-assumption",
+  "claimTiming": [
+    {
+      "tx": "0xf5285269031cd1ae344911498bbfa20f94095ca42ab29a0a5e1d8a1ee008bdd1",
+      "claimId": null,
+      "sSendMs": 1795955423946,
+      "sWorkerMs": 1795955423901,
+      "oMs": null,
+      "h": null,
+      "block": "47591135",
+      "blockTs": 1795955424,
+      "sMarkMs": null,
+      "lEffMs": null,
+      "g4EnvMs": 99,
+      "landing": "landed"
+    }
+  ],
+  "withdrawalTiming": [],
+  "deadline": [],
+  "p2Violations": 0,
+  "withdrawals": 0,
+  "exposedAtTwChannels": 0,
+  "exposedUnpaidAtFinalize": "0",
+  "oracle": {
+    "totals": {
+      "C": "410000",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "0",
+      "L_hoàn": "0",
+      "L_chứng_cứ": "10000",
+      "L_khác": "0",
+      "Q": "2060000",
+      "Z": "0"
+    },
+    "totalObligated": "2480000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "10000",
+  "forfeited": "0",
+  "lossInclForfeit": "10000",
+  "clientLedger": {
+    "served": 2480,
+    "committed": 2480,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": null,
+  "requests": {
+    "honest": {
+      "sent": 2420,
+      "ok": 2420,
+      "rejected": 0,
+      "errors": 0
+    },
+    "xclass": {
+      "sent": 358,
+      "ok": 60,
+      "rejected": 298,
+      "errors": 0
+    }
+  },
+  "gateRejects": {},
+  "claims": {
+    "submitted": 7,
+    "succeeded": 1,
+    "failures": {
+      "invalid_batch_settlement_evm_claim_transaction_failed": 6
+    },
+    "txs": 1,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "554645",
+    "gasWei": "554645003882515",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "scenario": "outage",
+  "d": 1796054619,
+  "outage": {
+    "startMs": 1796053718179,
+    "endMs": 1796054649340,
+    "withdrawMs": 1796053719329,
+    "d": 1796054619,
+    "U": [
+      {
+        "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+        "U": "3000"
+      },
+      {
+        "channelId": "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3",
+        "U": "3000"
+      },
+      {
+        "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+        "U": "3000"
+      },
+      {
+        "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+        "U": "0"
+      },
+      {
+        "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+        "U": "0"
+      },
+      {
+        "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+        "U": "0"
+      }
+    ]
+  },
+  "roles": [
+    {
+      "role": "unpaid",
+      "idx": 0,
+      "label": "g-3",
+      "channelId": "0x6050f4428b08b23d8c5b79af8a38d8090c49977ed65f1da78d49614032c57c7f",
+      "payer": "0xe0775a3e80cDcA139203344B8C1b0f96cA6009b8"
+    },
+    {
+      "role": "unpaid",
+      "idx": 1,
+      "label": "g-5",
+      "channelId": "0x8e1ad802a602c77a79147de67c752fc2c80df7a5f3491a3ebb890547a98537d3",
+      "payer": "0x6FC1Ae7145606A28423C7850f8cE426ec537ea57"
+    },
+    {
+      "role": "unpaid",
+      "idx": 2,
+      "label": "g-1",
+      "channelId": "0xa9aefd461486b0de1b370465c41efb1691d5d55cc567f82f3d09d745da8f7065",
+      "payer": "0xE9677A16a098E7cbaa1875010596B228fDf08D52"
+    },
+    {
+      "role": "paid",
+      "idx": 3,
+      "label": "g-4",
+      "channelId": "0xbe6e965d7802ee5d4688b489f9d6781f1c9dd1600d9cdff7d4290c1bdf5c8d9b",
+      "payer": "0xfF431F328973e76cd84ffd425bf84f0B2E5F142A"
+    },
+    {
+      "role": "paid",
+      "idx": 4,
+      "label": "g-0",
+      "channelId": "0xde560057c7e209976c16437bc412db4a96cbfaacf56a2665919a9bad6f29fbd4",
+      "payer": "0x019cAe829E4c418188d84363B5a861E9c81dE51d"
+    },
+    {
+      "role": "paid",
+      "idx": 5,
+      "label": "g-2",
+      "channelId": "0xec5e9902fbe0d8b4916a2ce515f893d6fb032937bcd141a1cb4a99d641582c3d",
+      "payer": "0x75e15F8f878d85584d2ad2858b8B99222089cA84"
+    }
+  ],
+  "durationS": 1123
+}

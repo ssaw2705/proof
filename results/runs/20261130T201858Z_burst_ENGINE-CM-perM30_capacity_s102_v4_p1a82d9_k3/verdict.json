@@ -1,0 +1,235 @@
+{
+  "id": "20261130T201858Z_burst_ENGINE-CM-perM30_capacity_s102_v4_p1a82d9_k3",
+  "scenario": "burst",
+  "config": "ENGINE:CM-perM30",
+  "profile": "capacity",
+  "seed": 102,
+  "params": {
+    "accounts": 64
+  },
+  "runStatus": "completed",
+  "hostPauses": [],
+  "assumptions": {
+    "LmaxS": 30,
+    "g4Definition": "L_eff",
+    "g4Holds": true,
+    "lEffMaxMs": 26640,
+    "lEffMedianMs": 26307,
+    "g4EnvMaxMs": 25243,
+    "tauDeclS": 5,
+    "tauMaxMs": 926,
+    "tauHolds": true,
+    "deltaS": 1,
+    "reactionHolds": true
+  },
+  "classification": "in-assumption",
+  "workerReaction": {
+    "measured": true,
+    "intervals": 1,
+    "maxMs": 0,
+    "episodes": 1,
+    "neverMarked": 0,
+    "neverSubmitted": []
+  },
+  "heldClaimsWithoutHash": [],
+  "admissionToCommitMs": [
+    2307,
+    2186,
+    2042,
+    43
+  ],
+  "refusedAtCommit": {
+    "deposit": 0,
+    "voucher": 1
+  },
+  "claimTiming": [
+    {
+      "tx": "0xd8a712994faf6ba0b2ccfff52651bdadc300396bcc31fd5bb4a3c8d26c76e2e8",
+      "claimId": "49a1cef4-a6a0-4bc7-8a00-ebdd3efb2f5a",
+      "sSendMs": 1796070039715,
+      "sWorkerMs": 1796070015686,
+      "oMs": 1796070040737,
+      "h": "47591149",
+      "block": "47591149",
+      "blockTs": 1796070040,
+      "sMarkMs": 1796070015669,
+      "lEffMs": 25068,
+      "g4EnvMs": 24314,
+      "landing": "landed"
+    },
+    {
+      "tx": "0xa2dc6d28350c39ce74cfeb7793c3a9aefeef068f08df14235653e23f7a07b533",
+      "claimId": "c01801eb-f1de-4514-bdb0-435f2c373efb",
+      "sSendMs": 1796070064780,
+      "sWorkerMs": 1796070040757,
+      "oMs": 1796070067384,
+      "h": "47591162",
+      "block": "47591162",
+      "blockTs": 1796070066,
+      "sMarkMs": 1796070040744,
+      "lEffMs": 26640,
+      "g4EnvMs": 25243,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x5a7fb3d8f1ff55c0cde5b860752c9c3514917c786f310c8a8683521a947d0369",
+      "claimId": "a18070dd-2d47-4c4d-af3c-a7d173f0f19f",
+      "sSendMs": 1796070091416,
+      "sWorkerMs": 1796070067399,
+      "oMs": 1796070093696,
+      "h": "47591175",
+      "block": "47591175",
+      "blockTs": 1796070092,
+      "sMarkMs": 1796070067389,
+      "lEffMs": 26307,
+      "g4EnvMs": 24601,
+      "landing": "landed"
+    },
+    {
+      "tx": "0x929d355d633202490ea25a57c3b19eba1e76c4d15da1534262b4088cf913f0db",
+      "claimId": "9c4221b0-08d0-48ff-af7b-58531b2af39a",
+      "sSendMs": 1796070899902,
+      "sWorkerMs": 1796070875880,
+      "oMs": 1796070902073,
+      "h": "47591578",
+      "block": "47591578",
+      "blockTs": 1796070901,
+      "sMarkMs": 1796070875865,
+      "lEffMs": 26208,
+      "g4EnvMs": 25120,
+      "landing": "landed"
+    }
+  ],
+  "withdrawalTiming": [
+    {
+      "channelId": "0x2e061b8a2fd6e7caeb3236186a750f435d1db21884ca6f09822718974ee25a36",
+      "tx": "0x914d27ce2658e5ece2e2f9d3dd6569eb69d90dfacd4c00540e31e4059104b053",
+      "logIndex": 0,
+      "block": "47591184",
+      "h": "47591184",
+      "blockTs": 1796070110,
+      "seenAtMs": 1796070110926,
+      "tauObsMs": 926
+    },
+    {
+      "channelId": "0x1ffb8122a939e36b5afab4ffc3d21eb954918655eeca932348130e7ea1546f6e",
+      "tx": "0x0087e7445154e40e5baa91033f18b9475133d3eb80706a905be36354a54ec4aa",
+      "logIndex": 1,
+      "block": "47591184",
+      "h": "47591184",
+      "blockTs": 1796070110,
+      "seenAtMs": 1796070110926,
+      "tauObsMs": 926
+    },
+    {
+      "channelId": "0x255f19fafcb53675c00ff4e776019be6c9b86784a16f2f6bd5fdcbc79db5520d",
+      "tx": "0x54e109d3b5d00e3fdcd7504dd03bcc89a2d5b7d99286f573036eb83d195d3af0",
+      "logIndex": 2,
+      "block": "47591184",
+      "h": "47591184",
+      "blockTs": 1796070110,
+      "seenAtMs": 1796070110926,
+      "tauObsMs": 926
+    }
+  ],
+  "deadline": [
+    {
+      "channelId": "0x2e061b8a2fd6e7caeb3236186a750f435d1db21884ca6f09822718974ee25a36",
+      "role": "burst",
+      "tw": 1796070110,
+      "d": 1796071010,
+      "tf": 1796071012,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0x1ffb8122a939e36b5afab4ffc3d21eb954918655eeca932348130e7ea1546f6e",
+      "role": "burst",
+      "tw": 1796070110,
+      "d": 1796071010,
+      "tf": 1796071012,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    },
+    {
+      "channelId": "0x255f19fafcb53675c00ff4e776019be6c9b86784a16f2f6bd5fdcbc79db5520d",
+      "role": "burst",
+      "tw": 1796070110,
+      "d": 1796071010,
+      "tf": 1796071012,
+      "w": "9000",
+      "exposedAtTw": "0",
+      "p2Violated": false,
+      "exposedUnpaidAtDminusM": "0",
+      "exposedUnpaidAtFinalize": "0"
+    }
+  ],
+  "p2Violations": 0,
+  "withdrawals": 3,
+  "exposedAtTwChannels": 0,
+  "exposedUnpaidAtFinalize": "0",
+  "oracle": {
+    "totals": {
+      "C": "4000",
+      "C_trễ": "0",
+      "F": "0",
+      "L_rút": "0",
+      "L_hoàn": "0",
+      "L_chứng_cứ": "0",
+      "L_khác": "0",
+      "Q": "0",
+      "Z": "0"
+    },
+    "totalObligated": "4000",
+    "checks": {
+      "obligationSideOk": true,
+      "flowSideOk": true
+    }
+  },
+  "loss": "0",
+  "forfeited": "0",
+  "lossInclForfeit": "0",
+  "clientLedger": {
+    "served": 4,
+    "committed": 4,
+    "servedNotCommitted": 0,
+    "committedNotServed": 0,
+    "examples": [],
+    "ok": true
+  },
+  "recovery": null,
+  "refunds": null,
+  "outage": null,
+  "honestProgress": null,
+  "requests": {
+    "burst": {
+      "sent": 6,
+      "ok": 4,
+      "rejected": 2,
+      "errors": 0
+    }
+  },
+  "gateRejects": {
+    "withdrawal-time": 1
+  },
+  "claims": {
+    "submitted": 4,
+    "succeeded": 4,
+    "failures": {},
+    "txs": 4,
+    "reverted": 0,
+    "missingReceipts": 0,
+    "receiptIssues": [],
+    "gasUsed": "258144",
+    "gasWei": "258144001807008",
+    "noOp": 0,
+    "successWithoutEffect": 0,
+    "gasOnFailedOrNoOp": "0"
+  }
+}

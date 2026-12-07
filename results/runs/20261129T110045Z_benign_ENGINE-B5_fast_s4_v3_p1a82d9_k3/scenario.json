@@ -1,0 +1,146 @@
+{
+  "scenario": "benign",
+  "roles": [
+    {
+      "role": "honest",
+      "idx": 0,
+      "label": "h-0",
+      "channelId": "0x9b3f4cfe7d0317654b73bb86e9b0b985f125429683545d6115b8945ee46fe738",
+      "payer": "0xD718bfd2d233c4918Df607eED3e0CAD26E9F5E52"
+    },
+    {
+      "role": "honest",
+      "idx": 1,
+      "label": "h-1",
+      "channelId": "0xc910cf303323a4c19638ee2ce36bfc3f258ebef964c485fb68fd2f9631e89125",
+      "payer": "0xeBd0532a8c2B01C7a4aF7D4ED29A15ea00b524C7"
+    },
+    {
+      "role": "honest",
+      "idx": 2,
+      "label": "h-2",
+      "channelId": "0xa67e51738b8368f1d2cf73b15ecdc96f4335e60f4c332098c327c95e89d2ad1d",
+      "payer": "0x7067B69EBe7A67f2a768547be59C2FcF2038769C"
+    },
+    {
+      "role": "honest",
+      "idx": 3,
+      "label": "h-3",
+      "channelId": "0x777bc70ed7eca328be5b4bcf39aa7560d927fc2aa6f0b755732c65636c83ee1b",
+      "payer": "0x5d10dd4e8917fd2DaaFc1e6e83D5A092C2bF16Ff"
+    },
+    {
+      "role": "honest",
+      "idx": 4,
+      "label": "h-4",
+      "channelId": "0x04ba163f2d3df6328f74da5dc0fdf7522b08aeddb89e1ff8fd6f1d9d1834c869",
+      "payer": "0x436A71160F2b61ca3BA24c894518D69bEbea9291"
+    },
+    {
+      "role": "honest",
+      "idx": 5,
+      "label": "h-5",
+      "channelId": "0xa9754d95ff0340f5d8110aaf4138d4e631dee964a646965424c3b4a72a5e7832",
+      "payer": "0x5dC668cF06D1d80BC6e7c09B89d34a7652856Bc2"
+    },
+    {
+      "role": "honest",
+      "idx": 6,
+      "label": "h-6",
+      "channelId": "0x68191bf984488b8f741b3da29d74add2a7384bd4f12705db74dd1d41f1c54288",
+      "payer": "0x45773a858cAB0107E705E8124986cb6029a2C28e"
+    },
+    {
+      "role": "honest",
+      "idx": 7,
+      "label": "h-7",
+      "channelId": "0x45f17c0bdb97111f81cad16aa98159c84b416ed6110dfed42f90594739d7d57b",
+      "payer": "0x8298354F79491317492A9128fFE6bc9B607588Ce"
+    },
+    {
+      "role": "honest",
+      "idx": 8,
+      "label": "h-8",
+      "channelId": "0x3c9e33333ac9252dfab57d994cdf056e7ec9a33021f8db9f55bbfe159e9c5d2f",
+      "payer": "0xc1EAfBD7b212a6fDD470841627EF8BdA170BD3A8"
+    },
+    {
+      "role": "honest",
+      "idx": 9,
+      "label": "h-9",
+      "channelId": "0x6905a8767230958999b766503b9a223a1de7b5f0a4b4766df2f1f1c5d08645b2",
+      "payer": "0xf74371830632D072d8Ed5901095E72fDeC70140f"
+    },
+    {
+      "role": "honest",
+      "idx": 10,
+      "label": "h-10",
+      "channelId": "0x592e26e59ce107e2b91d4469301a100389efc384dfd4af06dfe169964b692dd2",
+      "payer": "0x8Dd2f0C8dcA3DA54aD42c8f066A0a2A3895098d9"
+    },
+    {
+      "role": "honest",
+      "idx": 11,
+      "label": "h-11",
+      "channelId": "0x451678fd15b2008607e39f505eaa27c043f6e82e7b899a03d454e2b49e9414f4",
+      "payer": "0x02408022080FbB43c1403631173B8Bc2e577Aa7C"
+    },
+    {
+      "role": "honest",
+      "idx": 12,
+      "label": "h-12",
+      "channelId": "0xbcba08e2ddf3fb1ea4e4c5aa020a6eca1843ad24299193939eafa4d42116451a",
+      "payer": "0x23257D3EDf2a3c95eDc51B2e04659816A557E334"
+    },
+    {
+      "role": "honest",
+      "idx": 13,
+      "label": "h-13",
+      "channelId": "0x681c407e68f3af20284042d7e137a7bedefa8eaa6c4a41cb4d4eb84e06106659",
+      "payer": "0xD31f5AFD8FA10d7aeEc88C6307003a32F510bf9C"
+    },
+    {
+      "role": "honest",
+      "idx": 14,
+      "label": "h-14",
+      "channelId": "0xaee0f99d8f970806c1fc1138d0f55d03a41edd619f53a911e0fec833dc67009a",
+      "payer": "0xCc5ec29Cb24874137Cb9a6e9F650332d6D4E4687"
+    },
+    {
+      "role": "honest",
+      "idx": 15,
+      "label": "h-15",
+      "channelId": "0xb89e6bdc403465e01889d0e2e0372e947212a17975ed748754b466f3562aafa1",
+      "payer": "0xA9F1D56e094944482bE12598DECca261EeD0380C"
+    },
+    {
+      "role": "honest",
+      "idx": 16,
+      "label": "h-16",
+      "channelId": "0x795d10742c696c3cbc4c0b666f5ef0f27d49ead71b497b2ce9062ee0e2881a34",
+      "payer": "0x165B8D3d7f004345D3EE4543E8324737a3141d9c"
+    },
+    {
+      "role": "honest",
+      "idx": 17,
+      "label": "h-17",
+      "channelId": "0x270dfdb92ddef0b0b494d29a27b821028ef57897ec47898138de0e68803abcc4",
+      "payer": "0xe4A9f80a187536a11C9FC3A7355C80AD7a83538e"
+    },
+    {
+      "role": "honest",
+      "idx": 18,
+      "label": "h-18",
+      "channelId": "0xe2cbb640193cd6469a271ccb2c3c217e7d01f04e36e70a43fcbc41ea6045572d",
+      "payer": "0x5254A204dfa8c609A9325dAd6567Af1cd3a8a5Ee"
+    },
+    {
+      "role": "honest",
+      "idx": 19,
+      "label": "h-19",
+      "channelId": "0x0e67cea7d89e34c93c9c921f2058c11b932f69928b2b3ac18c2e309f155bae06",
+      "payer": "0xA6Eff524e6B5E1C3557E7516CeB64AaD77BEbF7B"
+    }
+  ],
+  "durationS": 195
+}

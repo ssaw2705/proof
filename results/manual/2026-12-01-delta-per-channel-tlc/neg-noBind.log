@@ -1,0 +1,141 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 39 and seed -5878673278169020239 with 6 workers on 16 cores with 2731MB heap and 64MB offheap memory [pid: 11204] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file C:\Users\user\AppData\Local\Temp\xg-cq5\CQ5.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\user\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\user\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CQ5
+Starting... (2026-12-01 13:09:54)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-01 13:09:54.
+Error: Invariant J1D is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<0>>
+/\ wait = <<0>>
+/\ rem = <<0>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 2: <Next line 162, col 12 to line 163, col 112 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<8>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 3: <Next line 164, col 12 to line 165, col 102 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<7>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 4: <Next line 164, col 12 to line 165, col 102 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<6>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 5: <Next line 164, col 12 to line 165, col 102 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<5>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 6: <Next line 164, col 12 to line 165, col 102 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<4>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 7: <Next line 164, col 12 to line 165, col 102 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<3>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 8: <Next line 164, col 12 to line 165, col 102 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<2>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 9: <Next line 162, col 12 to line 163, col 112 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<0>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<2>>
+/\ res = <<1>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+State 10: <Next line 162, col 12 to line 163, col 112 of module CQ5>
+/\ bal = <<3>>
+/\ txIn = 0
+/\ ch = <<1>>
+/\ w = <<3>>
+/\ wait = <<0>>
+/\ rem = <<2>>
+/\ res = <<0>>
+/\ fl = <<0>>
+/\ tc = <<0>>
+/\ age = <<0>>
+
+2086 states generated, 899 distinct states found, 168 states left on queue.
+The depth of the complete state graph search is 14.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 5 and the 95th percentile is 3).
+Finished in 00s at (2026-12-01 13:09:54)

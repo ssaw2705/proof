@@ -1,0 +1,26 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 118 and seed 7062223912322030430 with 8 workers on 16 cores with 3641MB heap and 64MB offheap memory [pid: 29436] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file D:\Study\HK5\Blockchain\x402guard\models\results\20261103T022413Z_Q-v1-time-B2\MC.tla
+Parsing file D:\Study\HK5\Blockchain\x402guard\models\results\20261103T022413Z_Q-v1-time-B2\ClaimQueue.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Integers.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\FiniteSets.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\ASUS\AppData\Local\Temp\Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module ClaimQueue
+Semantic processing of module MC
+Starting... (2026-11-03 09:24:14)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-03 09:24:14.
+Progress(12) at 2026-11-03 09:24:17: 1,452,588 states generated (1,452,588 s/min), 446,152 distinct states found (446,152 ds/min), 297,263 states left on queue.
+Error: when writing the disk (StatePoolWriter.run):
+There is not enough space on the disk
+Error: TLC threw an unexpected exception.
+This was probably caused by an error in the spec or model.
+See the User Output or TLC Console for clues to what happened.
+The exception was a java.lang.RuntimeException
+: util.Assert$TLCRuntimeException: TLC encountered the following error writing the queue of unexplored states:
+There is not enough space on the disk

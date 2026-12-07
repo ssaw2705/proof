@@ -1,0 +1,922 @@
+[
+ {
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM-skipAll",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM-skipAll",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xwithdraw",
+  "config": "ENGINE:CM-skipAll",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "capacity",
+  "config": "ENGINE:CM-nocnt",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 80,
+   "n": 70
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM-per",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "env": {
+   "XG_B": "2"
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM-amt",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM-amt",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM-amt",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM-amt",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM-amt",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "mixed",
+  "config": "ENGINE:B5",
+  "profile": "fast",
+  "seed": 5,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "burst",
+  "config": "ENGINE:B5",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "wload",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "wload",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "wload",
+  "config": "ENGINE:CM-amt",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "wload",
+  "config": "ENGINE:CM",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "reservice-time",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "victims": 6
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "wload",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 3,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "wload",
+  "config": "ENGINE:CM-lambda",
+  "profile": "capacity",
+  "seed": 4,
+  "params": {
+   "accounts": 64
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM-E2",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM-E2",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "nA": 1,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM-E2",
+  "profile": "fast",
+  "seed": 1,
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ },
+ {
+  "scenario": "xclass",
+  "config": "ENGINE:CM-E2",
+  "profile": "fast",
+  "seed": 2,
+  "params": {
+   "accounts": 64,
+   "nA": 4,
+   "xMode": "number",
+   "durationS": 480
+  },
+  "tag": "v5"
+ }
+]
